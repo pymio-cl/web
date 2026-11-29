@@ -13,24 +13,24 @@ const t = {
     title:   'Respuestas sobre la demo.',
     faqs: [
       {
-        q: '¿Pymio está conectado al SII?',
-        a: 'Todavía no. La demo prepara borradores con el formato y el IVA correspondientes, pero no se transmiten al SII ni tienen validez tributaria.',
+        q: '¿Cómo avanza Pymio con el SII?',
+        a: 'Pymio está en proceso de certificación ante el SII. En el recorrido puedes explorar borradores de ejemplo y el cálculo de IVA.',
       },
       {
-        q: '¿Habla con Pymi entiende el español chileno?',
-        a: 'La app de desarrollo usa Gemini para interpretar comandos en español de Chile y preparar borradores de venta. Necesitas internet y tu propia clave de Google AI Studio. El texto del comando se envía a Google para interpretarlo.',
+        q: '¿Habla con Pimi entiende el español chileno?',
+        a: 'La app en desarrollo usa Gemini para interpretar comandos en español de Chile y preparar borradores de venta. El texto del comando se envía a Google para interpretarlo.',
       },
       {
-        q: '¿Puedo ingresar datos reales de mi negocio?',
-        a: 'No. La app está en desarrollo y usa un servicio online de prueba para ventas e inventario. No ingreses información real o sensible.',
+        q: '¿Qué puedo conocer en el recorrido?',
+        a: 'Puedes explorar ejemplos de documentos, ventas, inventario y registro por voz mientras desarrollamos Pymio.',
       },
       {
-        q: '¿Funciona sin internet (offline)?',
-        a: 'No. La app actual necesita conexión para ventas, inventario y documentos. La sincronización offline segura todavía no está implementada.',
+        q: '¿Para quién estamos creando Pymio?',
+        a: 'Para emprendedores y pequeños negocios que buscan una forma más simple de organizar su trabajo, tanto si atienden a empresas como a personas.',
       },
       {
         q: '¿Cuánto cuesta y dónde puedo usarla?',
-        a: 'El recorrido web es gratuito. La app de desarrollo aún no está publicada en las tiendas y sus precios futuros no están definidos.',
+        a: 'El recorrido web es gratuito. La app está en desarrollo y llegará próximamente a las tiendas. Publicaremos sus planes y precios pronto.',
       },
     ],
   },
@@ -39,24 +39,24 @@ const t = {
     title:   'About the demo.',
     faqs: [
       {
-        q: 'Is Pymio connected to the SII?',
-        a: 'Not yet. The demo prepares drafts with the applicable format and VAT, but they are not transmitted to the SII and have no tax validity.',
+        q: 'How is Pymio progressing with the SII?',
+        a: 'Pymio is in the SII certification process. In the tour, you can explore sample drafts and VAT calculations.',
       },
       {
-        q: 'Does Talk to Pymi understand Chilean Spanish?',
-        a: 'The development app uses Gemini to interpret commands in Chilean Spanish and prepare sales drafts. It requires internet and your own Google AI Studio key. Command text is sent to Google for interpretation.',
+        q: 'Does Talk to Pimi understand Chilean Spanish?',
+        a: 'The app in development uses Gemini to interpret commands in Chilean Spanish and prepare sales drafts. Command text is sent to Google for interpretation.',
       },
       {
-        q: 'Can I enter real business data?',
-        a: 'No. The app is in development and uses an online test service for sales and inventory. Do not enter real or sensitive information.',
+        q: 'What can I explore in the tour?',
+        a: 'You can explore examples of documents, sales, inventory, and voice entry while we develop Pymio.',
       },
       {
-        q: 'Does it work without internet (offline)?',
-        a: 'No. The current app needs an internet connection for sales, inventory, and documents. Secure offline synchronization is not implemented yet.',
+        q: 'Who are we building Pymio for?',
+        a: 'For entrepreneurs and small businesses looking for a simpler way to organize their work, whether they serve businesses or individuals.',
       },
       {
         q: 'How much does it cost, and where can I use it?',
-        a: 'The web tour is free. The development app is not available in app stores, and future pricing has not been decided.',
+        a: 'The web tour is free. The app is in development and coming soon to app stores. Plans and pricing will be published soon.',
       },
     ],
   },

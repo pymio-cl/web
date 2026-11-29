@@ -11,7 +11,7 @@ const t = {
   es: {
     eyebrow:  'Precios',
     title:    'El recorrido web es gratuito.',
-    subtitle: 'Pymio sigue en desarrollo. Los planes y precios futuros aún no están definidos.',
+    subtitle: 'Pymio sigue en desarrollo. Publicaremos los planes y precios próximamente.',
     plan: {
       badge:    'Versión demo',
       name:     'Recorrido de Pymio',
@@ -22,10 +22,9 @@ const t = {
         'Borradores de boletas, facturas y notas de débito y crédito',
         'Resumen de ventas con cifras ilustrativas',
         'Productos y alertas de stock de ejemplo',
-        'Recorrido de Habla con Pymi; la app requiere internet y Gemini',
+        'Conoce Habla con Pimi y el registro de ventas por voz',
         'Ejemplos de RUT e IVA del 19%',
         'Recorrido disponible en español e inglés',
-        'No ingreses datos reales o sensibles',
       ],
     },
     trustBadge: 'Demo web sin costo · No requiere registro',
@@ -33,7 +32,7 @@ const t = {
   en: {
     eyebrow:  'Pricing',
     title:    'The web tour is free.',
-    subtitle: 'Pymio is still in development. Future plans and pricing have not been decided.',
+    subtitle: 'Pymio is still in development. Plans and pricing will be published soon.',
     plan: {
       badge:    'Demo version',
       name:     'Pymio tour',
@@ -44,10 +43,9 @@ const t = {
         'Sample receipt, invoice, debit-note, and credit-note drafts',
         'Sales summary with illustrative figures',
         'Sample products and stock alerts',
-        'Talk to Pymi tour; the app requires internet and Gemini',
+        'Explore Talk to Pimi and voice sales entry',
         'RUT and 19% VAT examples',
         'Tour available in Spanish and English',
-        'Do not enter real or sensitive data',
       ],
     },
     trustBadge: 'Free web tour · No registration required',
@@ -140,7 +138,7 @@ export default function PricingSection({ lang }: PricingSectionProps) {
           <div className="px-8 md:px-12 py-5 bg-secondary/50 border-t border-border flex items-center gap-3">
             <Icon name="HeartIcon" size={16} className="text-primary flex-shrink-0" variant="solid" />
             <p className="text-pretty text-sm text-muted-foreground font-medium">
-              {lang === 'es' ? 'Pymio sigue en desarrollo. La app no está lista para gestionar datos reales de un negocio.' : 'Pymio is still in development. The app is not ready to manage real business data.'}
+              {lang === 'es' ? 'Estamos construyendo Pymio para acompañarte en tu día a día.' : 'We are building Pymio to support you in your day-to-day business.'}
             </p>
           </div>
         </div>

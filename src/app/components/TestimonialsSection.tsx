@@ -11,12 +11,12 @@ const personas = {
   es: [
     { icon: 'BuildingStorefrontIcon' as const, title: 'Dueños de negocio', desc: 'La demo muestra ventas, inventario y borradores con datos de ejemplo.' },
     { icon: 'CalculatorIcon' as const, title: 'Contadores', desc: 'Revisa cómo se presentan las ventas y los documentos de prueba.' },
-    { icon: 'MicrophoneIcon' as const, title: 'Comercio local', desc: 'Conoce cómo Habla con Pymi prepara borradores de venta a partir de un comando.' },
+    { icon: 'MicrophoneIcon' as const, title: 'Comercio local', desc: 'Conoce cómo Habla con Pimi prepara borradores de venta a partir de un comando.' },
   ],
   en: [
     { icon: 'BuildingStorefrontIcon' as const, title: 'Business owners', desc: 'The tour shows sample sales, inventory, and document drafts.' },
     { icon: 'CalculatorIcon' as const, title: 'Accountants', desc: 'See how sample sales and test documents are presented.' },
-    { icon: 'MicrophoneIcon' as const, title: 'Local businesses', desc: 'See how Talk to Pymi prepares a sales draft from a command.' },
+    { icon: 'MicrophoneIcon' as const, title: 'Local businesses', desc: 'See how Talk to Pimi prepares a sales draft from a command.' },
   ],
 };
 
@@ -53,8 +53,8 @@ export default function TestimonialsSection({ lang }: TestimonialsSectionProps) 
           </h2>
           <p className="text-pretty text-sm text-muted-foreground max-w-xl mx-auto">
             {lang === 'es'
-              ? 'Estos perfiles ilustran usos posibles; no son testimonios de clientes.'
-              : 'These profiles illustrate possible uses; they are not customer testimonials.'}
+              ? 'Perfiles ilustrativos que muestran distintas formas de explorar Pymio.'
+              : 'Illustrative profiles showing different ways to explore Pymio.'}
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">

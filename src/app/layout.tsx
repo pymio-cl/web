@@ -24,7 +24,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://pymio.cl'),
   title: 'Pymio — Demo de gestión para negocios chilenos',
-  description: 'Explora ejemplos de documentos tributarios, ventas, inventario y registro por voz. Pymio está en desarrollo; no ingreses datos reales.',
+  description: 'Conoce Pymio, una app en desarrollo para simplificar la gestión de negocios. Explora ejemplos de ventas, inventario y registro por voz.',
   icons: {
     icon: [{ url: '/favicon.ico', type: 'image/x-icon' }],
   },

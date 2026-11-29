@@ -48,7 +48,7 @@ const t = {
           'Datos de tu negocio: nombre del negocio, tipo de actividad, ventas registradas, inventario y facturas que ingresas voluntariamente a la app.',
           'Datos de uso: cómo interactúas con la app (funciones usadas, frecuencia, errores) para mejorar la experiencia.',
           'Datos del dispositivo: modelo, sistema operativo y versión de la app para soporte técnico.',
-          'Datos de voz (opcional): si usas Habla con Pymi, procesamos el audio localmente en tu dispositivo. No almacenamos grabaciones de voz en nuestros servidores.',
+          'Datos de voz (opcional): si usas Habla con Pimi, procesamos el audio localmente en tu dispositivo. No almacenamos grabaciones de voz en nuestros servidores.',
         ],
       },
       {
@@ -191,7 +191,7 @@ const t = {
           'Business data: business name, type of activity, recorded sales, inventory, and invoices you voluntarily enter into the app.',
           'Usage data: how you interact with the app (features used, frequency, errors) to improve the experience.',
           'Device data: model, operating system, and app version for technical support.',
-          'Voice data (optional): if you use Talk to Pymi, we process audio locally on your device. We do not store voice recordings on our servers.',
+          'Voice data (optional): if you use Talk to Pimi, we process audio locally on your device. We do not store voice recordings on our servers.',
         ],
       },
       {

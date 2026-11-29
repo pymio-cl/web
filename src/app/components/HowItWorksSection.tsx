@@ -11,13 +11,13 @@ const t = {
   es: {
     eyebrow: 'Qué verás en la demo',
     title:   'Recorre Pymio en tres pasos.',
-    subtitle:'Explora ejemplos de documentos, ventas, inventario y registro por voz. Las cifras son ficticias y los documentos no se envían al SII.',
+    subtitle:'Explora ejemplos de documentos, ventas, inventario y registro por voz con cifras ilustrativas.',
     steps: [
       {
         number: '01',
         icon:   'DocumentTextIcon' as const,
         title:  'Revisa documentos de ejemplo',
-        desc:   'Mira cómo se prepara un borrador de boleta o factura. No se transmite al SII ni tiene validez tributaria.',
+        desc:   'Mira cómo se prepara un borrador de ejemplo de boleta o factura.',
         cta:    'Borradores de demostración',
         color:  'primary',
       },
@@ -25,16 +25,16 @@ const t = {
         number: '02',
         icon:   'PencilSquareIcon' as const,
         title:  'Explora ventas e inventario',
-        desc:   'Revisa un resumen de ventas y alertas de stock con datos de ejemplo, no con información de tu negocio.',
+        desc:   'Descubre un resumen de ventas y alertas de stock a través de ejemplos.',
         cta:    'Cifras ilustrativas',
         color:  'accent',
       },
       {
         number: '03',
         icon:   'MicrophoneIcon' as const,
-        title:  'Conoce Habla con Pymi',
-        desc:   'La app de desarrollo interpreta comandos con Gemini y prepara borradores de venta. Requiere internet y tu propia clave de Gemini.',
-        cta:    'Requiere internet y Gemini',
+        title:  'Conoce Habla con Pimi',
+        desc:   'Con Gemini, la app en desarrollo interpreta comandos de voz y prepara borradores de venta para revisar.',
+        cta:    'Habla, revisa y confirma',
         color:  'primary',
       },
     ],
@@ -43,13 +43,13 @@ const t = {
   en: {
     eyebrow: 'What you will see',
     title:   'Explore Pymio in three steps.',
-    subtitle:'See sample documents, sales, inventory, and voice entry. Figures are illustrative, and documents are not sent to the SII.',
+    subtitle:'Explore sample documents, sales, inventory, and voice entry with illustrative figures.',
     steps: [
       {
         number: '01',
         icon:   'DocumentTextIcon' as const,
         title:  'Review sample documents',
-        desc:   'See how a receipt or invoice draft is prepared. It is not sent to the SII and has no tax validity.',
+        desc:   'See how a sample receipt or invoice draft is prepared.',
         cta:    'Demonstration drafts',
         color:  'primary',
       },
@@ -57,16 +57,16 @@ const t = {
         number: '02',
         icon:   'PencilSquareIcon' as const,
         title:  'Explore sales and inventory',
-        desc:   'Review a sales summary and stock alerts using sample data, not information from your business.',
+        desc:   'Discover a sales summary and stock alerts through examples.',
         cta:    'Illustrative figures',
         color:  'accent',
       },
       {
         number: '03',
         icon:   'MicrophoneIcon' as const,
-        title:  'Explore Talk to Pymi',
-        desc:   'The development app uses Gemini to interpret commands and prepare sales drafts. It requires internet and your own Gemini key.',
-        cta:    'Internet and Gemini required',
+        title:  'Explore Talk to Pimi',
+        desc:   'With Gemini, the app in development interprets voice commands and prepares sales drafts for review.',
+        cta:    'Speak, review, and confirm',
         color:  'primary',
       },
     ],
@@ -107,7 +107,7 @@ export default function HowItWorksSection({ lang }: HowItWorksSectionProps) {
         >
           <p className="text-xs font-bold uppercase tracking-[0.3em] text-accent mb-3">{tx.eyebrow}</p>
           <h2 className="text-hero-md text-white mb-4">{tx.title}</h2>
-          <p className="text-pretty text-base text-white/60 max-w-xl mx-auto leading-relaxed">{tx.subtitle}</p>
+          <p className="text-pretty text-base text-white/80 max-w-xl mx-auto leading-relaxed">{tx.subtitle}</p>
         </div>
 
         {/* Steps grid */}
@@ -123,27 +123,27 @@ export default function HowItWorksSection({ lang }: HowItWorksSectionProps) {
                 <div className="hidden md:block absolute top-14 left-full w-full h-px border-t border-dashed border-white/15 z-0 -translate-x-4" />
               )}
 
-              <div className="relative z-10 bg-white/5 border border-white/10 rounded-2xl p-7 hover:border-accent/40 hover:bg-white/8 transition-all duration-300 h-full flex flex-col">
+              <div className="relative z-10 bg-card border border-border rounded-2xl p-7 hover:border-primary transition-all duration-300 h-full flex flex-col">
                 {/* Number + icon row */}
                 <div className="flex items-start justify-between mb-5">
-                  <span className="text-5xl font-extrabold text-white/10 tracking-tighter leading-none select-none">
+                  <span className="text-5xl font-extrabold text-secondary-foreground tracking-tighter leading-none select-none">
                     {step.number}
                   </span>
                   <div className={`w-12 h-12 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 ${
-                    step.color === 'accent' ? 'bg-accent/20 text-accent' : 'bg-primary/30 text-white'
+                    step.color === 'accent' ? 'bg-accent text-accent-foreground' : 'bg-secondary text-secondary-foreground'
                   }`}>
                     <Icon name={step.icon} size={24} />
                   </div>
                 </div>
 
-                <h3 className="text-xl font-extrabold text-white mb-3 tracking-tight">{step.title}</h3>
-                <p className="text-sm text-white/65 leading-relaxed mb-5 flex-1">{step.desc}</p>
+                <h3 className="text-xl font-extrabold text-foreground mb-3 tracking-tight">{step.title}</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed mb-5 flex-1">{step.desc}</p>
 
                 {/* CTA tag */}
                 <div className="flex items-center gap-2 mt-auto">
                   <span className={`w-1.5 h-1.5 rounded-full ${step.color === 'accent' ? 'bg-accent' : 'bg-primary'}`} />
                   <span className={`text-xs font-bold uppercase tracking-wider ${
-                    step.color === 'accent' ? 'text-accent' : 'text-primary/80'
+                    step.color === 'accent' ? 'text-accent-foreground' : 'text-secondary-foreground'
                   }`}>
                     {step.cta}
                   </span>

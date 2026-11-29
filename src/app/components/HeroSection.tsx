@@ -22,9 +22,9 @@ const t = {
     { value: 'Nacho', label: 'Salidas guiadas' },
     { value: 'Kami', label: 'Estudio de diseño' }],
 
-    storeApple: 'Aún no disponible',
-    storeGoogle: 'Aún no disponible',
-    trust: 'Versión de desarrollo · Usa solo datos de ejemplo'
+    storeApple: 'Próximamente',
+    storeGoogle: 'Próximamente',
+    trust: 'App en desarrollo · Explora el recorrido con ejemplos'
   },
   en: {
     badge: 'Pymio is in development · Made in Chile',
@@ -38,9 +38,9 @@ const t = {
     { value: 'Nacho', label: 'Guided outings' },
     { value: 'Kami', label: 'Design studio' }],
 
-    storeApple: 'Not available yet',
-    storeGoogle: 'Not available yet',
-    trust: 'Development version · Use sample data only'
+    storeApple: 'Coming soon',
+    storeGoogle: 'Coming soon',
+    trust: 'App in development · Explore the tour with examples'
   }
 };
 
@@ -165,7 +165,7 @@ export default function HeroSection({ lang }: HeroSectionProps) {
             <div className="absolute bottom-0 left-0 right-0 p-4">
               <div className="bg-white/15 backdrop-blur-sm rounded-xl p-3 border border-white/20">
                 <div className="flex items-center justify-between mb-2">
-                  <span className="text-white text-[10px] font-bold uppercase tracking-wider opacity-80">{lang === 'es' ? 'Historia ficticia' : 'Fictional story'}</span>
+                  <span className="text-white text-[10px] font-bold uppercase tracking-wider opacity-80">{lang === 'es' ? 'Historia ilustrativa' : 'Illustrative story'}</span>
                 </div>
                 <div className="text-white font-extrabold text-lg leading-none">{tx.stats[activeStatIdx].value}</div>
                 <div className="text-white/70 text-[10px] mt-0.5">{tx.stats[activeStatIdx].label}</div>
@@ -207,7 +207,7 @@ export default function HeroSection({ lang }: HeroSectionProps) {
                 {lang === 'es' ? 'Historias de Pymio' : 'Pymio stories'}
               </p>
               <p className="text-sm text-foreground font-semibold leading-snug max-w-[160px]">
-                {lang === 'es' ? 'Personajes ficticios creados con IA.' : 'Fictional characters created with AI.'}
+                {lang === 'es' ? 'Historias inspiradas en el emprendimiento.' : 'Stories inspired by entrepreneurship.'}
               </p>
             </div>
           </div>

@@ -10,7 +10,7 @@ const copy = {
     eyebrow: 'Historias para acompañarte',
     title: 'Tres maneras de emprender. Un pequeño compañero.',
     intro:
-      'Conoce a Tía Pili, Nacho y Kami. Sus historias son ficticias, creadas con IA, y se inspiran en los desafíos cotidianos de quienes emprenden.',
+      'Conoce a Tía Pili, Nacho y Kami. Sus historias se inspiran en los desafíos cotidianos de quienes emprenden.',
     pimiTitle: 'Y este es Pimi',
     pimiText:
       'Pimi acompaña sus historias. Pymio es la app que estamos construyendo para ayudarles a llevar su negocio, con una interfaz sencilla y la voz como una forma de comenzar.',
@@ -56,7 +56,7 @@ const copy = {
     eyebrow: 'Stories to follow',
     title: 'Three ways to build a business. One little companion.',
     intro:
-      'Meet Tía Pili, Nacho, and Kami. Their fictional, AI-created stories are inspired by the everyday challenges of running a business.',
+      'Meet Tía Pili, Nacho, and Kami. Their stories are inspired by the everyday challenges of running a business.',
     pimiTitle: 'Meet Pimi',
     pimiText:
       'Pimi is their companion. Pymio is the app we are building to help with business tasks, with a simple interface and voice as one way to get started.',

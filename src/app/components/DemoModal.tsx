@@ -24,13 +24,13 @@ const t = {
         tag: 'Documentos de prueba',
         title: 'Revisa borradores de documentos tributarios',
         description:
-          'La app prepara borradores de boletas y facturas, valida el formato del RUT y calcula el IVA. No envía documentos al SII ni tienen validez tributaria.',
-        highlight: 'IVA 19% calculado · RUT validado · Sin envío al SII',
+          'Explora cómo la app prepara borradores de ejemplo de boletas y facturas, valida el formato del RUT y calcula el IVA.',
+        highlight: 'IVA 19% calculado · Formato del RUT validado · Borrador de ejemplo',
         iconBg: 'bg-secondary',
         iconColor: 'text-secondary-foreground',
         icon: 'DocumentTextIcon',
         mockup: {
-          header: 'Nueva Boleta Electrónica',
+          header: 'Borrador de boleta de ejemplo',
           lines: [
             { label: 'Cliente', value: 'Consumidor Final' },
             { label: 'Producto', value: 'Empanadas x12' },
@@ -47,7 +47,7 @@ const t = {
         tag: 'Control de Ventas',
         title: 'Revisa un resumen de ventas',
         description:
-          'Explora un resumen de ventas y alertas de stock. Las cifras de esta vista son ilustrativas y no corresponden a datos de tu negocio.',
+          'Explora un resumen de ventas y alertas de stock con cifras ilustrativas.',
         highlight: 'Resumen visual · Stock de ejemplo',
         iconBg: 'bg-primary/15',
         iconColor: 'text-primary-foreground',
@@ -69,16 +69,16 @@ const t = {
       },
       {
         id: 'voice',
-        tag: 'Habla con Pymi',
+        tag: 'Habla con Pimi',
         title: 'Conoce el registro de ventas por voz',
         description:
-          'La app de desarrollo usa Gemini para interpretar comandos y preparar borradores de venta. Requiere internet y tu propia clave de Gemini.',
-        highlight: 'Español chileno · Requiere internet · Borrador por confirmar',
+          'La app en desarrollo usa Gemini para interpretar comandos y preparar borradores de venta que puedes revisar.',
+        highlight: 'Español chileno · Registro por voz · Borrador por confirmar',
         iconBg: 'bg-accent/20',
         iconColor: 'text-accent-foreground',
         icon: 'MicrophoneIcon',
         mockup: {
-          header: 'Habla con Pymi',
+          header: 'Habla con Pimi',
           conversation: [
             { who: 'user', text: '"Vendí tres panes de molde a mil quinientos"' },
             { who: 'bot', text: 'Borrador: 3× Pan de Molde — $4.500' },
@@ -106,13 +106,13 @@ const t = {
         tag: 'Sample documents',
         title: 'Review tax-document drafts',
         description:
-          'The app prepares receipt and invoice drafts, checks RUT format, and calculates VAT. It does not send documents to the SII, and they have no tax validity.',
-        highlight: '19% VAT calculated · RUT validated · Not sent to SII',
+          'Explore how the app prepares sample receipt and invoice drafts, checks RUT format, and calculates VAT.',
+        highlight: '19% VAT calculated · RUT format checked · Sample draft',
         iconBg: 'bg-secondary',
         iconColor: 'text-secondary-foreground',
         icon: 'DocumentTextIcon',
         mockup: {
-          header: 'New Electronic Invoice',
+          header: 'Sample receipt draft',
           lines: [
             { label: 'Client', value: 'Final Consumer' },
             { label: 'Product', value: 'Empanadas ×12' },
@@ -129,7 +129,7 @@ const t = {
         tag: 'Sales Tracking',
         title: 'Review a sales summary',
         description:
-          'Explore a sales summary and stock alerts. The figures in this view are illustrative and do not represent your business data.',
+          'Explore a sales summary and stock alerts with illustrative figures.',
         highlight: 'Visual summary · Sample stock',
         iconBg: 'bg-primary/15',
         iconColor: 'text-primary-foreground',
@@ -151,16 +151,16 @@ const t = {
       },
       {
         id: 'voice',
-        tag: 'Talk to Pymi',
+        tag: 'Talk to Pimi',
         title: 'See how voice sales entry works',
         description:
-          'The development app uses Gemini to interpret commands and prepare sales drafts. It requires internet and your own Gemini key.',
-        highlight: 'Chilean Spanish · Internet required · Draft needs confirmation',
+          'The app in development uses Gemini to interpret commands and prepare sales drafts for you to review.',
+        highlight: 'Chilean Spanish · Voice entry · Draft needs confirmation',
         iconBg: 'bg-accent/20',
         iconColor: 'text-accent-foreground',
         icon: 'MicrophoneIcon',
         mockup: {
-          header: 'Talk to Pymi',
+          header: 'Talk to Pimi',
           conversation: [
             { who: 'user', text: '"Sold three loaves of bread at fifteen hundred"' },
             { who: 'bot', text: 'Draft: 3× Bread Loaf — $4,500' },

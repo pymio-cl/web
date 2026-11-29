@@ -12,13 +12,13 @@ const t = {
     badge: 'Sobre Pymio',
     heroTitle: 'Una app de gestión en desarrollo para pymes chilenas.',
     heroSubtitle:
-      'Explora ejemplos de ventas, inventario y documentos tributarios. Pymio sigue en desarrollo: sus cifras son ficticias y sus documentos no se envían al SII.',
+      'Explora ejemplos de ventas, inventario y borradores de documentos. Pymio sigue en desarrollo y su recorrido presenta cifras ilustrativas.',
 
     // Mission
     missionLabel: 'Qué estamos creando',
     missionTitle: 'Una forma más clara de revisar la gestión del negocio',
     missionBody:
-      'Quienes llevan un negocio suelen combinar ventas, inventario y documentos tributarios. Pymio está en desarrollo para reunir esas tareas en una app con una interfaz en español chileno. El recorrido web muestra ejemplos: los documentos son borradores, no se envían al SII y no tienen validez tributaria.',
+      'Quienes llevan un negocio suelen combinar ventas, inventario y documentos tributarios. Pymio está en desarrollo para reunir esas tareas en una app con una interfaz en español chileno. El recorrido web presenta borradores de ejemplo para conocer la experiencia.',
 
     // Why
     whyLabel: 'Qué encontrarás en la demo',
@@ -26,22 +26,22 @@ const t = {
       {
         icon: 'MapPinIcon',
         title: 'Documentos de ejemplo',
-        body: 'La demo muestra borradores con RUT e IVA del 19%. No verifica autorizaciones tributarias ni transmite documentos al SII.',
+        body: 'Explora borradores de ejemplo con RUT e IVA del 19%.',
       },
       {
         icon: 'BanknotesIcon',
         title: 'Recorrido sin costo',
-        body: 'Puedes explorar el recorrido web sin crear una cuenta. Los planes y precios futuros aún no se han definido.',
+        body: 'Puedes explorar el recorrido web sin crear una cuenta. Publicaremos los planes y precios próximamente.',
       },
       {
         icon: 'MicrophoneIcon',
         title: 'Registro por voz',
-        body: 'La app usa Gemini para interpretar comandos de venta y preparar borradores. Requiere internet y tu propia clave de Gemini.',
+        body: 'La app usa Gemini para interpretar comandos de venta y preparar borradores para revisar.',
       },
       {
         icon: 'ShieldCheckIcon',
         title: 'Datos de prueba',
-        body: 'Las cifras de la demo son ficticias. No uses la app de desarrollo con información real o sensible.',
+        body: 'Explora el recorrido con cifras y documentos de ejemplo mientras desarrollamos Pymio.',
       },
     ],
 
@@ -62,7 +62,7 @@ const t = {
       {
         year: 'Hoy',
         heading: 'Una demo en evolución',
-        text: 'Seguimos trabajando en Pymio. Por ahora, el recorrido web presenta cifras ilustrativas y documentos de prueba; no representa ventas reales ni operaciones con el SII.',
+        text: 'Seguimos trabajando en Pymio. El recorrido web presenta cifras ilustrativas y borradores de ejemplo para conocer la app.',
       },
     ],
 
@@ -106,7 +106,7 @@ const t = {
 
     // CTA
     ctaTitle: '¿Quieres conocer la demo?',
-    ctaBody: 'Recorre ejemplos de documentos, ventas e inventario. No uses datos reales.',
+    ctaBody: 'Descubre ejemplos de documentos, ventas e inventario en el recorrido.',
     ctaBtn: 'Ver el recorrido',
     ctaSecondary: 'Volver al inicio',
   },
@@ -114,34 +114,34 @@ const t = {
     badge: 'About Pymio',
     heroTitle: 'A business-management app in development for Chilean small businesses.',
     heroSubtitle:
-      'Explore sample sales, inventory, and tax documents. Pymio is still in development: figures are fictional, and documents are not sent to the SII.',
+      'Explore sample sales, inventory, and document drafts. Pymio is still in development, and its tour features illustrative figures.',
 
     missionLabel: 'What we are building',
     missionTitle: 'A clearer way to review day-to-day business activity',
     missionBody:
-      'Running a business often means keeping track of sales, inventory, and tax documents. Pymio is in development to bring these tasks together in an app with a Chilean Spanish interface. The web tour shows examples: documents are drafts, are not sent to the SII, and have no tax validity.',
+      'Running a business often means keeping track of sales, inventory, and tax documents. Pymio is in development to bring these tasks together in an app with a Chilean Spanish interface. The web tour features sample drafts to introduce the experience.',
 
     whyLabel: 'What the demo includes',
     whyCards: [
       {
         icon: 'MapPinIcon',
         title: 'Sample documents',
-        body: 'The demo shows drafts with RUT and 19% VAT examples. It does not verify tax authorization or send documents to the SII.',
+        body: 'Explore sample drafts with RUT and 19% VAT examples.',
       },
       {
         icon: 'BanknotesIcon',
         title: 'Free web tour',
-        body: 'Explore the web tour without creating an account. Future plans and pricing have not been decided.',
+        body: 'Explore the web tour without creating an account. Plans and pricing will be published soon.',
       },
       {
         icon: 'MicrophoneIcon',
         title: 'Voice entry',
-        body: 'The app uses Gemini to interpret sales commands and prepare drafts. It requires internet and your own Gemini key.',
+        body: 'The app uses Gemini to interpret sales commands and prepare drafts for review.',
       },
       {
         icon: 'ShieldCheckIcon',
         title: 'Sample data',
-        body: 'Figures in the demo are fictional. Do not use the development app with real or sensitive information.',
+        body: 'Explore the tour with sample figures and documents while we develop Pymio.',
       },
     ],
 
@@ -161,7 +161,7 @@ const t = {
       {
         year: 'Today',
         heading: 'A demo in progress',
-        text: 'We are continuing to develop Pymio. For now, the web tour shows illustrative figures and sample documents, not real sales or SII operations.',
+        text: 'We are continuing to develop Pymio. The web tour presents illustrative figures and sample drafts to introduce the app.',
       },
     ],
 
@@ -202,7 +202,7 @@ const t = {
     ],
 
     ctaTitle: 'Want to see the demo?',
-    ctaBody: 'Explore sample documents, sales, and inventory. Do not use real data.',
+    ctaBody: 'Discover examples of documents, sales, and inventory in the tour.',
     ctaBtn: 'Take the tour',
     ctaSecondary: 'Back to home',
   },

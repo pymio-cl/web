@@ -11,7 +11,7 @@ const t = {
   es: {
     eyebrow: 'Funciones en desarrollo',
     title:   'Conoce lo que muestra Pymio.',
-    subtitle:'La demo usa datos de ejemplo. La app sigue en desarrollo y no está lista para gestionar un negocio real.',
+    subtitle:'Descubre cómo Pymio está tomando forma a través de ejemplos pensados para acompañarte en tu día a día.',
     features: [
       {
         icon:    'DocumentTextIcon' as const,
@@ -19,7 +19,7 @@ const t = {
         tag:     'Documentos de ejemplo',
         title:   'Boletas y facturas',
         benefit: 'Explora borradores de boletas, facturas, notas de débito y notas de crédito con varios productos.',
-        detail:  'La app valida el formato del RUT y calcula el IVA del 19%. Los borradores no se envían al SII ni tienen validez tributaria.',
+        detail:  'Conoce cómo se valida el formato del RUT y se calcula el IVA del 19% en un borrador de ejemplo.',
         big:     true,
       },
       {
@@ -44,9 +44,9 @@ const t = {
         icon:    'MicrophoneIcon' as const,
         color:   'primary',
         tag:     'Voz con Gemini',
-        title:   'Habla con Pymi',
-        benefit: 'La app de desarrollo interpreta comandos de venta y prepara un borrador para que lo revises.',
-        detail:  'Usa Gemini, requiere internet y tu propia clave de Google AI Studio. No admite comandos de gastos.',
+        title:   'Habla con Pimi',
+        benefit: 'Con tu voz, comienza a registrar una venta de forma sencilla.',
+        detail:  'Con Gemini, transforma lo que dices en un borrador de venta que puedes revisar.',
         big:     true,
       },
     ],
@@ -54,7 +54,7 @@ const t = {
   en: {
     eyebrow: 'Features in development',
     title:   'Explore the Pymio demo.',
-    subtitle:'The demo uses sample data. The app is still in development and is not ready to manage a real business.',
+    subtitle:'Discover how Pymio is taking shape through examples inspired by your day-to-day business.',
     features: [
       {
         icon:    'DocumentTextIcon' as const,
@@ -62,7 +62,7 @@ const t = {
         tag:     'Sample documents',
         title:   'Receipts and invoices',
         benefit: 'Explore receipt, invoice, debit-note, and credit-note drafts with multiple products.',
-        detail:  'The app checks RUT format and calculates 19% VAT. Drafts are not sent to the SII and have no tax validity.',
+        detail:  'See how RUT format is checked and 19% VAT is calculated in a sample draft.',
         big:     true,
       },
       {
@@ -87,9 +87,9 @@ const t = {
         icon:    'MicrophoneIcon' as const,
         color:   'primary',
         tag:     'Voice with Gemini',
-        title:   'Talk to Pymi',
-        benefit: 'The development app interprets sales commands and prepares a draft for you to review.',
-        detail:  'It uses Gemini, requires internet and your own Google AI Studio key, and does not support expense commands.',
+        title:   'Talk to Pimi',
+        benefit: 'Start recording a sale simply by using your voice.',
+        detail:  'With Gemini, turn what you say into a sales draft you can review.',
         big:     true,
       },
     ],
@@ -193,7 +193,7 @@ export default function FeaturesSection({ lang }: FeaturesSectionProps) {
                 <div className="flex items-center gap-2 mb-2">
                   <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
                   <span className="text-xs font-bold text-primary-foreground uppercase tracking-wider">
-                    {lang === 'es' ? 'Ejemplo · no enviado al SII' : 'Sample · not sent to SII'}
+                    {lang === 'es' ? 'Borrador de ejemplo' : 'Sample draft'}
                   </span>
                 </div>
                 <div className="flex items-end gap-1">

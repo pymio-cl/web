@@ -13,7 +13,7 @@ const t = {
     badge: 'Contacto',
     heroTitle: 'Escríbenos a Pymio.',
     heroSubtitle:
-      'Cuéntanos qué necesitas saber sobre la demo. No incluyas datos personales ni información real de tu negocio.',
+      'Cuéntanos tus preguntas, ideas o cómo te gustaría colaborar con Pymio.',
 
     // Form
     formTitle: 'Prepara un correo',
@@ -59,12 +59,12 @@ const t = {
         a: 'No. Al continuar se abre tu aplicación de correo con el mensaje preparado. Debes revisarlo y enviarlo desde allí.',
       },
       {
-        q: '¿Pymio está conectado al SII?',
-        a: 'No. Los documentos que muestra la demo son borradores y no se transmiten al SII ni tienen validez tributaria.',
+        q: '¿Cómo avanza Pymio con el SII?',
+        a: 'Pymio está en proceso de certificación ante el SII. El recorrido presenta borradores de ejemplo.',
       },
       {
-        q: '¿Puedo incluir datos reales en mi consulta?',
-        a: 'No incluyas información personal ni datos reales o sensibles de tu negocio.',
+        q: '¿Sobre qué puedo consultar?',
+        a: 'Puedes escribirnos sobre el recorrido, las funciones en desarrollo o posibles colaboraciones.',
       },
     ],
 
@@ -74,13 +74,13 @@ const t = {
       {
         icon: 'DocumentTextIcon',
         title: 'Documentos de ejemplo',
-        body: 'La demo muestra borradores. No se conecta al SII ni emite documentos tributarios válidos.',
+        body: 'Conoce los borradores de ejemplo y consulta sobre el proceso de certificación ante el SII.',
         tag: 'sii',
       },
       {
         icon: 'WrenchScrewdriverIcon',
         title: 'Uso de la demo',
-        body: 'Consulta sobre los ejemplos de ventas, inventario o el recorrido de Habla con Pymi.',
+        body: 'Consulta sobre los ejemplos de ventas, inventario o el recorrido de Habla con Pimi.',
         tag: 'technical',
       },
       {
@@ -95,7 +95,7 @@ const t = {
     badge: 'Contact',
     heroTitle: 'Email Pymio.',
     heroSubtitle:
-      'Ask us about the demo. Do not include personal information or real business data.',
+      'Share your questions, ideas, or how you would like to collaborate with Pymio.',
 
     formTitle: 'Prepare an email',
     formSubtitle: 'Continue to open your email app with the message ready to review and send.',
@@ -138,12 +138,12 @@ const t = {
         a: 'No. Continuing opens your email app with the message prepared. Review and send it from there.',
       },
       {
-        q: 'Is Pymio connected to the SII?',
-        a: 'No. Documents in the demo are drafts. They are not sent to the SII and have no tax validity.',
+        q: 'How is Pymio progressing with the SII?',
+        a: 'Pymio is in the SII certification process. The tour features sample drafts.',
       },
       {
-        q: 'Can I include real data in my question?',
-        a: 'Do not include personal information or real or sensitive business data.',
+        q: 'What can I ask about?',
+        a: 'You can write to us about the tour, features in development, or potential collaborations.',
       },
     ],
 
@@ -152,13 +152,13 @@ const t = {
       {
         icon: 'DocumentTextIcon',
         title: 'Sample documents',
-        body: 'The demo shows drafts. It does not connect to the SII or issue valid tax documents.',
+        body: 'Explore sample drafts and ask about the SII certification process.',
         tag: 'sii',
       },
       {
         icon: 'WrenchScrewdriverIcon',
         title: 'Using the demo',
-        body: 'Ask about the sales, inventory, or Talk to Pymi examples in the tour.',
+        body: 'Ask about the sales, inventory, or Talk to Pimi examples in the tour.',
         tag: 'technical',
       },
       {
