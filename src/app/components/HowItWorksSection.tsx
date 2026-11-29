@@ -32,7 +32,7 @@ const t = {
       {
         number: '03',
         icon:   'MicrophoneIcon' as const,
-        title:  'Conoce Voz Pymio',
+        title:  'Conoce Habla con Pymi',
         desc:   'La app de desarrollo interpreta comandos con Gemini y prepara borradores de venta. Requiere internet y tu propia clave de Gemini.',
         cta:    'Requiere internet y Gemini',
         color:  'primary',
@@ -64,7 +64,7 @@ const t = {
       {
         number: '03',
         icon:   'MicrophoneIcon' as const,
-        title:  'Meet Voz Pymio',
+        title:  'Explore Talk to Pymi',
         desc:   'The development app uses Gemini to interpret commands and prepare sales drafts. It requires internet and your own Gemini key.',
         cta:    'Internet and Gemini required',
         color:  'primary',

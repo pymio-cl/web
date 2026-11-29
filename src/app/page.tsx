@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import HeroSection from './components/HeroSection';
+import StoriesSection from './components/StoriesSection';
 import FeaturesSection from './components/FeaturesSection';
 import HowItWorksSection from './components/HowItWorksSection';
 import TestimonialsSection from './components/TestimonialsSection';
@@ -20,6 +21,7 @@ export default function HomePage() {
 
       <main>
         <HeroSection lang={lang} />
+        <StoriesSection lang={lang} />
         <FeaturesSection lang={lang} />
         <HowItWorksSection lang={lang} />
         <TestimonialsSection lang={lang} />

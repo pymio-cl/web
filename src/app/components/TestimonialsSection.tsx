@@ -11,12 +11,12 @@ const personas = {
   es: [
     { icon: 'BuildingStorefrontIcon' as const, title: 'Dueños de negocio', desc: 'La demo muestra ventas, inventario y borradores con datos de ejemplo.' },
     { icon: 'CalculatorIcon' as const, title: 'Contadores', desc: 'Revisa cómo se presentan las ventas y los documentos de prueba.' },
-    { icon: 'MicrophoneIcon' as const, title: 'Comercio local', desc: 'Conoce cómo Voz Pymio prepara borradores de venta a partir de un comando.' },
+    { icon: 'MicrophoneIcon' as const, title: 'Comercio local', desc: 'Conoce cómo Habla con Pymi prepara borradores de venta a partir de un comando.' },
   ],
   en: [
     { icon: 'BuildingStorefrontIcon' as const, title: 'Business owners', desc: 'The tour shows sample sales, inventory, and document drafts.' },
     { icon: 'CalculatorIcon' as const, title: 'Accountants', desc: 'See how sample sales and test documents are presented.' },
-    { icon: 'MicrophoneIcon' as const, title: 'Local businesses', desc: 'See how Voz Pymio prepares a sales draft from a command.' },
+    { icon: 'MicrophoneIcon' as const, title: 'Local businesses', desc: 'See how Talk to Pymi prepares a sales draft from a command.' },
   ],
 };
 

@@ -69,7 +69,7 @@ const t = {
       },
       {
         id: 'voice',
-        tag: 'Asistente de Voz',
+        tag: 'Habla con Pymi',
         title: 'Conoce el registro de ventas por voz',
         description:
           'La app de desarrollo usa Gemini para interpretar comandos y preparar borradores de venta. Requiere internet y tu propia clave de Gemini.',
@@ -78,7 +78,7 @@ const t = {
         iconColor: 'text-accent-foreground',
         icon: 'MicrophoneIcon',
         mockup: {
-          header: 'Asistente de Voz Pymio',
+          header: 'Habla con Pymi',
           conversation: [
             { who: 'user', text: '"Vendí tres panes de molde a mil quinientos"' },
             { who: 'bot', text: 'Borrador: 3× Pan de Molde — $4.500' },
@@ -151,7 +151,7 @@ const t = {
       },
       {
         id: 'voice',
-        tag: 'Voice Assistant',
+        tag: 'Talk to Pymi',
         title: 'See how voice sales entry works',
         description:
           'The development app uses Gemini to interpret commands and prepare sales drafts. It requires internet and your own Gemini key.',
@@ -160,7 +160,7 @@ const t = {
         iconColor: 'text-accent-foreground',
         icon: 'MicrophoneIcon',
         mockup: {
-          header: 'Pymio Voice Assistant',
+          header: 'Talk to Pymi',
           conversation: [
             { who: 'user', text: '"Sold three loaves of bread at fifteen hundred"' },
             { who: 'bot', text: 'Draft: 3× Bread Loaf — $4,500' },

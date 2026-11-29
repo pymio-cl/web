@@ -11,6 +11,7 @@ interface HeaderProps {
 
 const t = {
   es: {
+    stories:     'Historias',
     features:    'Funciones',
     howItWorks:  'Cómo funciona',
     testimonials:'Para quién es',
@@ -21,6 +22,7 @@ const t = {
     download:    'Ver el recorrido',
   },
   en: {
+    stories:     'Stories',
     features:    'Features',
     howItWorks:  'How It Works',
     testimonials:'Who it\'s for',
@@ -55,6 +57,7 @@ export default function Header({ lang, onLangChange }: HeaderProps) {
   }, [menuOpen]);
 
   const navLinks = [
+    { href: '/#historias',   label: t[lang].stories },
     { href: '#features',     label: t[lang].features },
     { href: '#how-it-works', label: t[lang].howItWorks },
     { href: '#testimonials', label: t[lang].testimonials },
@@ -81,12 +84,12 @@ export default function Header({ lang, onLangChange }: HeaderProps) {
           </a>
 
           {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-1 rounded-full border border-white/60 bg-white/50 px-2 py-1.5 shadow-[0_10px_25px_rgba(31,47,58,0.04)] backdrop-blur-sm">
+          <nav className="hidden xl:flex items-center gap-1 rounded-full border border-white/60 bg-white/50 px-2 py-1.5 shadow-[0_10px_25px_rgba(31,47,58,0.04)] backdrop-blur-sm">
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="px-4 py-2 text-sm font-semibold text-muted-foreground hover:text-primary rounded-full hover:bg-secondary transition-all duration-200"
+                className="px-2.5 py-2 text-sm font-semibold text-muted-foreground hover:text-primary rounded-full hover:bg-secondary transition-all duration-200"
               >
                 {link.label}
               </a>
@@ -94,7 +97,7 @@ export default function Header({ lang, onLangChange }: HeaderProps) {
           </nav>
 
           {/* Right: Lang toggle + CTA */}
-          <div className="hidden lg:flex items-center gap-3">
+          <div className="hidden xl:flex items-center gap-3">
             {/* Language Toggle */}
             <div className="flex items-center gap-1 bg-white/70 rounded-full p-1 border border-border shadow-sm backdrop-blur-sm">
               <button
@@ -126,9 +129,10 @@ export default function Header({ lang, onLangChange }: HeaderProps) {
 
           {/* Mobile hamburger */}
           <button
-            className="lg:hidden p-2 rounded-lg text-foreground hover:bg-muted transition-colors"
+            className="xl:hidden p-2 rounded-lg text-foreground hover:bg-muted transition-colors"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle menu"
+            aria-expanded={menuOpen}
           >
             <Icon name={menuOpen ? 'XMarkIcon' : 'Bars3Icon'} size={24} />
           </button>
@@ -138,7 +142,7 @@ export default function Header({ lang, onLangChange }: HeaderProps) {
       {/* Mobile Menu Overlay */}
       {menuOpen && (
         <div
-          className="fixed inset-0 z-40 bg-background/95 backdrop-blur-md flex flex-col pt-24 px-6 pb-8"
+          className="fixed inset-0 z-40 bg-background/95 backdrop-blur-md flex flex-col overflow-y-auto pt-24 px-6 pb-8"
           onClick={() => setMenuOpen(false)}
         >
           <nav className="flex flex-col gap-1 mb-8">

@@ -10,14 +10,14 @@ interface CTABannerSectionProps {
 const t = {
   es: {
     title:    'Conoce el recorrido de Pymio.',
-    subtitle: 'Revisa ejemplos de documentos, ventas, inventario y Voz Pymio. Las cifras son ficticias; no ingreses datos reales.',
+    subtitle: 'Revisa ejemplos de documentos, ventas, inventario y Habla con Pymi. Las cifras son ficticias; no ingreses datos reales.',
     cta1:     'Ver el recorrido',
     cta2:     'Cómo funciona',
     note:     'App de desarrollo · Aún no disponible en tiendas',
   },
   en: {
     title:    'Explore the Pymio tour.',
-    subtitle: 'See sample documents, sales, inventory, and Voz Pymio. Figures are fictional; do not enter real business data.',
+    subtitle: 'See sample documents, sales, inventory, and Talk to Pymi. Figures are fictional; do not enter real business data.',
     cta1:     'Take the tour',
     cta2:     'How it works',
     note:     'Development app · Not available in app stores yet',

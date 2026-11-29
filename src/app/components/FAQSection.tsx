@@ -17,7 +17,7 @@ const t = {
         a: 'Todavía no. La demo prepara borradores con el formato y el IVA correspondientes, pero no se transmiten al SII ni tienen validez tributaria.',
       },
       {
-        q: '¿El Asistente de Voz entiende el español chileno?',
+        q: '¿Habla con Pymi entiende el español chileno?',
         a: 'La app de desarrollo usa Gemini para interpretar comandos en español de Chile y preparar borradores de venta. Necesitas internet y tu propia clave de Google AI Studio. El texto del comando se envía a Google para interpretarlo.',
       },
       {
@@ -43,7 +43,7 @@ const t = {
         a: 'Not yet. The demo prepares drafts with the applicable format and VAT, but they are not transmitted to the SII and have no tax validity.',
       },
       {
-        q: 'Does the Voice Assistant understand Chilean Spanish?',
+        q: 'Does Talk to Pymi understand Chilean Spanish?',
         a: 'The development app uses Gemini to interpret commands in Chilean Spanish and prepare sales drafts. It requires internet and your own Google AI Studio key. Command text is sent to Google for interpretation.',
       },
       {

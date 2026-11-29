@@ -80,7 +80,7 @@ const t = {
       {
         icon: 'WrenchScrewdriverIcon',
         title: 'Uso de la demo',
-        body: 'Consulta sobre los ejemplos de ventas, inventario o el recorrido de Voz Pymio.',
+        body: 'Consulta sobre los ejemplos de ventas, inventario o el recorrido de Habla con Pymi.',
         tag: 'technical',
       },
       {
@@ -158,7 +158,7 @@ const t = {
       {
         icon: 'WrenchScrewdriverIcon',
         title: 'Using the demo',
-        body: 'Ask about the sales, inventory, or Voz Pymio examples in the tour.',
+        body: 'Ask about the sales, inventory, or Talk to Pymi examples in the tour.',
         tag: 'technical',
       },
       {

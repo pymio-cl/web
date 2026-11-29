@@ -1,7 +1,7 @@
 'use client';
 
-import React, { useEffect, useRef, useState } from 'react';
-import AppImage from '@/components/ui/AppImage';
+import React, { useState } from 'react';
+import Image from 'next/image';
 import Icon from '@/components/ui/AppIcon';
 import DemoModal from './DemoModal';
 
@@ -11,32 +11,32 @@ interface HeroSectionProps {
 
 const t = {
   es: {
-    badge: 'Demo de desarrollo · Para negocios chilenos',
-    headline1: 'Tu negocio,',
-    headline2: 'bajo control.',
-    sub: 'Explora ejemplos de documentos tributarios, ventas, inventario y registro de ventas por voz. Las cifras son ilustrativas; no ingreses datos reales.',
+    badge: 'Pymio está en desarrollo · Hecho en Chile',
+    headline1: 'Cada negocio',
+    headline2: 'tiene una historia.',
+    sub: 'Conoce a Pili, Nacho y Kami mientras imaginamos una forma más simple de llevar un negocio, incluso usando la voz.',
     cta1: 'Ver el recorrido',
-    cta2: 'Ver cómo funciona',
+    cta2: 'Conoce sus historias',
     stats: [
-    { value: '4', label: 'Tipos de documento de ejemplo' },
-    { value: '19%', label: 'IVA en borradores' },
-    { value: 'ES · EN', label: 'Disponible en dos idiomas' }],
+    { value: 'Pili', label: 'Panadería de barrio' },
+    { value: 'Nacho', label: 'Salidas guiadas' },
+    { value: 'Kami', label: 'Estudio de diseño' }],
 
     storeApple: 'Aún no disponible',
     storeGoogle: 'Aún no disponible',
     trust: 'Versión de desarrollo · Usa solo datos de ejemplo'
   },
   en: {
-    badge: 'Development demo · For Chilean businesses',
-    headline1: 'Your business,',
-    headline2: 'in control.',
-    sub: 'Explore sample tax documents, sales, inventory, and voice sales entry. Figures are illustrative; do not enter real business data.',
+    badge: 'Pymio is in development · Made in Chile',
+    headline1: 'Every business',
+    headline2: 'has a story.',
+    sub: 'Meet Pili, Nacho, and Kami as we imagine a simpler way to manage a business, including by voice.',
     cta1: 'Take the tour',
-    cta2: 'See how it works',
+    cta2: 'Meet their stories',
     stats: [
-    { value: '4', label: 'Sample document types' },
-    { value: '19%', label: 'VAT in sample drafts' },
-    { value: 'ES · EN', label: 'Available in two languages' }],
+    { value: 'Pili', label: 'Neighborhood bakery' },
+    { value: 'Nacho', label: 'Guided outings' },
+    { value: 'Kami', label: 'Design studio' }],
 
     storeApple: 'Not available yet',
     storeGoogle: 'Not available yet',
@@ -45,55 +45,29 @@ const t = {
 };
 
 const statImages = [
-'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80',
-'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80',
-'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&q=80'];
+'/assets/images/stories/pili-sonriente.webp',
+'/assets/images/stories/nacho-sonriente.webp',
+'/assets/images/stories/kami.webp'];
 
 
 export default function HeroSection({ lang }: HeroSectionProps) {
   const tx = t[lang];
   const [activeStatIdx, setActiveStatIdx] = useState(0);
-  const [imgSrc, setImgSrc] = useState(statImages[0]);
-  const [imgVisible, setImgVisible] = useState(true);
-  const heroRef = useRef<HTMLElement>(null);
-  const [parallaxY, setParallaxY] = useState(0);
   const [demoOpen, setDemoOpen] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      if (heroRef.current) {
-        setParallaxY(window.scrollY * 0.18);
-      }
-    };
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
-  const handleStatClick = (idx: number) => {
-    if (idx === activeStatIdx) return;
-    setImgVisible(false);
-    setTimeout(() => {
-      setActiveStatIdx(idx);
-      setImgSrc(statImages[idx]);
-      setImgVisible(true);
-    }, 350);
-  };
 
   return (
     <section
-      ref={heroRef}
       id="hero"
       className="relative min-h-screen flex flex-col overflow-hidden bg-background">
       
       {/* Background layers */}
       <div className="absolute inset-0 grid-bg-light opacity-60 pointer-events-none" />
       <div
-        className="absolute -top-32 -left-32 w-[600px] h-[600px] blob-primary animate-morph pointer-events-none"
-        style={{ transform: `translateY(${parallaxY * 0.4}px)` }} />
+        className="absolute -top-32 -left-32 w-[600px] h-[600px] blob-primary animate-morph motion-reduce:animate-none pointer-events-none" />
       
       <div
-        className="absolute -bottom-20 -right-20 w-[500px] h-[500px] blob-accent animate-morph pointer-events-none"
-        style={{ animationDelay: '3s', transform: `translateY(${-parallaxY * 0.2}px)` }} />
+        className="absolute -bottom-20 -right-20 w-[500px] h-[500px] blob-accent animate-morph motion-reduce:animate-none pointer-events-none"
+        style={{ animationDelay: '3s' }} />
       
       <div className="noise-overlay absolute inset-0 pointer-events-none" />
 
@@ -105,12 +79,11 @@ export default function HeroSection({ lang }: HeroSectionProps) {
 
         {/* ── LEFT: Headline + CTAs ── */}
         <div
-          className="lg:col-span-5 flex flex-col justify-center z-20"
-          style={{ animation: 'fadeSlideIn 0.8s ease-out 0.1s both' }}>
+          className="lg:col-span-5 flex flex-col justify-center z-20">
           
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-white/80 text-foreground px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider mb-6 self-start border border-primary/15 shadow-[0_10px_25px_rgba(124,207,232,0.18)]">
-            <span className="w-2 h-2 rounded-full bg-brand-turquoise animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-brand-turquoise animate-pulse motion-reduce:animate-none" />
             {tx.badge}
           </div>
 
@@ -135,7 +108,7 @@ export default function HeroSection({ lang }: HeroSectionProps) {
               {tx.cta1}
             </button>
             <a
-              href="#how-it-works"
+              href="#historias"
               className="soft-button-secondary px-7 py-4 text-base"
             >
               <Icon name="PlayCircleIcon" size={20} />
@@ -169,34 +142,33 @@ export default function HeroSection({ lang }: HeroSectionProps) {
 
         {/* ── CENTER: Phone mockup ── */}
         <div
-          className="lg:col-span-4 flex items-center justify-center relative py-10 lg:py-0"
-          style={{ animation: 'fadeSlideIn 1s ease-out 0.25s both' }}>
+          className="lg:col-span-4 flex items-center justify-center relative py-10 lg:py-0">
           
           {/* Glow rings */}
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-            <div className="w-64 h-64 rounded-full border border-primary/10 animate-pulse-ring" />
-            <div className="w-80 h-80 rounded-full border border-accent/8 animate-pulse-ring absolute" style={{ animationDelay: '0.8s' }} />
+            <div className="w-64 h-64 rounded-full border border-primary/10 animate-pulse-ring motion-reduce:animate-none" />
+            <div className="w-80 h-80 rounded-full border border-accent/8 animate-pulse-ring motion-reduce:animate-none absolute" style={{ animationDelay: '0.8s' }} />
           </div>
 
           {/* Phone container — oval shape */}
-          <div className="relative z-10 w-56 md:w-64 aspect-[9/19] rounded-[3rem] overflow-hidden phone-shadow border-4 border-white/80 animate-float-phone">
-            <AppImage
-              src={imgSrc}
-              alt="Illustrative image for the Pymio business-management demo"
+          <div className="relative z-10 w-56 md:w-64 aspect-[9/19] rounded-[3rem] overflow-hidden phone-shadow border-4 border-white/80 animate-float-phone motion-reduce:animate-none">
+            <Image
+              src={statImages[activeStatIdx]}
+              alt={`${tx.stats[activeStatIdx].value} ${lang === 'es' ? 'con Pimi' : 'with Pimi'}`}
               fill
-              className={`object-cover transition-opacity duration-300 ${imgVisible ? 'opacity-100' : 'opacity-0'}`}
+              sizes="256px"
+              className="object-cover"
               priority />
             
-            {/* App UI overlay */}
+            {/* Character label */}
             <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent" />
             <div className="absolute bottom-0 left-0 right-0 p-4">
               <div className="bg-white/15 backdrop-blur-sm rounded-xl p-3 border border-white/20">
                 <div className="flex items-center justify-between mb-2">
-                  <span className="text-white text-[10px] font-bold uppercase tracking-wider opacity-80">{lang === 'es' ? 'Ventas · Ejemplo' : 'Sales · Sample'}</span>
-                  <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
+                  <span className="text-white text-[10px] font-bold uppercase tracking-wider opacity-80">{lang === 'es' ? 'Historia ficticia' : 'Fictional story'}</span>
                 </div>
-                <div className="text-white font-extrabold text-lg leading-none">$284.500</div>
-                <div className="text-white/70 text-[10px] mt-0.5">{lang === 'es' ? 'Cifra ilustrativa' : 'Illustrative figure'}</div>
+                <div className="text-white font-extrabold text-lg leading-none">{tx.stats[activeStatIdx].value}</div>
+                <div className="text-white/70 text-[10px] mt-0.5">{tx.stats[activeStatIdx].label}</div>
               </div>
             </div>
           </div>
@@ -204,20 +176,21 @@ export default function HeroSection({ lang }: HeroSectionProps) {
 
         {/* ── RIGHT: Interactive stats sidebar ── */}
         <div
-          className="lg:col-span-3 flex flex-col relative z-20 lg:pl-6"
-          style={{ animation: 'fadeSlideIn 0.8s ease-out 0.4s both' }}>
+          className="lg:col-span-3 flex flex-col relative z-20 lg:pl-6">
           
           {/* Vertical beam border */}
           <div className="beam-border-v hidden lg:block" />
 
           <div className="flex flex-row lg:flex-col gap-4 lg:gap-0 justify-around lg:justify-between h-full lg:pb-8 lg:pt-8">
             {tx.stats.map((stat, idx) =>
-            <div
+            <button
+              type="button"
               key={idx}
-              className={`stat-item ${activeStatIdx === idx ? 'active' : ''} ${
+              aria-pressed={activeStatIdx === idx}
+              className={`stat-item focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring ${activeStatIdx === idx ? 'active' : ''} ${
               idx > 0 ? 'lg:border-t border-border/40 lg:border-dashed lg:pt-8' : ''} flex-1 lg:flex-none text-center lg:text-left`
               }
-              onClick={() => handleStatClick(idx)}>
+              onClick={() => setActiveStatIdx(idx)}>
               
                 <span className="stat-value block text-3xl md:text-5xl font-extrabold tracking-tighter text-muted-foreground transition-colors leading-none">
                   {stat.value}
@@ -225,16 +198,16 @@ export default function HeroSection({ lang }: HeroSectionProps) {
                 <span className="block text-xs text-muted-foreground uppercase tracking-wider mt-1.5 font-semibold">
                   {stat.label}
                 </span>
-              </div>
+              </button>
             )}
 
             {/* Profile / trust signal */}
             <div className="hidden lg:block lg:border-t border-border/40 border-dashed lg:pt-8">
               <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground mb-2">
-                {lang === 'es' ? 'Recorrido ilustrativo' : 'Illustrative tour'}
+                {lang === 'es' ? 'Historias de Pymio' : 'Pymio stories'}
               </p>
               <p className="text-sm text-foreground font-semibold leading-snug max-w-[160px]">
-                {lang === 'es' ? 'Perfiles y cifras de ejemplo.' : 'Sample profiles and figures.'}
+                {lang === 'es' ? 'Personajes ficticios creados con IA.' : 'Fictional characters created with AI.'}
               </p>
             </div>
           </div>
@@ -247,7 +220,7 @@ export default function HeroSection({ lang }: HeroSectionProps) {
           <span className="text-xs font-medium text-muted-foreground uppercase tracking-widest">
             {lang === 'es' ? 'Sigue explorando' : 'Keep exploring'}
           </span>
-          <Icon name="ChevronDownIcon" size={20} className="text-muted-foreground animate-bounce" />
+          <Icon name="ChevronDownIcon" size={20} className="text-muted-foreground animate-bounce motion-reduce:animate-none" />
         </div>
       </div>
 
