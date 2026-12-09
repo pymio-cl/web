@@ -12,7 +12,7 @@ interface DemoModalProps {
 const t = {
   es: {
     title: 'Recorrido por Pymio',
-    subtitle: 'Demo de desarrollo · Cifras ilustrativas',
+    subtitle: 'Recorrido guiado con ejemplos',
     close: 'Cerrar',
     prev: 'Anterior',
     next: 'Siguiente',
@@ -21,34 +21,56 @@ const t = {
     steps: [
       {
         id: 'sii',
-        tag: 'Documentos de prueba',
-        title: 'Revisa borradores de documentos tributarios',
+        tag: 'Boletas, facturas y notas',
+        title: 'Emite boletas, facturas y notas sin enredos',
         description:
-          'Explora cómo la app prepara borradores de ejemplo de boletas y facturas, valida el formato del RUT y calcula el IVA.',
-        highlight: 'IVA 19% calculado · Formato del RUT validado · Borrador de ejemplo',
+          'Guarda un borrador para revisar o emite boletas, facturas, notas de débito y crédito con el IVA del 19% calculado. Al emitir, descargas y compartes el PDF con timbre electrónico aprobado por el SII (en este recorrido web solo ves un ejemplo).',
+        highlight: 'IVA 19% calculado · PDF con timbre del SII · Listo para compartir',
         iconBg: 'bg-secondary',
         iconColor: 'text-secondary-foreground',
         icon: 'DocumentTextIcon',
         mockup: {
-          header: 'Borrador de boleta de ejemplo',
+          header: 'Documento tributario de ejemplo',
           lines: [
             { label: 'Cliente', value: 'Consumidor Final' },
             { label: 'Producto', value: 'Empanadas x12' },
-            { label: 'Monto', value: '$14.400' },
-            { label: 'IVA (19%)', value: '$2.304' },
+            { label: 'Monto neto', value: '$14.400' },
+            { label: 'IVA (19%)', value: '$2.736' },
           ],
-          total: '$16.704',
-          badge: 'Borrador de ejemplo',
+          total: '$17.136',
+          badge: 'PDF con timbre aprobado · Ejemplo',
+          badgeColor: 'bg-secondary text-secondary-foreground',
+        },
+      },
+      {
+        id: 'po',
+        tag: 'Órdenes de compra',
+        title: 'Órdenes de compra con el logo de tu negocio',
+        description:
+          'Crea pedidos comerciales ordenados para tus proveedores con tu propio logo, detalle de productos y totales, listos en PDF para descargar o compartir por correo o WhatsApp.',
+        highlight: 'Tu propio logo · PDF descargable · Listo para proveedores',
+        iconBg: 'bg-primary/15',
+        iconColor: 'text-primary-foreground',
+        icon: 'ClipboardDocumentCheckIcon',
+        mockup: {
+          header: 'Orden de compra · Tu logo',
+          lines: [
+            { label: 'Proveedor', value: 'Molino del Sur' },
+            { label: 'Producto', value: 'Harina 25 kg ×4' },
+            { label: 'Formato', value: 'PDF listo para enviar' },
+          ],
+          total: '$96.000',
+          badge: 'PDF con tu logo · Ejemplo',
           badgeColor: 'bg-secondary text-secondary-foreground',
         },
       },
       {
         id: 'sales',
-        tag: 'Control de Ventas',
-        title: 'Revisa un resumen de ventas',
+        tag: 'Tus ventas',
+        title: 'Tu semana clara de un vistazo',
         description:
-          'Explora un resumen de ventas y alertas de stock con cifras ilustrativas.',
-        highlight: 'Resumen visual · Stock de ejemplo',
+          'Sin planillas ni cálculos difíciles: mira cuánto vendiste cada día y qué productos conviene reponer, usando cifras de ejemplo.',
+        highlight: 'Fácil de leer · Sin planillas · Cifras de ejemplo',
         iconBg: 'bg-primary/15',
         iconColor: 'text-primary-foreground',
         icon: 'ChartBarIcon',
@@ -63,17 +85,17 @@ const t = {
             { day: 'Sáb', pct: 90, val: '$135k' },
           ],
           total: 'Ejemplo',
-          badge: 'Cifras ilustrativas',
+          badge: 'Cifras de ejemplo',
           badgeColor: 'bg-secondary text-secondary-foreground',
         },
       },
       {
         id: 'voice',
         tag: 'Habla con Pimi',
-        title: 'Conoce el registro de ventas por voz',
+        title: 'Cuéntale una venta con tu voz',
         description:
-          'La app en desarrollo usa Gemini para interpretar comandos y preparar borradores de venta que puedes revisar.',
-        highlight: 'Español chileno · Registro por voz · Borrador por confirmar',
+          'Con conexión a internet, le hablas a Pimi con tus propias palabras en español chileno. Pimi prepara un borrador ordenado y espera tu confirmación antes de guardar.',
+        highlight: 'Español chileno · Con tu voz · Tú siempre confirmas',
         iconBg: 'bg-accent/20',
         iconColor: 'text-accent-foreground',
         icon: 'MicrophoneIcon',
@@ -85,7 +107,7 @@ const t = {
             { who: 'user', text: '"Y dos jugos naturales a dos mil"' },
             { who: 'bot', text: 'Borrador: 2× Jugo Natural — $4.000' },
           ],
-          total: 'Total de borradores de ejemplo: $8.500',
+          total: 'Total del borrador de ejemplo: $8.500',
           badge: 'Ejemplo',
           badgeColor: 'bg-accent/20 text-accent-foreground',
         },
@@ -94,7 +116,7 @@ const t = {
   },
   en: {
     title: 'Explore Pymio',
-    subtitle: 'Development demo · Illustrative figures',
+    subtitle: 'Guided tour with examples',
     close: 'Close',
     prev: 'Previous',
     next: 'Next',
@@ -103,34 +125,56 @@ const t = {
     steps: [
       {
         id: 'sii',
-        tag: 'Sample documents',
-        title: 'Review tax-document drafts',
+        tag: 'Receipts, invoices & notes',
+        title: 'Issue receipts, invoices, and notes simply',
         description:
-          'Explore how the app prepares sample receipt and invoice drafts, checks RUT format, and calculates VAT.',
-        highlight: '19% VAT calculated · RUT format checked · Sample draft',
+          'Save a draft for review or issue receipts, invoices, debit notes, and credit notes with 19% VAT calculated. Once issued, download and share the PDF with an SII-approved electronic stamp (this web tour shows an example only).',
+        highlight: '19% VAT calculated · SII-stamped PDF · Ready to share',
         iconBg: 'bg-secondary',
         iconColor: 'text-secondary-foreground',
         icon: 'DocumentTextIcon',
         mockup: {
-          header: 'Sample receipt draft',
+          header: 'Sample tax document',
           lines: [
             { label: 'Client', value: 'Final Consumer' },
             { label: 'Product', value: 'Empanadas ×12' },
-            { label: 'Amount', value: '$14,400' },
-            { label: 'VAT (19%)', value: '$2,304' },
+            { label: 'Net amount', value: '$14,400' },
+            { label: 'VAT (19%)', value: '$2,736' },
           ],
-          total: '$16,704',
-          badge: 'Sample draft',
+          total: '$17,136',
+          badge: 'PDF with approved stamp · Sample',
+          badgeColor: 'bg-secondary text-secondary-foreground',
+        },
+      },
+      {
+        id: 'po',
+        tag: 'Purchase orders',
+        title: 'Purchase orders with your business logo',
+        description:
+          'Create tidy commercial orders for your suppliers with your own logo, item lines, and totals, ready as a PDF to download or share via email or WhatsApp.',
+        highlight: 'Your own logo · Downloadable PDF · Supplier-ready',
+        iconBg: 'bg-primary/15',
+        iconColor: 'text-primary-foreground',
+        icon: 'ClipboardDocumentCheckIcon',
+        mockup: {
+          header: 'Purchase order · Your logo',
+          lines: [
+            { label: 'Supplier', value: 'Molino del Sur' },
+            { label: 'Product', value: 'Flour 25 kg ×4' },
+            { label: 'Format', value: 'PDF ready to send' },
+          ],
+          total: '$96,000',
+          badge: 'PDF with your logo · Sample',
           badgeColor: 'bg-secondary text-secondary-foreground',
         },
       },
       {
         id: 'sales',
-        tag: 'Sales Tracking',
-        title: 'Review a sales summary',
+        tag: 'Your sales',
+        title: 'Your week clear at a glance',
         description:
-          'Explore a sales summary and stock alerts with illustrative figures.',
-        highlight: 'Visual summary · Sample stock',
+          'No spreadsheets or hard math: see how much you sold each day and which products need restocking, using sample figures.',
+        highlight: 'Easy to read · No spreadsheets · Sample figures',
         iconBg: 'bg-primary/15',
         iconColor: 'text-primary-foreground',
         icon: 'ChartBarIcon',
@@ -145,17 +189,17 @@ const t = {
             { day: 'Sat', pct: 90, val: '$135k' },
           ],
           total: 'Sample',
-          badge: 'Illustrative figures',
+          badge: 'Sample figures',
           badgeColor: 'bg-secondary text-secondary-foreground',
         },
       },
       {
         id: 'voice',
         tag: 'Talk to Pimi',
-        title: 'See how voice sales entry works',
+        title: 'Record a sale with your voice',
         description:
-          'The app in development uses Gemini to interpret commands and prepare sales drafts for you to review.',
-        highlight: 'Chilean Spanish · Voice entry · Draft needs confirmation',
+          'With an internet connection, you speak to Pimi in your own Chilean Spanish words. Pimi prepares a neat draft and waits for your confirmation before saving.',
+        highlight: 'Chilean Spanish · With your voice · You always confirm',
         iconBg: 'bg-accent/20',
         iconColor: 'text-accent-foreground',
         icon: 'MicrophoneIcon',
@@ -167,7 +211,7 @@ const t = {
             { who: 'user', text: '"And two fresh juices at two thousand"' },
             { who: 'bot', text: 'Draft: 2× Fresh Juice — $4,000' },
           ],
-          total: 'Sample drafts total: $8,500',
+          total: 'Sample draft total: $8,500',
           badge: 'Sample',
           badgeColor: 'bg-accent/20 text-accent-foreground',
         },
@@ -202,7 +246,9 @@ function SIIMockup({ step }: { step: Step }) {
           <span className="font-bold text-foreground text-sm">Total</span>
           <span className="font-extrabold text-foreground text-base">{mockup.total}</span>
         </div>
-        <div className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold ${mockup.badgeColor}`}>
+        <div
+          className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold ${mockup.badgeColor}`}
+        >
           {mockup.badge}
         </div>
       </div>
@@ -222,7 +268,9 @@ function SalesMockup({ step }: { step: Step }) {
     <div className="bg-card rounded-2xl shadow-lg border border-border overflow-hidden w-full max-w-xs mx-auto">
       <div className="bg-foreground px-4 py-3 flex justify-between items-center">
         <p className="text-white font-bold text-sm">{mockup.header}</p>
-        <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-white/15 text-white">{mockup.total}</span>
+        <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-white/15 text-white">
+          {mockup.total}
+        </span>
       </div>
       <div className="p-4">
         <div className="flex items-end gap-1.5 h-24 mb-3">
@@ -237,7 +285,9 @@ function SalesMockup({ step }: { step: Step }) {
             </div>
           ))}
         </div>
-        <div className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold ${mockup.badgeColor}`}>
+        <div
+          className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold ${mockup.badgeColor}`}
+        >
           {mockup.badge}
         </div>
       </div>
@@ -262,13 +312,12 @@ function VoiceMockup({ step }: { step: Step }) {
       </div>
       <div className="p-4 space-y-2.5">
         {mockup.conversation.map((msg, i) => (
-          <div
-            key={i}
-            className={`flex ${msg.who === 'user' ? 'justify-end' : 'justify-start'}`}
-          >
+          <div key={i} className={`flex ${msg.who === 'user' ? 'justify-end' : 'justify-start'}`}>
             <div
               className={`max-w-[85%] px-3 py-2 rounded-2xl text-xs font-medium leading-snug ${
-                msg.who === 'user' ?'bg-secondary text-secondary-foreground rounded-br-sm' :'bg-muted text-foreground rounded-bl-sm'
+                msg.who === 'user'
+                  ? 'bg-secondary text-secondary-foreground rounded-br-sm'
+                  : 'bg-muted text-foreground rounded-bl-sm'
               }`}
             >
               {msg.text}
@@ -283,8 +332,46 @@ function VoiceMockup({ step }: { step: Step }) {
   );
 }
 
+function PurchaseOrderMockup({ step }: { step: Step }) {
+  const mockup = step.mockup as {
+    header: string;
+    lines: { label: string; value: string }[];
+    total: string;
+    badge: string;
+    badgeColor: string;
+  };
+  return (
+    <div className="bg-card rounded-2xl shadow-lg border border-border overflow-hidden w-full max-w-xs mx-auto">
+      <div className="bg-foreground px-4 py-3 flex items-center justify-between gap-2">
+        <p className="text-white font-bold text-sm">{mockup.header}</p>
+        <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-white/15 text-white">
+          PDF
+        </span>
+      </div>
+      <div className="p-4 space-y-2.5">
+        {mockup.lines.map((line, i) => (
+          <div key={i} className="flex justify-between items-center text-sm">
+            <span className="text-muted-foreground">{line.label}</span>
+            <span className="font-semibold text-foreground">{line.value}</span>
+          </div>
+        ))}
+        <div className="border-t border-dashed border-border pt-2.5 flex justify-between items-center">
+          <span className="font-bold text-foreground text-sm">Total</span>
+          <span className="font-extrabold text-foreground text-base">{mockup.total}</span>
+        </div>
+        <div
+          className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold ${mockup.badgeColor}`}
+        >
+          {mockup.badge}
+        </div>
+      </div>
+    </div>
+  );
+}
+
 function StepMockup({ step }: { step: Step }) {
   if (step.id === 'sii') return <SIIMockup step={step} />;
+  if (step.id === 'po') return <PurchaseOrderMockup step={step} />;
   if (step.id === 'sales') return <SalesMockup step={step} />;
   return <VoiceMockup step={step} />;
 }
@@ -296,17 +383,14 @@ export default function DemoModal({ isOpen, onClose, lang }: DemoModalProps) {
   const [visible, setVisible] = useState(true);
   const totalSteps = tx.steps.length;
 
-  const goTo = useCallback(
-    (idx: number, dir: 'left' | 'right') => {
-      setAnimDir(dir);
-      setVisible(false);
-      setTimeout(() => {
-        setCurrentStep(idx);
-        setVisible(true);
-      }, 220);
-    },
-    []
-  );
+  const goTo = useCallback((idx: number, dir: 'left' | 'right') => {
+    setAnimDir(dir);
+    setVisible(false);
+    setTimeout(() => {
+      setCurrentStep(idx);
+      setVisible(true);
+    }, 220);
+  }, []);
 
   const handleNext = () => {
     if (currentStep < totalSteps - 1) goTo(currentStep + 1, 'right');
@@ -339,7 +423,9 @@ export default function DemoModal({ isOpen, onClose, lang }: DemoModalProps) {
 
   const slideClass = visible
     ? 'opacity-100 translate-x-0'
-    : animDir === 'right' ?'opacity-0 translate-x-6' :'opacity-0 -translate-x-6';
+    : animDir === 'right'
+      ? 'opacity-0 translate-x-6'
+      : 'opacity-0 -translate-x-6';
 
   return (
     <div
@@ -349,14 +435,10 @@ export default function DemoModal({ isOpen, onClose, lang }: DemoModalProps) {
       aria-label={tx.title}
     >
       {/* Backdrop */}
-      <div
-        className="absolute inset-0 bg-black/60 backdrop-blur-sm"
-        onClick={onClose}
-      />
+      <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={onClose} />
 
       {/* Modal panel */}
       <div className="relative z-10 w-full max-w-2xl bg-card rounded-3xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
-
         {/* Header */}
         <div className="flex items-center justify-between px-6 pt-5 pb-4 border-b border-border">
           <div>
@@ -373,7 +455,7 @@ export default function DemoModal({ isOpen, onClose, lang }: DemoModalProps) {
         </div>
 
         {/* Step indicators */}
-        <div className="flex items-center gap-2 px-6 pt-4">
+        <div className="flex flex-wrap items-center gap-2 px-6 pt-4">
           {tx.steps.map((s, i) => (
             <button
               key={s.id}
@@ -382,7 +464,8 @@ export default function DemoModal({ isOpen, onClose, lang }: DemoModalProps) {
                 i === currentStep
                   ? 'bg-foreground text-white shadow-sm'
                   : i < currentStep
-                  ? 'bg-secondary text-secondary-foreground' :'bg-muted text-muted-foreground border border-border'
+                    ? 'bg-secondary text-secondary-foreground'
+                    : 'bg-muted text-muted-foreground border border-border'
               }`}
             >
               {i < currentStep && (
@@ -401,19 +484,16 @@ export default function DemoModal({ isOpen, onClose, lang }: DemoModalProps) {
           className={`flex-1 overflow-y-auto px-6 py-5 transition-all duration-200 ${slideClass}`}
         >
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
-
             {/* Left: Text */}
             <div className="flex flex-col gap-4">
-              <div className={`inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full text-xs font-bold ${step.iconBg} ${step.iconColor}`}>
+              <div
+                className={`inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full text-xs font-bold ${step.iconBg} ${step.iconColor}`}
+              >
                 <Icon name={step.icon as Parameters<typeof Icon>[0]['name']} size={14} />
                 {step.tag}
               </div>
-              <h3 className="text-xl font-extrabold text-foreground leading-snug">
-                {step.title}
-              </h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                {step.description}
-              </p>
+              <h3 className="text-xl font-extrabold text-foreground leading-snug">{step.title}</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed">{step.description}</p>
               <div className={`flex flex-wrap gap-1.5`}>
                 {step.highlight.split(' · ').map((h, i) => (
                   <span
@@ -453,14 +533,14 @@ export default function DemoModal({ isOpen, onClose, lang }: DemoModalProps) {
           </button>
 
           {isLast ? (
-            <a
-              href="/#hero"
+            <button
+              type="button"
               onClick={onClose}
               className="flex items-center gap-2 px-6 py-2.5 rounded-xl text-sm font-bold bg-primary text-primary-foreground hover:bg-secondary transition-colors shadow-md"
             >
-              <Icon name="ArrowDownTrayIcon" size={16} />
+              <Icon name="CheckIcon" size={16} />
               {tx.finish}
-            </a>
+            </button>
           ) : (
             <button
               onClick={handleNext}

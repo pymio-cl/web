@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useRef, useEffect } from 'react';
+import Link from 'next/link';
 import Icon from '@/components/ui/AppIcon';
 
 interface FAQSectionProps {
@@ -10,53 +11,61 @@ interface FAQSectionProps {
 const t = {
   es: {
     eyebrow: 'Preguntas frecuentes',
-    title:   'Respuestas sobre la demo.',
+    title: 'Tus dudas, respondidas en simple.',
     faqs: [
       {
-        q: '¿Cómo avanza Pymio con el SII?',
-        a: 'Pymio está en proceso de certificación ante el SII. En el recorrido puedes explorar borradores de ejemplo y el cálculo de IVA.',
+        q: '¿Necesito saber de tecnología para usar Pymio?',
+        a: 'Para nada. Estamos diseñando Pymio justamente para personas que quieren dedicarse a su negocio y no pelear con el celular. Usa palabras de todos los días, pasos cortos y tú siempre revisas y confirmas antes de guardar.',
       },
       {
-        q: '¿Habla con Pimi entiende el español chileno?',
-        a: 'La app en desarrollo usa Gemini para interpretar comandos en español de Chile y preparar borradores de venta. El texto del comando se envía a Google para interpretarlo.',
+        q: '¿Cómo funciona Habla con Pimi? ¿Me va a entender?',
+        a: 'Le hablas con naturalidad, en español de Chile, como a alguien de confianza. Con conexión a internet, Pimi ordena lo que dijiste en un borrador de venta o gasto para que lo revises con calma y decidas si guardarlo. Nunca guardamos grabaciones de tu voz.',
       },
       {
-        q: '¿Qué puedo conocer en el recorrido?',
-        a: 'Puedes explorar ejemplos de documentos, ventas, inventario y registro por voz mientras desarrollamos Pymio.',
+        q: '¿Pymio emite boletas, facturas y PDFs con timbre del SII?',
+        a: 'Sí. En la app ya puedes guardar borradores y emitir boletas, facturas, notas de débito y notas de crédito, además de descargar y compartir sus PDFs con timbre electrónico aprobado por el SII. También puedes emitir órdenes de compra personalizadas con tu logo. Para abrir la emisión real al público general estamos cerrando el último trámite formal ante el SII; cuando te sumes, cada negocio activa su propia autorización con nuestra guía paso a paso. Este recorrido web solo usa ejemplos.',
       },
       {
-        q: '¿Para quién estamos creando Pymio?',
-        a: 'Para emprendedores y pequeños negocios que buscan una forma más simple de organizar su trabajo, tanto si atienden a empresas como a personas.',
+        q: '¿Pymio declara o paga mis impuestos (F29) por mí?',
+        a: 'No. Pymio te muestra una referencia ordenada de tu mes para que sepas dónde estás parado y te acompaña hacia sii.cl para que revises y declares con tranquilidad o junto a tu contador. Nunca te pediremos tu Clave Tributaria ni tu ClaveÚnica.',
       },
       {
-        q: '¿Cuánto cuesta y dónde puedo usarla?',
-        a: 'El recorrido web es gratuito. La app está en desarrollo y llegará próximamente a las tiendas. Publicaremos sus planes y precios pronto.',
+        q: '¿Mis datos y mis claves están seguros?',
+        a: 'Sí. Tus datos son tuyos y nunca los vendemos ni los compartimos con publicidad. Nunca te pediremos claves personales del SII y nada importante se guarda o envía sin tu confirmación explícita.',
+      },
+      {
+        q: '¿Cuándo estará disponible y cuánto cuesta?',
+        a: 'Hoy puedes explorar este recorrido web gratis y sin registrarte. Seguimos afinando la app para que sea lo más fácil posible; cuando esté lista en las tiendas avisaremos su lanzamiento y sus planes con total claridad.',
       },
     ],
   },
   en: {
     eyebrow: 'Frequently asked questions',
-    title:   'About the demo.',
+    title: 'Your questions, answered simply.',
     faqs: [
       {
-        q: 'How is Pymio progressing with the SII?',
-        a: 'Pymio is in the SII certification process. In the tour, you can explore sample drafts and VAT calculations.',
+        q: 'Do I need to be good with technology to use Pymio?',
+        a: 'Not at all. We’re designing Pymio for people who want to focus on their business instead of fighting with an app. It uses everyday language, short steps, and you always review and confirm before saving.',
       },
       {
-        q: 'Does Talk to Pimi understand Chilean Spanish?',
-        a: 'The app in development uses Gemini to interpret commands in Chilean Spanish and prepare sales drafts. Command text is sent to Google for interpretation.',
+        q: 'How does Talk to Pimi work? Will it understand me?',
+        a: 'You speak naturally, in everyday Chilean Spanish. With an internet connection, Pimi turns what you say into a neat sales or expense draft so you can review it calmly and choose whether to save it. We never store voice recordings.',
       },
       {
-        q: 'What can I explore in the tour?',
-        a: 'You can explore examples of documents, sales, inventory, and voice entry while we develop Pymio.',
+        q: 'Does Pymio issue receipts, invoices, and SII-stamped PDFs?',
+        a: 'Yes. The app already lets you save drafts and issue receipts, invoices, debit notes, and credit notes, plus download and share their PDFs with an SII-approved electronic stamp. You can also issue custom purchase orders with your own logo. Before opening live public issuance, we are completing the final formal step with the SII; when you join, each business activates its own SII authorization with our step-by-step guidance. This web tour uses examples only.',
       },
       {
-        q: 'Who are we building Pymio for?',
-        a: 'For entrepreneurs and small businesses looking for a simpler way to organize their work, whether they serve businesses or individuals.',
+        q: 'Does Pymio file or pay my taxes (F29) for me?',
+        a: 'No. Pymio shows an organized monthly estimate so you know where you stand and guides you to sii.cl to review and file calmly yourself or with your accountant. We will never ask for your Clave Tributaria or ClaveÚnica.',
       },
       {
-        q: 'How much does it cost, and where can I use it?',
-        a: 'The web tour is free. The app is in development and coming soon to app stores. Plans and pricing will be published soon.',
+        q: 'Are my data and passwords safe?',
+        a: 'Yes. Your data belongs to you, and we never sell it or share it with advertisers. We never ask for your SII passwords, and nothing important is saved or sent without your explicit confirmation.',
+      },
+      {
+        q: 'When will it be available and how much does it cost?',
+        a: 'Today you can explore this web tour for free with no signup. We’re still polishing the app to make it as easy as possible; once it’s ready for app stores, we’ll announce launch timing and clear plans.',
       },
     ],
   },
@@ -70,11 +79,15 @@ export default function FAQSection({ lang }: FAQSectionProps) {
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
-        entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add('animate'); });
+        entries.forEach((e) => {
+          if (e.isIntersecting) e.target.classList.add('animate');
+        });
       },
       { threshold: 0.1 }
     );
-    sectionRef.current?.querySelectorAll('.animate-on-scroll').forEach((el) => observer.observe(el));
+    sectionRef.current
+      ?.querySelectorAll('.animate-on-scroll')
+      .forEach((el) => observer.observe(el));
     return () => observer.disconnect();
   }, []);
 
@@ -92,7 +105,9 @@ export default function FAQSection({ lang }: FAQSectionProps) {
           className="text-center mb-14 animate-on-scroll opacity-100"
           style={{ animation: 'fadeSlideIn 0.7s ease-out 0s both' }}
         >
-          <p className="text-xs font-bold uppercase tracking-[0.3em] text-accent-foreground mb-3">{tx.eyebrow}</p>
+          <p className="text-xs font-bold uppercase tracking-[0.3em] text-accent-foreground mb-3">
+            {tx.eyebrow}
+          </p>
           <h2 className="text-hero-md text-foreground">{tx.title}</h2>
         </div>
 
@@ -112,13 +127,21 @@ export default function FAQSection({ lang }: FAQSectionProps) {
                 <span className="text-base font-bold text-foreground pr-4 group-hover:text-primary transition-colors leading-snug">
                   {faq.q}
                 </span>
-                <div className={`flex-shrink-0 w-8 h-8 rounded-full border border-border flex items-center justify-center transition-all duration-300 ${
-                  openIdx === idx ? 'bg-primary border-primary rotate-45' : 'group-hover:border-primary/40'
-                }`}>
+                <div
+                  className={`flex-shrink-0 w-8 h-8 rounded-full border border-border flex items-center justify-center transition-all duration-300 ${
+                    openIdx === idx
+                      ? 'bg-primary border-primary rotate-45'
+                      : 'group-hover:border-primary/40'
+                  }`}
+                >
                   <Icon
                     name="PlusIcon"
                     size={16}
-                    className={openIdx === idx ? 'text-white' : 'text-muted-foreground group-hover:text-primary'}
+                    className={
+                      openIdx === idx
+                        ? 'text-white'
+                        : 'text-muted-foreground group-hover:text-primary'
+                    }
                   />
                 </div>
               </button>
@@ -126,7 +149,9 @@ export default function FAQSection({ lang }: FAQSectionProps) {
               <div className={`faq-answer ${openIdx === idx ? 'open' : ''}`}>
                 <div className="px-6 pb-6 pt-0">
                   <div className="h-px bg-border mb-4" />
-                  <p className="text-sm text-muted-foreground leading-relaxed font-medium">{faq.a}</p>
+                  <p className="text-sm text-muted-foreground leading-relaxed font-medium">
+                    {faq.a}
+                  </p>
                 </div>
               </div>
             </div>
@@ -148,6 +173,33 @@ export default function FAQSection({ lang }: FAQSectionProps) {
             <Icon name="EnvelopeIcon" size={16} />
             {lang === 'es' ? 'Escríbenos a hola@pymio.cl' : 'Write to us at hola@pymio.cl'}
           </a>
+          <p className="text-xs text-muted-foreground mt-6">
+            {lang === 'es' ? (
+              <>
+                ¿Quieres revisar los detalles legales o de privacidad? Mira nuestra{' '}
+                <Link href="/privacy" className="underline hover:text-foreground">
+                  Política de Privacidad
+                </Link>{' '}
+                y{' '}
+                <Link href="/terms" className="underline hover:text-foreground">
+                  Términos de Servicio
+                </Link>
+                .
+              </>
+            ) : (
+              <>
+                Want the full legal or privacy details? Read our{' '}
+                <Link href="/privacy" className="underline hover:text-foreground">
+                  Privacy Policy
+                </Link>{' '}
+                and{' '}
+                <Link href="/terms" className="underline hover:text-foreground">
+                  Terms of Service
+                </Link>
+                .
+              </>
+            )}
+          </p>
         </div>
       </div>
     </section>

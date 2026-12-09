@@ -9,6 +9,7 @@ package-lock.json
 
 # Next.js build output
 .next/
+.next-dev/
 out/
 
 # Production build
@@ -40,3 +41,4 @@ jest-test-results.json
 .github/skills/*
 # Optional: if using TurboRepo or monorepo
 turbo/
+/.github/skills/*

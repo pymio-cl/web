@@ -3,72 +3,73 @@
 import React, { useState } from 'react';
 import Image from 'next/image';
 import Icon from '@/components/ui/AppIcon';
-import DemoModal from './DemoModal';
 
 interface HeroSectionProps {
   lang: 'es' | 'en';
+  onOpenDemo: () => void;
 }
 
 const t = {
   es: {
-    badge: 'Pymio está en desarrollo · Hecho en Chile',
+    badge: 'En desarrollo · Pensado para tu tranquilidad',
     headline1: 'Cada negocio',
     headline2: 'tiene una historia.',
-    sub: 'Conoce a Pili, Nacho y Kami mientras imaginamos una forma más simple de llevar un negocio, incluso usando la voz.',
+    sub: 'Llevar tu negocio no tiene por qué ser complicado. En Pymio puedes emitir boletas, facturas, notas y órdenes de compra con tu logo, compartir PDFs con timbre del SII y registrar ventas usando tu voz.',
     cta1: 'Ver el recorrido',
     cta2: 'Conoce sus historias',
     stats: [
-    { value: 'Pili', label: 'Panadería de barrio' },
-    { value: 'Nacho', label: 'Salidas guiadas' },
-    { value: 'Kami', label: 'Estudio de diseño' }],
+      { value: 'Pili', label: 'Panadería de barrio' },
+      { value: 'Nacho', label: 'Salidas guiadas' },
+      { value: 'Kami', label: 'Estudio de diseño' },
+    ],
 
     storeApple: 'Próximamente',
     storeGoogle: 'Próximamente',
-    trust: 'App en desarrollo · Explora el recorrido con ejemplos'
+    trust: 'Sin trámites ni registros · Explora el recorrido con ejemplos',
   },
   en: {
-    badge: 'Pymio is in development · Made in Chile',
+    badge: 'In development · Built for peace of mind',
     headline1: 'Every business',
     headline2: 'has a story.',
-    sub: 'Meet Pili, Nacho, and Kami as we imagine a simpler way to manage a business, including by voice.',
+    sub: 'Running your business shouldn’t feel overwhelming. With Pymio you can issue receipts, invoices, notes, and custom purchase orders with your logo, share SII-stamped PDFs, and log sales with your voice.',
     cta1: 'Take the tour',
     cta2: 'Meet their stories',
     stats: [
-    { value: 'Pili', label: 'Neighborhood bakery' },
-    { value: 'Nacho', label: 'Guided outings' },
-    { value: 'Kami', label: 'Design studio' }],
+      { value: 'Pili', label: 'Neighborhood bakery' },
+      { value: 'Nacho', label: 'Guided outings' },
+      { value: 'Kami', label: 'Design studio' },
+    ],
 
     storeApple: 'Coming soon',
     storeGoogle: 'Coming soon',
-    trust: 'App in development · Explore the tour with examples'
-  }
+    trust: 'No signup needed · Explore the tour with examples',
+  },
 };
 
 const statImages = [
-'/assets/images/stories/pili-sonriente.webp',
-'/assets/images/stories/nacho-sonriente.webp',
-'/assets/images/stories/kami.webp'];
+  '/assets/images/stories/pili-sonriente.webp',
+  '/assets/images/stories/nacho-sonriente.webp',
+  '/assets/images/stories/kami.webp',
+];
 
-
-export default function HeroSection({ lang }: HeroSectionProps) {
+export default function HeroSection({ lang, onOpenDemo }: HeroSectionProps) {
   const tx = t[lang];
   const [activeStatIdx, setActiveStatIdx] = useState(0);
-  const [demoOpen, setDemoOpen] = useState(false);
 
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex flex-col overflow-hidden bg-background">
-      
+      className="relative min-h-screen flex flex-col overflow-hidden bg-background"
+    >
       {/* Background layers */}
       <div className="absolute inset-0 grid-bg-light opacity-60 pointer-events-none" />
-      <div
-        className="absolute -top-32 -left-32 w-[600px] h-[600px] blob-primary animate-morph motion-reduce:animate-none pointer-events-none" />
-      
+      <div className="absolute -top-32 -left-32 w-[600px] h-[600px] blob-primary animate-morph motion-reduce:animate-none pointer-events-none" />
+
       <div
         className="absolute -bottom-20 -right-20 w-[500px] h-[500px] blob-accent animate-morph motion-reduce:animate-none pointer-events-none"
-        style={{ animationDelay: '3s' }} />
-      
+        style={{ animationDelay: '3s' }}
+      />
+
       <div className="noise-overlay absolute inset-0 pointer-events-none" />
 
       {/* Beam border bottom */}
@@ -76,11 +77,8 @@ export default function HeroSection({ lang }: HeroSectionProps) {
 
       {/* Main grid */}
       <div className="relative z-10 max-w-7xl mx-auto px-5 md:px-8 w-full flex-1 grid grid-cols-1 lg:grid-cols-12 gap-8 pt-28 pb-16 items-center">
-
         {/* ── LEFT: Headline + CTAs ── */}
-        <div
-          className="lg:col-span-5 flex flex-col justify-center z-20">
-          
+        <div className="lg:col-span-5 flex flex-col justify-center z-20">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-white/80 text-foreground px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider mb-6 self-start border border-primary/15 shadow-[0_10px_25px_rgba(124,207,232,0.18)]">
             <span className="w-2 h-2 rounded-full bg-brand-turquoise animate-pulse motion-reduce:animate-none" />
@@ -101,17 +99,14 @@ export default function HeroSection({ lang }: HeroSectionProps) {
             <button
               type="button"
               id="download"
-              onClick={() => setDemoOpen(true)}
+              onClick={onOpenDemo}
               className="soft-button-primary px-7 py-4 text-base"
             >
-              <Icon name="ArrowDownTrayIcon" size={20} variant="solid" />
+              <Icon name="PlayCircleIcon" size={20} variant="solid" />
               {tx.cta1}
             </button>
-            <a
-              href="#historias"
-              className="soft-button-secondary px-7 py-4 text-base"
-            >
-              <Icon name="PlayCircleIcon" size={20} />
+            <a href="#historias" className="soft-button-secondary px-7 py-4 text-base">
+              <Icon name="BookOpenIcon" size={20} />
               {tx.cta2}
             </a>
           </div>
@@ -122,32 +117,35 @@ export default function HeroSection({ lang }: HeroSectionProps) {
           {/* Store badges */}
           <div className="flex items-center gap-3 mt-5">
             {[
-            { icon: 'DevicePhoneMobileIcon' as const, label: tx.storeApple, sub: 'iOS' },
-            { icon: 'DevicePhoneMobileIcon' as const, label: tx.storeGoogle, sub: 'Android' }].
-            map((store) =>
-            <a
-              key={store.sub}
-              href="#features"
-              className="flex items-center gap-2.5 bg-white/80 text-foreground px-4 py-2.5 rounded-xl border border-border shadow-[0_10px_25px_rgba(31,47,58,0.05)] hover:bg-primary hover:text-primary-foreground transition-all duration-200 group">
-              
+              { icon: 'DevicePhoneMobileIcon' as const, label: tx.storeApple, sub: 'iOS' },
+              { icon: 'DevicePhoneMobileIcon' as const, label: tx.storeGoogle, sub: 'Android' },
+            ].map((store) => (
+              <a
+                key={store.sub}
+                href="#features"
+                className="flex items-center gap-2.5 bg-white/80 text-foreground px-4 py-2.5 rounded-xl border border-border shadow-[0_10px_25px_rgba(31,47,58,0.05)] hover:bg-primary hover:text-primary-foreground transition-all duration-200 group"
+              >
                 <Icon name={store.icon} size={18} className="opacity-80" />
                 <div>
-                  <div className="text-[9px] opacity-60 uppercase tracking-wider leading-none">{store.sub}</div>
+                  <div className="text-[9px] opacity-60 uppercase tracking-wider leading-none">
+                    {store.sub}
+                  </div>
                   <div className="text-xs font-bold leading-tight">{store.label}</div>
                 </div>
               </a>
-            )}
+            ))}
           </div>
         </div>
 
         {/* ── CENTER: Phone mockup ── */}
-        <div
-          className="lg:col-span-4 flex items-center justify-center relative py-10 lg:py-0">
-          
+        <div className="lg:col-span-4 flex items-center justify-center relative py-10 lg:py-0">
           {/* Glow rings */}
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
             <div className="w-64 h-64 rounded-full border border-primary/10 animate-pulse-ring motion-reduce:animate-none" />
-            <div className="w-80 h-80 rounded-full border border-accent/8 animate-pulse-ring motion-reduce:animate-none absolute" style={{ animationDelay: '0.8s' }} />
+            <div
+              className="w-80 h-80 rounded-full border border-accent/8 animate-pulse-ring motion-reduce:animate-none absolute"
+              style={{ animationDelay: '0.8s' }}
+            />
           </div>
 
           {/* Phone container — oval shape */}
@@ -158,40 +156,45 @@ export default function HeroSection({ lang }: HeroSectionProps) {
               fill
               sizes="256px"
               className="object-cover"
-              priority />
-            
+              priority
+            />
+
             {/* Character label */}
             <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent" />
             <div className="absolute bottom-0 left-0 right-0 p-4">
               <div className="bg-white/15 backdrop-blur-sm rounded-xl p-3 border border-white/20">
                 <div className="flex items-center justify-between mb-2">
-                  <span className="text-white text-[10px] font-bold uppercase tracking-wider opacity-80">{lang === 'es' ? 'Historia ilustrativa' : 'Illustrative story'}</span>
+                  <span className="text-white text-[10px] font-bold uppercase tracking-wider opacity-80">
+                    {lang === 'es' ? 'Historia de ejemplo' : 'Example story'}
+                  </span>
                 </div>
-                <div className="text-white font-extrabold text-lg leading-none">{tx.stats[activeStatIdx].value}</div>
-                <div className="text-white/70 text-[10px] mt-0.5">{tx.stats[activeStatIdx].label}</div>
+                <div className="text-white font-extrabold text-lg leading-none">
+                  {tx.stats[activeStatIdx].value}
+                </div>
+                <div className="text-white/70 text-[10px] mt-0.5">
+                  {tx.stats[activeStatIdx].label}
+                </div>
               </div>
             </div>
           </div>
         </div>
 
         {/* ── RIGHT: Interactive stats sidebar ── */}
-        <div
-          className="lg:col-span-3 flex flex-col relative z-20 lg:pl-6">
-          
+        <div className="lg:col-span-3 flex flex-col relative z-20 lg:pl-6">
           {/* Vertical beam border */}
           <div className="beam-border-v hidden lg:block" />
 
           <div className="flex flex-row lg:flex-col gap-4 lg:gap-0 justify-around lg:justify-between h-full lg:pb-8 lg:pt-8">
-            {tx.stats.map((stat, idx) =>
-            <button
-              type="button"
-              key={idx}
-              aria-pressed={activeStatIdx === idx}
-              className={`stat-item focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring ${activeStatIdx === idx ? 'active' : ''} ${
-              idx > 0 ? 'lg:border-t border-border/40 lg:border-dashed lg:pt-8' : ''} flex-1 lg:flex-none text-center lg:text-left`
-              }
-              onClick={() => setActiveStatIdx(idx)}>
-              
+            {tx.stats.map((stat, idx) => (
+              <button
+                type="button"
+                key={idx}
+                aria-pressed={activeStatIdx === idx}
+                className={`stat-item focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring ${activeStatIdx === idx ? 'active' : ''} ${
+                  idx > 0 ? 'lg:border-t border-border/40 lg:border-dashed lg:pt-8' : ''
+                } flex-1 lg:flex-none text-center lg:text-left`}
+                onClick={() => setActiveStatIdx(idx)}
+              >
                 <span className="stat-value block text-3xl md:text-5xl font-extrabold tracking-tighter text-muted-foreground transition-colors leading-none">
                   {stat.value}
                 </span>
@@ -199,15 +202,17 @@ export default function HeroSection({ lang }: HeroSectionProps) {
                   {stat.label}
                 </span>
               </button>
-            )}
+            ))}
 
             {/* Profile / trust signal */}
             <div className="hidden lg:block lg:border-t border-border/40 border-dashed lg:pt-8">
               <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground mb-2">
-                {lang === 'es' ? 'Historias de Pymio' : 'Pymio stories'}
+                {lang === 'es' ? 'Sin enredos técnicos' : 'No tech jargon'}
               </p>
-              <p className="text-sm text-foreground font-semibold leading-snug max-w-[160px]">
-                {lang === 'es' ? 'Historias inspiradas en el emprendimiento.' : 'Stories inspired by entrepreneurship.'}
+              <p className="text-sm text-foreground font-semibold leading-snug max-w-[180px]">
+                {lang === 'es'
+                  ? 'Hecho para que te sientas tranquilo con la tecnología.'
+                  : 'Made so technology feels calm and approachable.'}
               </p>
             </div>
           </div>
@@ -220,11 +225,13 @@ export default function HeroSection({ lang }: HeroSectionProps) {
           <span className="text-xs font-medium text-muted-foreground uppercase tracking-widest">
             {lang === 'es' ? 'Sigue explorando' : 'Keep exploring'}
           </span>
-          <Icon name="ChevronDownIcon" size={20} className="text-muted-foreground animate-bounce motion-reduce:animate-none" />
+          <Icon
+            name="ChevronDownIcon"
+            size={20}
+            className="text-muted-foreground animate-bounce motion-reduce:animate-none"
+          />
         </div>
       </div>
-
-      <DemoModal isOpen={demoOpen} onClose={() => setDemoOpen(false)} lang={lang} />
-    </section>);
-
+    </section>
+  );
 }

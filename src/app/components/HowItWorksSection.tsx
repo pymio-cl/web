@@ -5,87 +5,94 @@ import Icon from '@/components/ui/AppIcon';
 
 interface HowItWorksSectionProps {
   lang: 'es' | 'en';
+  onOpenDemo: () => void;
 }
 
 const t = {
   es: {
-    eyebrow: 'Qué verás en la demo',
-    title:   'Recorre Pymio en tres pasos.',
-    subtitle:'Explora ejemplos de documentos, ventas, inventario y registro por voz con cifras ilustrativas.',
+    eyebrow: 'Simple y a tu ritmo',
+    title: 'Tres pasos para sentirte tranquilo.',
+    subtitle:
+      'No necesitas saber de computación ni memorizar menús. Así estamos pensando el día a día con Pymio (con ejemplos para que lo conozcas hoy).',
     steps: [
       {
         number: '01',
-        icon:   'DocumentTextIcon' as const,
-        title:  'Revisa documentos de ejemplo',
-        desc:   'Mira cómo se prepara un borrador de ejemplo de boleta o factura.',
-        cta:    'Borradores de demostración',
-        color:  'primary',
+        icon: 'MicrophoneIcon' as const,
+        title: 'Habla o anota a tu manera',
+        desc: 'Dile a Pimi lo que vendiste con tus propias palabras, o escríbelo con botones grandes y claros.',
+        cta: 'Sin palabras técnicas',
+        color: 'primary',
       },
       {
         number: '02',
-        icon:   'PencilSquareIcon' as const,
-        title:  'Explora ventas e inventario',
-        desc:   'Descubre un resumen de ventas y alertas de stock a través de ejemplos.',
-        cta:    'Cifras ilustrativas',
-        color:  'accent',
+        icon: 'CheckCircleIcon' as const,
+        title: 'Revisa y emite con tranquilidad',
+        desc: 'Revisa el borrador con calma y, cuando estés listo, guarda la venta, emite tu boleta, factura o nota, o genera una orden de compra con tu logo.',
+        cta: 'Tú siempre decides',
+        color: 'accent',
       },
       {
         number: '03',
-        icon:   'MicrophoneIcon' as const,
-        title:  'Conoce Habla con Pimi',
-        desc:   'Con Gemini, la app en desarrollo interpreta comandos de voz y prepara borradores de venta para revisar.',
-        cta:    'Habla, revisa y confirma',
-        color:  'primary',
+        icon: 'DocumentArrowDownIcon' as const,
+        title: 'Descarga, comparte y sigue tu día',
+        desc: 'Descarga o comparte el PDF con timbre electrónico aprobado por el SII con tu cliente, y mira tus ventas y productos ordenados en un solo lugar.',
+        cta: 'PDF listo para compartir',
+        color: 'primary',
       },
     ],
     cta: 'Ver el recorrido',
   },
   en: {
-    eyebrow: 'What you will see',
-    title:   'Explore Pymio in three steps.',
-    subtitle:'Explore sample documents, sales, inventory, and voice entry with illustrative figures.',
+    eyebrow: 'Simple and at your pace',
+    title: 'Three steps to peace of mind.',
+    subtitle:
+      'No computer skills or confusing menus needed. Here is how we’re shaping everyday life with Pymio (with examples you can explore today).',
     steps: [
       {
         number: '01',
-        icon:   'DocumentTextIcon' as const,
-        title:  'Review sample documents',
-        desc:   'See how a sample receipt or invoice draft is prepared.',
-        cta:    'Demonstration drafts',
-        color:  'primary',
+        icon: 'MicrophoneIcon' as const,
+        title: 'Speak or type your way',
+        desc: 'Tell Pimi what you sold in your own words, or enter it with large, clear buttons.',
+        cta: 'No tech jargon',
+        color: 'primary',
       },
       {
         number: '02',
-        icon:   'PencilSquareIcon' as const,
-        title:  'Explore sales and inventory',
-        desc:   'Discover a sales summary and stock alerts through examples.',
-        cta:    'Illustrative figures',
-        color:  'accent',
+        icon: 'CheckCircleIcon' as const,
+        title: 'Review and issue with confidence',
+        desc: 'Review the draft calmly and, when ready, save the sale, issue your receipt, invoice, or note, or create a purchase order with your logo.',
+        cta: 'You’re always in control',
+        color: 'accent',
       },
       {
         number: '03',
-        icon:   'MicrophoneIcon' as const,
-        title:  'Explore Talk to Pimi',
-        desc:   'With Gemini, the app in development interprets voice commands and prepares sales drafts for review.',
-        cta:    'Speak, review, and confirm',
-        color:  'primary',
+        icon: 'DocumentArrowDownIcon' as const,
+        title: 'Download, share, and carry on',
+        desc: 'Download or share the PDF with an SII-approved electronic stamp with your client, and see your sales and products neatly in one place.',
+        cta: 'PDF ready to share',
+        color: 'primary',
       },
     ],
     cta: 'Take the tour',
   },
 };
 
-export default function HowItWorksSection({ lang }: HowItWorksSectionProps) {
+export default function HowItWorksSection({ lang, onOpenDemo }: HowItWorksSectionProps) {
   const tx = t[lang];
   const sectionRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
-        entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add('animate'); });
+        entries.forEach((e) => {
+          if (e.isIntersecting) e.target.classList.add('animate');
+        });
       },
       { threshold: 0.1, rootMargin: '0px 0px -5% 0px' }
     );
-    sectionRef.current?.querySelectorAll('.animate-on-scroll').forEach((el) => observer.observe(el));
+    sectionRef.current
+      ?.querySelectorAll('.animate-on-scroll')
+      .forEach((el) => observer.observe(el));
     return () => observer.disconnect();
   }, []);
 
@@ -105,9 +112,13 @@ export default function HowItWorksSection({ lang }: HowItWorksSectionProps) {
           className="text-center mb-16 animate-on-scroll opacity-100"
           style={{ animation: 'fadeSlideIn 0.7s ease-out 0s both' }}
         >
-          <p className="text-xs font-bold uppercase tracking-[0.3em] text-accent mb-3">{tx.eyebrow}</p>
+          <p className="text-xs font-bold uppercase tracking-[0.3em] text-accent mb-3">
+            {tx.eyebrow}
+          </p>
           <h2 className="text-hero-md text-white mb-4">{tx.title}</h2>
-          <p className="text-pretty text-base text-white/80 max-w-xl mx-auto leading-relaxed">{tx.subtitle}</p>
+          <p className="text-pretty text-base text-white/80 max-w-xl mx-auto leading-relaxed">
+            {tx.subtitle}
+          </p>
         </div>
 
         {/* Steps grid */}
@@ -129,22 +140,36 @@ export default function HowItWorksSection({ lang }: HowItWorksSectionProps) {
                   <span className="text-5xl font-extrabold text-secondary-foreground tracking-tighter leading-none select-none">
                     {step.number}
                   </span>
-                  <div className={`w-12 h-12 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 ${
-                    step.color === 'accent' ? 'bg-accent text-accent-foreground' : 'bg-secondary text-secondary-foreground'
-                  }`}>
+                  <div
+                    className={`w-12 h-12 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 ${
+                      step.color === 'accent'
+                        ? 'bg-accent text-accent-foreground'
+                        : 'bg-secondary text-secondary-foreground'
+                    }`}
+                  >
                     <Icon name={step.icon} size={24} />
                   </div>
                 </div>
 
-                <h3 className="text-xl font-extrabold text-foreground mb-3 tracking-tight">{step.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed mb-5 flex-1">{step.desc}</p>
+                <h3 className="text-xl font-extrabold text-foreground mb-3 tracking-tight">
+                  {step.title}
+                </h3>
+                <p className="text-sm text-muted-foreground leading-relaxed mb-5 flex-1">
+                  {step.desc}
+                </p>
 
                 {/* CTA tag */}
                 <div className="flex items-center gap-2 mt-auto">
-                  <span className={`w-1.5 h-1.5 rounded-full ${step.color === 'accent' ? 'bg-accent' : 'bg-primary'}`} />
-                  <span className={`text-xs font-bold uppercase tracking-wider ${
-                    step.color === 'accent' ? 'text-accent-foreground' : 'text-secondary-foreground'
-                  }`}>
+                  <span
+                    className={`w-1.5 h-1.5 rounded-full ${step.color === 'accent' ? 'bg-accent' : 'bg-primary'}`}
+                  />
+                  <span
+                    className={`text-xs font-bold uppercase tracking-wider ${
+                      step.color === 'accent'
+                        ? 'text-accent-foreground'
+                        : 'text-secondary-foreground'
+                    }`}
+                  >
                     {step.cta}
                   </span>
                 </div>
@@ -158,13 +183,14 @@ export default function HowItWorksSection({ lang }: HowItWorksSectionProps) {
           className="text-center animate-on-scroll opacity-100"
           style={{ animation: 'fadeSlideIn 0.7s ease-out 0.45s both' }}
         >
-          <a
-            href="#download"
+          <button
+            type="button"
+            onClick={onOpenDemo}
             className="inline-flex items-center gap-3 bg-primary text-primary-foreground px-8 py-4 rounded-2xl text-base font-bold hover:bg-secondary transition-all duration-300 shadow-xl hover:shadow-primary/25 hover:-translate-y-0.5 active:translate-y-0"
           >
-            <Icon name="UserGroupIcon" size={20} variant="solid" />
+            <Icon name="PlayCircleIcon" size={20} variant="solid" />
             {tx.cta}
-          </a>
+          </button>
         </div>
       </div>
     </section>

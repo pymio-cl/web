@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Icon from '@/components/ui/AppIcon';
@@ -8,7 +9,7 @@ import Icon from '@/components/ui/AppIcon';
 const t = {
   es: {
     badge: 'Términos de Servicio',
-    lastUpdated: 'Última actualización: 8 de septiembre de 2026',
+    lastUpdated: 'Última actualización: 9 de diciembre de 2026',
     heroTitle: 'Términos claros, sin letra chica.',
     heroSubtitle:
       'Queremos que sepas exactamente qué puedes esperar de Pymio y qué esperamos de ti. Sin lenguaje legal confuso.',
@@ -47,10 +48,10 @@ const t = {
         title: '2. El servicio Pymio',
         content: [
           'Pymio es una aplicación de gestión de negocios diseñada para pequeños y medianos emprendedores chilenos.',
-          'El plan gratuito incluye: registro de ventas, control de inventario, reportes básicos, asistente de voz y acceso desde múltiples dispositivos.',
+          'La aplicación se encuentra en etapa de desarrollo y piloto controlado, e incluye registro de ventas y borradores, emisión de boletas, facturas, notas de débito y crédito con descarga de PDF con timbre electrónico aprobado por el SII, órdenes de compra comerciales personalizadas con tu logo (distintas de los documentos tributarios del SII), inventario, seguimiento de gastos, estimación referencial del F29 y el asistente por voz Habla con Pimi. Los planes y condiciones comerciales se publicarán al momento del lanzamiento.',
           'Nos reservamos el derecho de modificar, suspender o descontinuar funciones del servicio con previo aviso de 30 días, salvo en casos de fuerza mayor o requerimientos legales urgentes.',
-          'Pymio no es un software de contabilidad certificado ni reemplaza la asesoría de un contador profesional. Es una herramienta de apoyo para la gestión diaria.',
-          'Nos esforzamos por mantener una disponibilidad del 99.5% mensual, pero no garantizamos un servicio ininterrumpido.',
+          'Pymio no es un software contable certificado, no presenta ni paga el F29 automáticamente ante el SII y no reemplaza la asesoría de un contador profesional. Es una herramienta de apoyo para la gestión diaria.',
+          'Durante la etapa de desarrollo y piloto, la disponibilidad puede variar por mantenimiento o actualizaciones; no garantizamos un servicio ininterrumpido ni un porcentaje mínimo de disponibilidad.',
         ],
       },
       {
@@ -61,7 +62,7 @@ const t = {
           'Debes tener al menos 18 años para crear una cuenta, o contar con autorización de tus padres o tutores legales.',
           'Eres responsable de mantener la confidencialidad de tu contraseña y de todas las actividades que ocurran bajo tu cuenta.',
           'Debes notificarnos de inmediato a soporte@pymio.cl si sospechas un acceso no autorizado a tu cuenta.',
-          'Puedes tener una sola cuenta gratuita por persona o negocio. Crear múltiples cuentas para eludir límites del servicio está prohibido.',
+          'El acceso en etapa de desarrollo y piloto está sujeto a invitación o autorización de Pymio SpA. Crear múltiples cuentas para eludir límites del servicio está prohibido.',
           'Nos reservamos el derecho de verificar la identidad del titular de la cuenta cuando sea necesario para proteger la seguridad del servicio.',
         ],
       },
@@ -87,7 +88,7 @@ const t = {
           'Tus datos son tuyos. Los datos de ventas, inventario y clientes que ingresas a Pymio son de tu propiedad exclusiva.',
           'Nos otorgas una licencia limitada, no exclusiva y revocable para procesar y almacenar tu contenido únicamente con el fin de prestarte el servicio.',
           'No reclamamos ningún derecho de propiedad sobre tu contenido.',
-          'Puedes exportar todos tus datos en cualquier momento desde la sección "Configuración > Exportar datos" de la app.',
+          'Puedes solicitar la exportación de tus datos en cualquier momento escribiendo a privacidad@pymio.cl o usando las opciones de descarga disponibles en la app.',
           'Al eliminar tu cuenta, tus datos serán borrados de nuestros servidores en un plazo de 30 días, salvo obligación legal de conservarlos.',
         ],
       },
@@ -106,11 +107,11 @@ const t = {
         icon: 'DocumentCheckIcon',
         title: '7. Integración con el SII',
         content: [
-          'La integración con el Servicio de Impuestos Internos (SII) de Chile es una función opcional que debes activar expresamente.',
-          'Al activar esta función, nos autorizas a actuar como intermediario técnico para la emisión de documentos tributarios electrónicos en tu nombre.',
-          'Eres el único responsable de la veracidad de los datos tributarios que ingresas. Pymio no verifica la exactitud de la información fiscal.',
-          'Pymio no es un proveedor de servicios tributarios certificado por el SII. La integración facilita el proceso pero no reemplaza tu responsabilidad tributaria.',
-          'Ante cualquier discrepancia con el SII, debes consultar a un contador o asesor tributario calificado.',
+          'La integración opcional con el Servicio de Impuestos Internos (SII) de Chile solo se habilitará en emisión real una vez completados los pasos finales de autorización y debes activarla expresamente.',
+          'Al activar esa función cuando esté disponible, nos autorizas a actuar como apoyo técnico para preparar y enviar documentos tributarios electrónicos en nombre de tu empresa.',
+          'El SII aprobó las pruebas técnicas de Pymio SpA en su ambiente de pruebas y certificación. Antes de activar la emisión real en producción, falta completar la declaración formal de cumplimiento del representante legal y la confirmación final del registro de emisor; además, cada empresa usuaria necesita su propia autorización del SII, certificado digital y folios autorizados (CAF).',
+          'Pymio nunca guarda tu Clave Tributaria ni tu ClaveÚnica, no realiza extracción automatizada de datos del portal del SII, no migra automáticamente tu historial del Portal MIPYME ni declara o paga formularios F29 automáticamente por ti (los valores de F29 mostrados en la app son estimaciones referenciales).',
+          'Eres el único responsable de la veracidad de los datos tributarios que ingresas y de confirmar tus declaraciones directamente en sii.cl o con un contador calificado.',
         ],
       },
       {
@@ -120,7 +121,7 @@ const t = {
         content: [
           'Pymio se proporciona "tal cual" y "según disponibilidad". No garantizamos que el servicio sea libre de errores o interrupciones.',
           'En la máxima medida permitida por la ley chilena, Pymio SpA no será responsable por pérdidas de datos, pérdidas de ingresos, daños indirectos o consecuentes derivados del uso del servicio.',
-          'Nuestra responsabilidad total ante ti no superará el monto que hayas pagado por el servicio en los últimos 12 meses. Para usuarios del plan gratuito, esta responsabilidad se limita a CLP $50.000.',
+          'Nuestra responsabilidad total ante ti no superará el monto que hayas pagado por el servicio en los últimos 12 meses. Para usuarios sin plan de pago o en etapa piloto, esta responsabilidad se limita a CLP $50.000.',
           'Nada en estos términos excluye o limita nuestra responsabilidad por fraude, negligencia grave o cualquier responsabilidad que no pueda excluirse bajo la Ley N° 19.496.',
         ],
       },
@@ -129,7 +130,7 @@ const t = {
         icon: 'NoSymbolIcon',
         title: '9. Suspensión y terminación',
         content: [
-          'Puedes cancelar tu cuenta en cualquier momento desde "Configuración > Eliminar cuenta" en la app.',
+          'Puedes solicitar la cancelación y eliminación de tu cuenta en cualquier momento escribiendo a privacidad@pymio.cl o desde las opciones de cuenta disponibles en la app.',
           'Podemos suspender o terminar tu acceso si violas estos términos, con previo aviso de 7 días salvo en casos de violaciones graves o actividad ilegal.',
           'En caso de suspensión, tendrás 30 días para exportar tus datos antes de que sean eliminados.',
           'La terminación de tu cuenta no afecta las obligaciones que ya hayas contraído ni los derechos que ya hayamos adquirido.',
@@ -176,7 +177,7 @@ const t = {
   },
   en: {
     badge: 'Terms of Service',
-    lastUpdated: 'Last updated: September 8, 2026',
+    lastUpdated: 'Last updated: December 9, 2026',
     heroTitle: 'Clear terms, no fine print.',
     heroSubtitle:
       'We want you to know exactly what to expect from Pymio and what we expect from you. No confusing legal language.',
@@ -215,10 +216,10 @@ const t = {
         title: '2. The Pymio service',
         content: [
           'Pymio is a business management application designed for small and medium Chilean entrepreneurs.',
-          'The free plan includes: sales recording, inventory control, basic reports, voice assistant, and access from multiple devices.',
-          'We reserve the right to modify, suspend, or discontinue service features with 30 days\' prior notice, except in cases of force majeure or urgent legal requirements.',
-          'Pymio is not certified accounting software and does not replace the advice of a professional accountant. It is a support tool for daily management.',
-          'We strive to maintain 99.5% monthly availability, but we do not guarantee uninterrupted service.',
+          'The application is currently in development and controlled pilot, and includes sales recording and drafts, issuing receipts, invoices, debit notes, and credit notes with downloadable PDFs featuring an SII-approved electronic stamp, custom commercial purchase orders with your logo (distinct from SII tax documents), inventory, expense tracking, referential F29 monthly estimates, and the Talk to Pimi assistant. Commercial plans and pricing will be published at launch.',
+          "We reserve the right to modify, suspend, or discontinue service features with 30 days' prior notice, except in cases of force majeure or urgent legal requirements.",
+          'Pymio is not certified accounting software, does not automatically file or pay F29 returns with the SII, and does not replace the advice of a professional accountant. It is a support tool for daily management.',
+          'During development and pilot stages, availability may vary for maintenance or updates; we do not guarantee uninterrupted service or a minimum uptime percentage.',
         ],
       },
       {
@@ -228,8 +229,8 @@ const t = {
         content: [
           'You must be at least 18 years old to create an account, or have parental or legal guardian authorization.',
           'You are responsible for maintaining the confidentiality of your password and all activities that occur under your account.',
-          'You must notify us immediately at support@pymio.cl if you suspect unauthorized access to your account.',
-          'You may have only one free account per person or business. Creating multiple accounts to circumvent service limits is prohibited.',
+          'You must notify us immediately at soporte@pymio.cl if you suspect unauthorized access to your account.',
+          'Access during development and pilot stages is subject to invitation or authorization by Pymio SpA. Creating multiple accounts to circumvent service limits is prohibited.',
           'We reserve the right to verify the identity of the account holder when necessary to protect the security of the service.',
         ],
       },
@@ -240,7 +241,7 @@ const t = {
         content: [
           'Pymio is designed for legitimate business management. The following are prohibited:',
           'Using the service for illegal, fraudulent activities or activities that infringe third-party rights.',
-          'Attempting to access other users\' data or Pymio\'s internal systems.',
+          "Attempting to access other users' data or Pymio's internal systems.",
           'Using automated tools to extract data from the service (scraping) without written authorization.',
           'Reselling, sublicensing, or commercializing access to the service to third parties.',
           'Uploading content containing viruses, malware, or malicious code.',
@@ -255,7 +256,7 @@ const t = {
           'Your data is yours. The sales, inventory, and customer data you enter into Pymio is your exclusive property.',
           'You grant us a limited, non-exclusive, revocable license to process and store your content solely for the purpose of providing the service.',
           'We claim no ownership rights over your content.',
-          'You can export all your data at any time from "Settings > Export data" in the app.',
+          'You can request an export of your data at any time by writing to privacidad@pymio.cl or using the download options available in the app.',
           'When you delete your account, your data will be erased from our servers within 30 days, unless legally required to retain it.',
         ],
       },
@@ -274,11 +275,11 @@ const t = {
         icon: 'DocumentCheckIcon',
         title: '7. SII integration',
         content: [
-          'Integration with Chile\'s Internal Revenue Service (SII) is an optional feature that you must expressly activate.',
-          'By activating this feature, you authorize us to act as a technical intermediary for the issuance of electronic tax documents on your behalf.',
-          'You are solely responsible for the accuracy of the tax data you enter. Pymio does not verify the accuracy of tax information.',
-          'Pymio is not an SII-certified tax services provider. The integration facilitates the process but does not replace your tax responsibility.',
-          'For any discrepancy with the SII, you should consult a qualified accountant or tax advisor.',
+          'Optional integration with Chile’s Internal Revenue Service (SII) for live issuance will only be enabled once final authorization steps are completed and must be expressly activated by you.',
+          'By activating that feature once available, you authorize us to act as a technical bridge to prepare and transmit electronic tax documents on your company’s behalf.',
+          'The SII approved Pymio SpA’s technical certification tests in its test environment. Before enabling live production issuance, the legal representative’s formal compliance declaration and final issuer registration must be completed, and each customer company needs its own SII authorization, digital certificate, and authorized folios (CAF).',
+          'Pymio never stores your Clave Tributaria or ClaveÚnica, does not perform automated data extraction from the SII portal, does not automatically migrate Portal MIPYME history, and does not automatically file or pay F29 returns (in-app F29 figures are referential estimates).',
+          'You remain solely responsible for the accuracy of the tax data you enter and for confirming your filings directly on sii.cl or with a qualified tax advisor.',
         ],
       },
       {
@@ -288,7 +289,7 @@ const t = {
         content: [
           'Pymio is provided "as is" and "as available." We do not guarantee that the service will be error-free or uninterrupted.',
           'To the maximum extent permitted by Chilean law, Pymio SpA will not be liable for data loss, loss of revenue, indirect or consequential damages arising from the use of the service.',
-          'Our total liability to you will not exceed the amount you have paid for the service in the last 12 months. For free plan users, this liability is limited to CLP $50,000.',
+          'Our total liability to you will not exceed the amount you have paid for the service in the last 12 months. For unpaid or pilot users, this liability is limited to CLP $50,000.',
           'Nothing in these terms excludes or limits our liability for fraud, gross negligence, or any liability that cannot be excluded under Law No. 19,496.',
         ],
       },
@@ -297,8 +298,8 @@ const t = {
         icon: 'NoSymbolIcon',
         title: '9. Suspension and termination',
         content: [
-          'You can cancel your account at any time from "Settings > Delete account" in the app.',
-          'We may suspend or terminate your access if you violate these terms, with 7 days\' prior notice except in cases of serious violations or illegal activity.',
+          'You can request cancellation and deletion of your account at any time by writing to privacidad@pymio.cl or through account options available in the app.',
+          "We may suspend or terminate your access if you violate these terms, with 7 days' prior notice except in cases of serious violations or illegal activity.",
           'In case of suspension, you will have 30 days to export your data before it is deleted.',
           'Termination of your account does not affect obligations you have already incurred or rights we have already acquired.',
         ],
@@ -333,7 +334,7 @@ const t = {
           'For inquiries about these terms:',
           'Email: legal@pymio.cl',
           'Address: Pymio SpA, Santiago, Chile',
-          'For technical support: support@pymio.cl',
+          'For technical support: soporte@pymio.cl',
           'We respond within a maximum of 5 business days.',
         ],
       },
@@ -377,11 +378,12 @@ export default function TermsPage() {
         <section className="py-8 pb-24">
           <div className="max-w-6xl mx-auto px-5 md:px-8">
             <div className="flex flex-col lg:flex-row gap-10">
-
               {/* Sticky TOC */}
               <aside className="lg:w-64 shrink-0">
                 <div className="lg:sticky lg:top-28 bg-muted/40 border border-border rounded-2xl p-5">
-                  <p className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">{tx.toc}</p>
+                  <p className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">
+                    {tx.toc}
+                  </p>
                   <nav className="flex flex-col gap-1">
                     {tx.tocItems.map((item, i) => (
                       <a
@@ -406,7 +408,11 @@ export default function TermsPage() {
                   >
                     <div className="flex items-center gap-3 mb-5">
                       <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center shrink-0">
-                        <Icon name={section.icon as Parameters<typeof Icon>[0]['name']} size={20} className="text-accent" />
+                        <Icon
+                          name={section.icon as Parameters<typeof Icon>[0]['name']}
+                          size={20}
+                          className="text-accent"
+                        />
                       </div>
                       <h2 className="text-xl font-bold text-foreground">{section.title}</h2>
                     </div>
@@ -418,7 +424,9 @@ export default function TermsPage() {
                           ) : (
                             <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0" />
                           )}
-                          <p className="text-muted-foreground leading-relaxed text-sm md:text-base">{para}</p>
+                          <p className="text-muted-foreground leading-relaxed text-sm md:text-base">
+                            {para}
+                          </p>
                         </li>
                       ))}
                     </ul>
@@ -427,20 +435,20 @@ export default function TermsPage() {
 
                 {/* Footer CTA */}
                 <div className="flex flex-col sm:flex-row gap-3 pt-2">
-                  <a
+                  <Link
                     href="/"
                     className="flex items-center justify-center gap-2 border border-border text-foreground px-6 py-3 rounded-full text-sm font-semibold hover:bg-muted transition-colors duration-200"
                   >
                     <Icon name="ArrowLeftIcon" size={16} />
                     {tx.backHome}
-                  </a>
-                  <a
+                  </Link>
+                  <Link
                     href="/privacy"
                     className="flex items-center justify-center gap-2 bg-accent text-white px-6 py-3 rounded-full text-sm font-bold hover:bg-primary transition-colors duration-300 shadow-md"
                   >
                     <Icon name="ShieldCheckIcon" size={16} />
                     {tx.viewPrivacy}
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>

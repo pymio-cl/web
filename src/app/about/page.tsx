@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Icon from '@/components/ui/AppIcon';
@@ -10,59 +11,59 @@ const t = {
   es: {
     // Hero
     badge: 'Sobre Pymio',
-    heroTitle: 'Una app de gestión en desarrollo para pymes chilenas.',
+    heroTitle: 'Tecnología amable para llevar tu negocio con tranquilidad.',
     heroSubtitle:
-      'Explora ejemplos de ventas, inventario y borradores de documentos. Pymio sigue en desarrollo y su recorrido presenta cifras ilustrativas.',
+      'En Pymio puedes guardar borradores o emitir boletas, facturas, notas y órdenes de compra con tu logo, descargar PDFs con timbre electrónico aprobado por el SII y llevar tus ventas en palabras simples. El recorrido web usa ejemplos para mostrártelo.',
 
     // Mission
     missionLabel: 'Qué estamos creando',
-    missionTitle: 'Una forma más clara de revisar la gestión del negocio',
+    missionTitle: 'Que la tecnología te acompañe, no que te complique',
     missionBody:
-      'Quienes llevan un negocio suelen combinar ventas, inventario y documentos tributarios. Pymio está en desarrollo para reunir esas tareas en una app con una interfaz en español chileno. El recorrido web presenta borradores de ejemplo para conocer la experiencia.',
+      'Sabemos que llevar un negocio ya toma bastante energía entre clientes, proveedores y el día a día. Por eso Pymio reúne boletas, facturas, notas de débito y crédito, órdenes de compra personalizadas con tu logo y PDFs con timbre electrónico aprobado por el SII en pasos cortos y claros en español de Chile. El recorrido web presenta ejemplos para conocer la experiencia.',
 
     // Why
-    whyLabel: 'Qué encontrarás en la demo',
+    whyLabel: 'Qué encontrarás en el recorrido',
     whyCards: [
       {
         icon: 'MapPinIcon',
-        title: 'Documentos de ejemplo',
-        body: 'Explora borradores de ejemplo con RUT e IVA del 19%.',
+        title: 'Boletas, facturas, notas y PDFs con timbre',
+        body: 'Guarda borradores o emite boletas, facturas, notas de débito y crédito, y descarga o comparte el PDF con timbre electrónico aprobado por el SII.',
       },
       {
         icon: 'BanknotesIcon',
-        title: 'Recorrido sin costo',
-        body: 'Puedes explorar el recorrido web sin crear una cuenta. Publicaremos los planes y precios próximamente.',
+        title: 'Recorrido gratuito',
+        body: 'Puedes explorar el recorrido web sin crear una cuenta ni ingresar datos reales. Publicaremos los planes y precios cuando lancemos.',
       },
       {
         icon: 'MicrophoneIcon',
-        title: 'Registro por voz',
-        body: 'La app usa Gemini para interpretar comandos de venta y preparar borradores para revisar.',
+        title: 'Habla con Pimi',
+        body: 'Cuando tengas las manos ocupadas, le cuentas tu venta a Pimi con tu voz y revisas el borrador antes de guardar.',
       },
       {
         icon: 'ShieldCheckIcon',
-        title: 'Datos de prueba',
-        body: 'Explora el recorrido con cifras y documentos de ejemplo mientras desarrollamos Pymio.',
+        title: 'Órdenes de compra con tu logo',
+        body: 'Emite órdenes de compra personalizadas con el logo de tu negocio listas en PDF para compartir, y confirma cada paso antes de guardar o enviar.',
       },
     ],
 
     // Story
-    storyLabel: 'Desarrollo',
+    storyLabel: 'Nuestro camino',
     storyTitle: 'Pymio, paso a paso',
     storyBlocks: [
       {
         year: '2025',
-        heading: 'Conocer las tareas del día a día',
-        text: 'En conversaciones con emprendedores y comercios chilenos, escuchamos sobre el tiempo que toma combinar ventas, inventario y documentos. Esa experiencia orienta el desarrollo de Pymio.',
+        heading: 'Escuchar el día a día',
+        text: 'Conversando con emprendedores y dueños de negocios locales en Chile, vimos lo cansador que es pelear con planillas y programas difíciles. Esa experiencia guía cada decisión de Pymio.',
       },
       {
         year: '2026',
-        heading: 'Desarrollo de la app',
-        text: 'Pymio reúne experiencia en comercio, desarrollo de software y contabilidad. La app incluye un prototipo de voz con Gemini; aún está en desarrollo y sus ventas quedan como borradores.',
+        heading: 'Diseñar con calma y claridad',
+        text: 'Unimos experiencia en comercio, desarrollo y contabilidad para crear una app donde ya puedes emitir boletas, facturas, notas, órdenes de compra con tu logo y descargar PDFs con timbre aprobado por el SII, además de usar Habla con Pimi. Seguimos afinando el lanzamiento público.',
       },
       {
         year: 'Hoy',
-        heading: 'Una demo en evolución',
-        text: 'Seguimos trabajando en Pymio. El recorrido web presenta cifras ilustrativas y borradores de ejemplo para conocer la app.',
+        heading: 'Un recorrido abierto para ti',
+        text: 'Mientras afinamos la app, puedes recorrer este sitio web con ejemplos ilustrativos para conocer cómo Pymio busca darte tranquilidad.',
       },
     ],
 
@@ -70,7 +71,7 @@ const t = {
     teamLabel: 'El Equipo',
     teamTitle: 'Personas detrás de Pymio',
     teamSubtitle:
-      'El equipo reúne experiencia en comercio, desarrollo de software y contabilidad.',
+      'Un equipo cercano que une experiencia en comercio, tecnología sencilla y contabilidad en palabras claras.',
     teamMembers: [
       {
         name: 'Fabiana Castro Marcano',
@@ -82,14 +83,14 @@ const t = {
       {
         name: 'Felipe Aguilera Millacura',
         role: 'Fundador y desarrollador',
-        bio: 'Se enfoca en que las funciones sean claras y fáciles de usar.',
+        bio: 'Trabaja para que la tecnología se sienta amable, clara y fácil de usar para cualquier persona.',
         initials: 'FA',
         color: 'bg-accent',
       },
       {
         name: 'Jonathan Mateluna',
         role: 'Contabilidad',
-        bio: 'Ayuda a explicar la normativa tributaria chilena en lenguaje sencillo.',
+        bio: 'Ayuda a traducir la normativa tributaria chilena a palabras de todos los días.',
         initials: 'JM',
         color: 'bg-accent/80',
       },
@@ -105,70 +106,71 @@ const t = {
     ],
 
     // CTA
-    ctaTitle: '¿Quieres conocer la demo?',
-    ctaBody: 'Descubre ejemplos de documentos, ventas e inventario en el recorrido.',
+    ctaTitle: '¿Quieres dar una vuelta por Pymio?',
+    ctaBody:
+      'Descubre ejemplos de boletas, facturas, PDFs con timbre del SII, órdenes de compra con tu logo y Habla con Pimi.',
     ctaBtn: 'Ver el recorrido',
     ctaSecondary: 'Volver al inicio',
   },
   en: {
     badge: 'About Pymio',
-    heroTitle: 'A business-management app in development for Chilean small businesses.',
+    heroTitle: 'Friendly technology to run your business with peace of mind.',
     heroSubtitle:
-      'Explore sample sales, inventory, and document drafts. Pymio is still in development, and its tour features illustrative figures.',
+      'With Pymio you can save drafts or issue receipts, invoices, notes, and custom purchase orders with your logo, download PDFs with an SII-approved electronic stamp, and track sales in plain language. The web tour uses examples to show how it works.',
 
     missionLabel: 'What we are building',
-    missionTitle: 'A clearer way to review day-to-day business activity',
+    missionTitle: 'Technology that supports you, never overwhelms you',
     missionBody:
-      'Running a business often means keeping track of sales, inventory, and tax documents. Pymio is in development to bring these tasks together in an app with a Chilean Spanish interface. The web tour features sample drafts to introduce the experience.',
+      'Running a business already takes plenty of energy between customers, suppliers, and daily work. That’s why Pymio brings together receipts, invoices, debit and credit notes, custom purchase orders with your logo, and PDFs with an SII-approved electronic stamp in short, clear steps in plain Chilean Spanish. The web tour uses sample examples to introduce the experience.',
 
-    whyLabel: 'What the demo includes',
+    whyLabel: 'What you will find in the tour',
     whyCards: [
       {
         icon: 'MapPinIcon',
-        title: 'Sample documents',
-        body: 'Explore sample drafts with RUT and 19% VAT examples.',
+        title: 'Receipts, invoices, notes & stamped PDFs',
+        body: 'Save drafts or issue receipts, invoices, debit and credit notes, and download or share the PDF with an SII-approved electronic stamp.',
       },
       {
         icon: 'BanknotesIcon',
-        title: 'Free web tour',
-        body: 'Explore the web tour without creating an account. Plans and pricing will be published soon.',
+        title: 'Free tour',
+        body: 'Explore the web tour without creating an account or entering real data. We’ll publish plans and pricing at launch.',
       },
       {
         icon: 'MicrophoneIcon',
-        title: 'Voice entry',
-        body: 'The app uses Gemini to interpret sales commands and prepare drafts for review.',
+        title: 'Talk to Pimi',
+        body: 'When your hands are full, tell Pimi about a sale using your voice and review the draft before saving.',
       },
       {
         icon: 'ShieldCheckIcon',
-        title: 'Sample data',
-        body: 'Explore the tour with sample figures and documents while we develop Pymio.',
+        title: 'Purchase orders with your logo',
+        body: 'Issue custom purchase orders with your business logo ready in PDF to share, and confirm every step before saving or sending.',
       },
     ],
 
-    storyLabel: 'Development',
+    storyLabel: 'Our journey',
     storyTitle: 'Pymio, step by step',
     storyBlocks: [
       {
         year: '2025',
-        heading: 'Learning about day-to-day work',
-        text: 'In conversations with Chilean entrepreneurs and local businesses, we heard about the time it takes to keep up with sales, inventory, and documents. That feedback informs Pymio’s development.',
+        heading: 'Listening to everyday work',
+        text: 'Talking with Chilean entrepreneurs and local shop owners, we saw how exhausting messy spreadsheets and complicated software can be. That guides every choice in Pymio.',
       },
       {
         year: '2026',
-        heading: 'Developing the app',
-        text: 'Pymio brings together experience in commerce, software development, and accounting. The app includes a Gemini voice prototype; it is still in development and saves sales as drafts.',
+        heading: 'Designing for clarity and calm',
+        text: 'We brought together retail, software, and accounting experience to build an app where you can already issue receipts, invoices, notes, custom-logo purchase orders, and download SII-stamped PDFs alongside Talk to Pimi. We’re finalizing the public launch.',
       },
       {
         year: 'Today',
-        heading: 'A demo in progress',
-        text: 'We are continuing to develop Pymio. The web tour presents illustrative figures and sample drafts to introduce the app.',
+        heading: 'An open tour for you',
+        text: 'While we keep polishing the app, you can explore this website with illustrative examples to see how Pymio is built for peace of mind.',
       },
     ],
 
     teamLabel: 'The Team',
     teamTitle: 'The people behind Pymio',
     teamSubtitle:
-      'The team brings experience in commerce, software development, and accounting.',
+      'An approachable team bringing together retail, simple technology, and plain-language accounting.',
     teamMembers: [
       {
         name: 'Fabiana Castro Marcano',
@@ -180,14 +182,14 @@ const t = {
       {
         name: 'Felipe Aguilera Millacura',
         role: 'Founder and developer',
-        bio: 'Focuses on making features clear and easy to use.',
+        bio: 'Works so technology feels warm, clear, and easy for anyone to use.',
         initials: 'FA',
         color: 'bg-accent',
       },
       {
         name: 'Jonathan Mateluna',
         role: 'Accounting',
-        bio: 'Explains Chilean tax rules in plain language.',
+        bio: 'Helps translate Chilean tax rules into everyday language.',
         initials: 'JM',
         color: 'bg-accent/80',
       },
@@ -201,8 +203,9 @@ const t = {
       { icon: 'UserGroupIcon', label: 'Approachability' },
     ],
 
-    ctaTitle: 'Want to see the demo?',
-    ctaBody: 'Discover examples of documents, sales, and inventory in the tour.',
+    ctaTitle: 'Want to take a look around Pymio?',
+    ctaBody:
+      'Discover examples of receipts, invoices, SII-stamped PDFs, custom-logo purchase orders, and Talk to Pimi.',
     ctaBtn: 'Take the tour',
     ctaSecondary: 'Back to home',
   },
@@ -256,17 +259,26 @@ export default function AboutPage() {
               {/* Right: visual stat block */}
               <div className="grid grid-cols-2 gap-4">
                 {[
-                  { value: '10+', label: lang === 'es' ? 'Años de experiencia en retail' : 'Years in Chilean retail' },
+                  {
+                    value: '10+',
+                    label:
+                      lang === 'es' ? 'Años de experiencia en retail' : 'Years in Chilean retail',
+                  },
                   { value: '2026', label: lang === 'es' ? 'Nacimiento de Pymio' : 'Pymio founded' },
                   { value: 'Demo', label: lang === 'es' ? 'Etapa actual' : 'Current stage' },
-                  { value: 'CL', label: lang === 'es' ? 'Desarrollo en Chile' : 'Developed in Chile' },
+                  {
+                    value: 'CL',
+                    label: lang === 'es' ? 'Desarrollo en Chile' : 'Developed in Chile',
+                  },
                 ].map((stat) => (
                   <div
                     key={stat.label}
                     className="bg-background border border-border rounded-2xl p-6 flex flex-col gap-1 hover:border-primary/40 transition-colors duration-300"
                   >
                     <span className="text-3xl font-extrabold text-primary">{stat.value}</span>
-                    <span className="text-xs text-muted-foreground font-semibold leading-snug">{stat.label}</span>
+                    <span className="text-xs text-muted-foreground font-semibold leading-snug">
+                      {stat.label}
+                    </span>
                   </div>
                 ))}
               </div>
@@ -287,41 +299,71 @@ export default function AboutPage() {
               {/* Large card */}
               <div className="md:col-span-2 bg-gradient-to-br from-primary to-primary/80 rounded-3xl p-8 md:p-10 text-primary-foreground flex flex-col justify-between min-h-[220px]">
                 <div className="w-12 h-12 rounded-2xl bg-white/20 flex items-center justify-center mb-6">
-                  <Icon name={tx.whyCards[0].icon as any} size={24} className="text-white" />
+                  <Icon
+                    name={tx.whyCards[0].icon as Parameters<typeof Icon>[0]['name']}
+                    size={24}
+                    className="text-white"
+                  />
                 </div>
                 <div>
                   <h3 className="text-xl font-extrabold mb-2">{tx.whyCards[0].title}</h3>
-                  <p className="text-primary-foreground/80 text-sm leading-relaxed">{tx.whyCards[0].body}</p>
+                  <p className="text-primary-foreground/80 text-sm leading-relaxed">
+                    {tx.whyCards[0].body}
+                  </p>
                 </div>
               </div>
               {/* Small card */}
               <div className="bg-accent/10 border border-accent/20 rounded-3xl p-7 flex flex-col justify-between min-h-[220px]">
                 <div className="w-12 h-12 rounded-2xl bg-accent/20 flex items-center justify-center mb-6">
-                  <Icon name={tx.whyCards[1].icon as any} size={24} className="text-accent" />
+                  <Icon
+                    name={tx.whyCards[1].icon as Parameters<typeof Icon>[0]['name']}
+                    size={24}
+                    className="text-accent"
+                  />
                 </div>
                 <div>
-                  <h3 className="text-lg font-extrabold text-foreground mb-2">{tx.whyCards[1].title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{tx.whyCards[1].body}</p>
+                  <h3 className="text-lg font-extrabold text-foreground mb-2">
+                    {tx.whyCards[1].title}
+                  </h3>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    {tx.whyCards[1].body}
+                  </p>
                 </div>
               </div>
               {/* Small card */}
               <div className="bg-muted/60 border border-border rounded-3xl p-7 flex flex-col justify-between min-h-[200px]">
                 <div className="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-                  <Icon name={tx.whyCards[2].icon as any} size={24} className="text-primary" />
+                  <Icon
+                    name={tx.whyCards[2].icon as Parameters<typeof Icon>[0]['name']}
+                    size={24}
+                    className="text-primary"
+                  />
                 </div>
                 <div>
-                  <h3 className="text-lg font-extrabold text-foreground mb-2">{tx.whyCards[2].title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{tx.whyCards[2].body}</p>
+                  <h3 className="text-lg font-extrabold text-foreground mb-2">
+                    {tx.whyCards[2].title}
+                  </h3>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    {tx.whyCards[2].body}
+                  </p>
                 </div>
               </div>
               {/* Large card */}
               <div className="md:col-span-2 bg-background border border-border rounded-3xl p-7 flex flex-col justify-between min-h-[200px] hover:border-primary/40 transition-colors duration-300">
                 <div className="w-12 h-12 rounded-2xl bg-green-50 flex items-center justify-center mb-6">
-                  <Icon name={tx.whyCards[3].icon as any} size={24} className="text-green-600" />
+                  <Icon
+                    name={tx.whyCards[3].icon as Parameters<typeof Icon>[0]['name']}
+                    size={24}
+                    className="text-green-600"
+                  />
                 </div>
                 <div>
-                  <h3 className="text-lg font-extrabold text-foreground mb-2">{tx.whyCards[3].title}</h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">{tx.whyCards[3].body}</p>
+                  <h3 className="text-lg font-extrabold text-foreground mb-2">
+                    {tx.whyCards[3].title}
+                  </h3>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    {tx.whyCards[3].body}
+                  </p>
                 </div>
               </div>
             </div>
@@ -392,7 +434,9 @@ export default function AboutPage() {
                   </div>
                   <div>
                     <p className="font-extrabold text-foreground text-base">{member.name}</p>
-                    <p className="text-xs font-bold text-accent uppercase tracking-wider mt-0.5">{member.role}</p>
+                    <p className="text-xs font-bold text-accent uppercase tracking-wider mt-0.5">
+                      {member.role}
+                    </p>
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">{member.bio}</p>
                 </div>
@@ -411,7 +455,11 @@ export default function AboutPage() {
               {tx.values.map((v) => (
                 <div key={v.label} className="flex flex-col items-center gap-3 text-center">
                   <div className="w-12 h-12 rounded-2xl bg-white/15 flex items-center justify-center">
-                    <Icon name={v.icon as any} size={22} className="text-white" />
+                    <Icon
+                      name={v.icon as Parameters<typeof Icon>[0]['name']}
+                      size={22}
+                      className="text-white"
+                    />
                   </div>
                   <span className="text-primary-foreground font-bold text-sm">{v.label}</span>
                 </div>
@@ -428,20 +476,20 @@ export default function AboutPage() {
             </h2>
             <p className="text-muted-foreground text-base mb-10">{tx.ctaBody}</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                href="/#download"
+              <Link
+                href="/#hero"
                 className="flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-full font-bold text-base hover:bg-accent transition-colors duration-300 shadow-lg hover:shadow-xl"
               >
-                <Icon name="ArrowDownTrayIcon" size={18} variant="solid" />
+                <Icon name="PlayCircleIcon" size={18} variant="solid" />
                 {tx.ctaBtn}
-              </a>
-              <a
+              </Link>
+              <Link
                 href="/"
                 className="flex items-center gap-2 text-muted-foreground hover:text-foreground font-semibold text-sm transition-colors duration-200"
               >
                 <Icon name="ArrowLeftIcon" size={16} />
                 {tx.ctaSecondary}
-              </a>
+              </Link>
             </div>
           </div>
         </section>

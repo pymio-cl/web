@@ -46,6 +46,7 @@
   "ignorePatterns": [
     "node_modules/",
     ".next/",
+    ".next-dev/",
     "out/",
     "public/"
   ],

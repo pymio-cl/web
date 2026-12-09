@@ -11,13 +11,14 @@ type Category = '' | 'sii' | 'technical' | 'partnership' | 'other';
 const t = {
   es: {
     badge: 'Contacto',
-    heroTitle: 'Escríbenos a Pymio.',
+    heroTitle: 'Escríbenos con confianza.',
     heroSubtitle:
-      'Cuéntanos tus preguntas, ideas o cómo te gustaría colaborar con Pymio.',
+      'Cuéntanos tus dudas, tus ideas o cómo te gustaría conversar con el equipo de Pymio.',
 
     // Form
     formTitle: 'Prepara un correo',
-    formSubtitle: 'Al continuar, se abrirá tu aplicación de correo con el mensaje para que lo revises y envíes.',
+    formSubtitle:
+      'Al continuar se abrirá tu aplicación de correo con el mensaje listo para revisar y enviar. Por tu seguridad, nunca incluyas claves del SII (Clave Tributaria o ClaveÚnica) ni archivos tributarios privados.',
     labelName: 'Nombre completo',
     labelEmail: 'Correo electrónico',
     labelPhone: 'Teléfono (opcional)',
@@ -28,11 +29,11 @@ const t = {
     placeholderEmail: 'Ej: maria@minegocio.cl',
     placeholderPhone: 'Ej: +56 9 1234 5678',
     placeholderCompany: 'Ej: Tienda La Esperanza',
-    placeholderMessage: 'Escribe tu consulta sobre la demo...',
+    placeholderMessage: 'Cuéntanos tu pregunta o idea en tus palabras...',
     placeholderCategory: 'Selecciona una categoría',
     categories: [
-      { value: 'sii', label: 'Documentos de ejemplo y SII' },
-      { value: 'technical', label: 'Uso de la demo' },
+      { value: 'sii', label: 'Boletas, facturas y SII' },
+      { value: 'technical', label: 'Cómo usar Pymio' },
       { value: 'partnership', label: 'Colaboraciones' },
       { value: 'other', label: 'Otra consulta' },
     ],
@@ -52,19 +53,19 @@ const t = {
     ],
 
     // FAQ mini
-    faqTitle: 'Preguntas sobre la demo',
+    faqTitle: 'Preguntas rápidas',
     faqs: [
       {
-        q: '¿El recorrido web envía mi consulta?',
-        a: 'No. Al continuar se abre tu aplicación de correo con el mensaje preparado. Debes revisarlo y enviarlo desde allí.',
+        q: '¿Este formulario envía mi correo automáticamente?',
+        a: 'No. Al continuar se abre tu aplicación de correo con el mensaje preparado para que lo revises con calma y lo envíes desde allí.',
       },
       {
-        q: '¿Cómo avanza Pymio con el SII?',
-        a: 'Pymio está en proceso de certificación ante el SII. El recorrido presenta borradores de ejemplo.',
+        q: '¿Pymio emite boletas, facturas y PDFs con timbre del SII?',
+        a: 'Sí. En la app ya puedes guardar borradores y emitir boletas, facturas, notas de débito y notas de crédito, descargar y compartir sus PDFs con timbre electrónico aprobado por el SII, y emitir órdenes de compra personalizadas con tu logo. Estamos cerrando el último trámite formal ante el SII para abrir la emisión real al público general; cuando te sumes, cada negocio activa su propia autorización con nuestra guía paso a paso.',
       },
       {
         q: '¿Sobre qué puedo consultar?',
-        a: 'Puedes escribirnos sobre el recorrido, las funciones en desarrollo o posibles colaboraciones.',
+        a: 'Sobre el recorrido, dudas de cómo funcionará Pymio en tu negocio, sugerencias o posibles colaboraciones.',
       },
     ],
 
@@ -73,32 +74,33 @@ const t = {
     categoryCards: [
       {
         icon: 'DocumentTextIcon',
-        title: 'Documentos de ejemplo',
-        body: 'Conoce los borradores de ejemplo y consulta sobre el proceso de certificación ante el SII.',
+        title: 'Boletas, facturas y órdenes de compra',
+        body: 'Pregunta cómo emitir documentos, compartir PDFs con timbre del SII o generar órdenes de compra con tu logo.',
         tag: 'sii',
       },
       {
-        icon: 'WrenchScrewdriverIcon',
-        title: 'Uso de la demo',
-        body: 'Consulta sobre los ejemplos de ventas, inventario o el recorrido de Habla con Pimi.',
+        icon: 'SparklesIcon',
+        title: 'Cómo usar Pymio',
+        body: 'Consulta sobre ventas, productos o cómo funciona Habla con Pimi usando tu voz.',
         tag: 'technical',
       },
       {
-        icon: 'HandshakeIcon',
+        icon: 'UsersIcon',
         title: 'Colaboraciones',
-        body: 'Escríbenos si quieres conversar sobre una posible colaboración.',
+        body: 'Escríbenos si quieres conversar sobre una posible alianza o proyecto juntos.',
         tag: 'partnership',
       },
     ],
   },
   en: {
     badge: 'Contact',
-    heroTitle: 'Email Pymio.',
+    heroTitle: 'Write to us anytime.',
     heroSubtitle:
-      'Share your questions, ideas, or how you would like to collaborate with Pymio.',
+      'Share your questions, ideas, or how you would like to connect with the Pymio team.',
 
     formTitle: 'Prepare an email',
-    formSubtitle: 'Continue to open your email app with the message ready to review and send.',
+    formSubtitle:
+      'Continuing opens your email app with the message ready to review and send. For your safety, never include SII passwords (Clave Tributaria or ClaveÚnica) or private tax files.',
     labelName: 'Full name',
     labelEmail: 'Email address',
     labelPhone: 'Phone (optional)',
@@ -109,11 +111,11 @@ const t = {
     placeholderEmail: 'e.g. maria@mybusiness.cl',
     placeholderPhone: 'e.g. +56 9 1234 5678',
     placeholderCompany: 'e.g. La Esperanza Store',
-    placeholderMessage: 'Write your question about the demo...',
+    placeholderMessage: 'Tell us your question or idea in your own words...',
     placeholderCategory: 'Select a category',
     categories: [
-      { value: 'sii', label: 'Sample documents and SII' },
-      { value: 'technical', label: 'Using the demo' },
+      { value: 'sii', label: 'Receipts, invoices & SII' },
+      { value: 'technical', label: 'Using Pymio' },
       { value: 'partnership', label: 'Partnerships' },
       { value: 'other', label: 'Other question' },
     ],
@@ -131,19 +133,19 @@ const t = {
       },
     ],
 
-    faqTitle: 'About the demo',
+    faqTitle: 'Quick answers',
     faqs: [
       {
-        q: 'Does the web tour send my question?',
-        a: 'No. Continuing opens your email app with the message prepared. Review and send it from there.',
+        q: 'Does this form send my email automatically?',
+        a: 'No. Continuing opens your email app with the message prepared so you can review it calmly and send it from there.',
       },
       {
-        q: 'How is Pymio progressing with the SII?',
-        a: 'Pymio is in the SII certification process. The tour features sample drafts.',
+        q: 'Does Pymio issue receipts, invoices, and SII-stamped PDFs?',
+        a: 'Yes. The app already lets you save drafts and issue receipts, invoices, debit notes, and credit notes, download and share their PDFs with an SII-approved electronic stamp, and issue custom purchase orders with your logo. We are completing the final formal step with the SII to open live issuance to the general public; when you join, each business activates its own authorization with our step-by-step guidance.',
       },
       {
         q: 'What can I ask about?',
-        a: 'You can write to us about the tour, features in development, or potential collaborations.',
+        a: 'Ask about the tour, how Pymio could fit your business, feedback, or potential partnerships.',
       },
     ],
 
@@ -151,20 +153,20 @@ const t = {
     categoryCards: [
       {
         icon: 'DocumentTextIcon',
-        title: 'Sample documents',
-        body: 'Explore sample drafts and ask about the SII certification process.',
+        title: 'Receipts, invoices & purchase orders',
+        body: 'Ask how to issue documents, share SII-stamped PDFs, or create custom purchase orders with your logo.',
         tag: 'sii',
       },
       {
-        icon: 'WrenchScrewdriverIcon',
-        title: 'Using the demo',
-        body: 'Ask about the sales, inventory, or Talk to Pimi examples in the tour.',
+        icon: 'SparklesIcon',
+        title: 'Using Pymio',
+        body: 'Ask about sales, products, or how Talk to Pimi works with your voice.',
         tag: 'technical',
       },
       {
-        icon: 'HandshakeIcon',
+        icon: 'UsersIcon',
         title: 'Partnerships',
-        body: 'Email us if you would like to discuss a possible collaboration.',
+        body: 'Email us if you would like to talk about working together.',
         tag: 'partnership',
       },
     ],
@@ -219,7 +221,8 @@ export default function ContactPage() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!validate()) return;
-    const category = tx.categories.find((item) => item.value === form.category)?.label ?? form.category;
+    const category =
+      tx.categories.find((item) => item.value === form.category)?.label ?? form.category;
     const subject = `${lang === 'es' ? 'Consulta sobre Pymio' : 'Pymio inquiry'}: ${category}`;
     const body = [
       `${lang === 'es' ? 'Nombre' : 'Name'}: ${form.name}`,
@@ -228,7 +231,9 @@ export default function ContactPage() {
       form.company && `${lang === 'es' ? 'Negocio' : 'Business'}: ${form.company}`,
       '',
       form.message,
-    ].filter(Boolean).join('\n');
+    ]
+      .filter(Boolean)
+      .join('\n');
     window.location.href = `mailto:hola@pymio.cl?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
@@ -281,11 +286,17 @@ export default function ContactPage() {
                 }}
               >
                 <div className="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
-                  <Icon name={card.icon as Parameters<typeof Icon>[0]['name']} size={22} className="text-primary" />
+                  <Icon
+                    name={card.icon as Parameters<typeof Icon>[0]['name']}
+                    size={22}
+                    className="text-primary"
+                  />
                 </div>
                 <h3 className="font-bold text-foreground text-base mb-2">{card.title}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{card.body}</p>
-                <div className={`mt-4 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold border ${categoryTagColors[card.tag]}`}>
+                <div
+                  className={`mt-4 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold border ${categoryTagColors[card.tag]}`}
+                >
                   {card.title}
                 </div>
               </div>
@@ -296,7 +307,6 @@ export default function ContactPage() {
         {/* ── Main Grid: Form + Info ── */}
         <section id="contact-form" className="max-w-7xl mx-auto px-5 md:px-8 pb-24">
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
-
             {/* ── Contact Form (3/5) ── */}
             <div className="lg:col-span-3">
               <div className="bg-card border border-border rounded-3xl p-8 md:p-10 shadow-sm">
@@ -305,112 +315,121 @@ export default function ContactPage() {
                   <p className="text-sm text-muted-foreground">{tx.formSubtitle}</p>
                 </div>
 
-                  <form onSubmit={handleSubmit} noValidate className="space-y-5">
-                    {/* Name + Email */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                      <div>
-                        <label className="block text-sm font-semibold text-foreground mb-1.5">
-                          {tx.labelName} <span className="text-red-500">*</span>
-                        </label>
-                        <input
-                          type="text"
-                          value={form.name}
-                          onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))}
-                          placeholder={tx.placeholderName}
-                          className={`w-full px-4 py-3 rounded-xl border bg-background text-foreground text-sm placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all ${errors.name ? 'border-red-400' : 'border-border'}`}
-                        />
-                        {errors.name && <p className="mt-1 text-xs text-red-500">{errors.name}</p>}
-                      </div>
-                      <div>
-                        <label className="block text-sm font-semibold text-foreground mb-1.5">
-                          {tx.labelEmail} <span className="text-red-500">*</span>
-                        </label>
-                        <input
-                          type="email"
-                          value={form.email}
-                          onChange={(e) => setForm((f) => ({ ...f, email: e.target.value }))}
-                          placeholder={tx.placeholderEmail}
-                          className={`w-full px-4 py-3 rounded-xl border bg-background text-foreground text-sm placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all ${errors.email ? 'border-red-400' : 'border-border'}`}
-                        />
-                        {errors.email && <p className="mt-1 text-xs text-red-500">{errors.email}</p>}
-                      </div>
-                    </div>
-
-                    {/* Phone + Company */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                      <div>
-                        <label className="block text-sm font-semibold text-foreground mb-1.5">
-                          {tx.labelPhone}
-                        </label>
-                        <input
-                          type="tel"
-                          value={form.phone}
-                          onChange={(e) => setForm((f) => ({ ...f, phone: e.target.value }))}
-                          placeholder={tx.placeholderPhone}
-                          className="w-full px-4 py-3 rounded-xl border border-border bg-background text-foreground text-sm placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-sm font-semibold text-foreground mb-1.5">
-                          {tx.labelCompany}
-                        </label>
-                        <input
-                          type="text"
-                          value={form.company}
-                          onChange={(e) => setForm((f) => ({ ...f, company: e.target.value }))}
-                          placeholder={tx.placeholderCompany}
-                          className="w-full px-4 py-3 rounded-xl border border-border bg-background text-foreground text-sm placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all"
-                        />
-                      </div>
-                    </div>
-
-                    {/* Category */}
+                <form onSubmit={handleSubmit} noValidate className="space-y-5">
+                  {/* Name + Email */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div>
                       <label className="block text-sm font-semibold text-foreground mb-1.5">
-                        {tx.labelCategory} <span className="text-red-500">*</span>
+                        {tx.labelName} <span className="text-red-500">*</span>
                       </label>
-                      <select
-                        value={form.category}
-                        onChange={(e) => setForm((f) => ({ ...f, category: e.target.value as Category }))}
-                        className={`w-full px-4 py-3 rounded-xl border bg-background text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all appearance-none cursor-pointer ${errors.category ? 'border-red-400' : 'border-border'} ${!form.category ? 'text-muted-foreground/60' : ''}`}
-                      >
-                        <option value="" disabled>{tx.placeholderCategory}</option>
-                        {tx.categories.map((cat) => (
-                          <option key={cat.value} value={cat.value}>{cat.label}</option>
-                        ))}
-                      </select>
-                      {errors.category && <p className="mt-1 text-xs text-red-500">{errors.category}</p>}
-                    </div>
-
-                    {/* Message */}
-                    <div>
-                      <label className="block text-sm font-semibold text-foreground mb-1.5">
-                        {tx.labelMessage} <span className="text-red-500">*</span>
-                      </label>
-                      <textarea
-                        rows={5}
-                        value={form.message}
-                        onChange={(e) => setForm((f) => ({ ...f, message: e.target.value }))}
-                        placeholder={tx.placeholderMessage}
-                        className={`w-full px-4 py-3 rounded-xl border bg-background text-foreground text-sm placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all resize-none ${errors.message ? 'border-red-400' : 'border-border'}`}
+                      <input
+                        type="text"
+                        value={form.name}
+                        onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))}
+                        placeholder={tx.placeholderName}
+                        className={`w-full px-4 py-3 rounded-xl border bg-background text-foreground text-sm placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all ${errors.name ? 'border-red-400' : 'border-border'}`}
                       />
-                      {errors.message && <p className="mt-1 text-xs text-red-500">{errors.message}</p>}
+                      {errors.name && <p className="mt-1 text-xs text-red-500">{errors.name}</p>}
                     </div>
+                    <div>
+                      <label className="block text-sm font-semibold text-foreground mb-1.5">
+                        {tx.labelEmail} <span className="text-red-500">*</span>
+                      </label>
+                      <input
+                        type="email"
+                        value={form.email}
+                        onChange={(e) => setForm((f) => ({ ...f, email: e.target.value }))}
+                        placeholder={tx.placeholderEmail}
+                        className={`w-full px-4 py-3 rounded-xl border bg-background text-foreground text-sm placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all ${errors.email ? 'border-red-400' : 'border-border'}`}
+                      />
+                      {errors.email && <p className="mt-1 text-xs text-red-500">{errors.email}</p>}
+                    </div>
+                  </div>
 
-                    <button
-                      type="submit"
-                      className="w-full flex items-center justify-center gap-2.5 bg-primary text-primary-foreground py-3.5 rounded-xl font-bold text-sm hover:bg-accent transition-all duration-300 shadow-md hover:shadow-lg"
+                  {/* Phone + Company */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                      <label className="block text-sm font-semibold text-foreground mb-1.5">
+                        {tx.labelPhone}
+                      </label>
+                      <input
+                        type="tel"
+                        value={form.phone}
+                        onChange={(e) => setForm((f) => ({ ...f, phone: e.target.value }))}
+                        placeholder={tx.placeholderPhone}
+                        className="w-full px-4 py-3 rounded-xl border border-border bg-background text-foreground text-sm placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-sm font-semibold text-foreground mb-1.5">
+                        {tx.labelCompany}
+                      </label>
+                      <input
+                        type="text"
+                        value={form.company}
+                        onChange={(e) => setForm((f) => ({ ...f, company: e.target.value }))}
+                        placeholder={tx.placeholderCompany}
+                        className="w-full px-4 py-3 rounded-xl border border-border bg-background text-foreground text-sm placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all"
+                      />
+                    </div>
+                  </div>
+
+                  {/* Category */}
+                  <div>
+                    <label className="block text-sm font-semibold text-foreground mb-1.5">
+                      {tx.labelCategory} <span className="text-red-500">*</span>
+                    </label>
+                    <select
+                      value={form.category}
+                      onChange={(e) =>
+                        setForm((f) => ({ ...f, category: e.target.value as Category }))
+                      }
+                      className={`w-full px-4 py-3 rounded-xl border bg-background text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all appearance-none cursor-pointer ${errors.category ? 'border-red-400' : 'border-border'} ${!form.category ? 'text-muted-foreground/60' : ''}`}
                     >
-                      <Icon name="PaperAirplaneIcon" size={16} variant="solid" />
-                      {tx.submit}
-                    </button>
-                  </form>
+                      <option value="" disabled>
+                        {tx.placeholderCategory}
+                      </option>
+                      {tx.categories.map((cat) => (
+                        <option key={cat.value} value={cat.value}>
+                          {cat.label}
+                        </option>
+                      ))}
+                    </select>
+                    {errors.category && (
+                      <p className="mt-1 text-xs text-red-500">{errors.category}</p>
+                    )}
+                  </div>
+
+                  {/* Message */}
+                  <div>
+                    <label className="block text-sm font-semibold text-foreground mb-1.5">
+                      {tx.labelMessage} <span className="text-red-500">*</span>
+                    </label>
+                    <textarea
+                      rows={5}
+                      value={form.message}
+                      onChange={(e) => setForm((f) => ({ ...f, message: e.target.value }))}
+                      placeholder={tx.placeholderMessage}
+                      className={`w-full px-4 py-3 rounded-xl border bg-background text-foreground text-sm placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all resize-none ${errors.message ? 'border-red-400' : 'border-border'}`}
+                    />
+                    {errors.message && (
+                      <p className="mt-1 text-xs text-red-500">{errors.message}</p>
+                    )}
+                  </div>
+
+                  <button
+                    type="submit"
+                    className="w-full flex items-center justify-center gap-2.5 bg-primary text-primary-foreground py-3.5 rounded-xl font-bold text-sm hover:bg-accent transition-all duration-300 shadow-md hover:shadow-lg"
+                  >
+                    <Icon name="PaperAirplaneIcon" size={16} variant="solid" />
+                    {tx.submit}
+                  </button>
+                </form>
               </div>
             </div>
 
             {/* ── Right Column: Info + FAQ (2/5) ── */}
             <div className="lg:col-span-2 flex flex-col gap-6">
-
               {/* Contact Info Card */}
               <div className="bg-primary rounded-3xl p-8 text-primary-foreground">
                 <h2 className="text-lg font-extrabold mb-6">{tx.infoTitle}</h2>
@@ -418,7 +437,11 @@ export default function ContactPage() {
                   {tx.infoItems.map((item) => (
                     <div key={item.label} className="flex items-start gap-3.5">
                       <div className="w-9 h-9 rounded-xl bg-white/15 flex items-center justify-center flex-shrink-0 mt-0.5">
-                        <Icon name={item.icon as Parameters<typeof Icon>[0]['name']} size={17} className="text-primary-foreground" />
+                        <Icon
+                          name={item.icon as Parameters<typeof Icon>[0]['name']}
+                          size={17}
+                          className="text-primary-foreground"
+                        />
                       </div>
                       <div>
                         <p className="text-xs font-semibold text-primary-foreground/60 uppercase tracking-wider mb-0.5">
@@ -434,7 +457,9 @@ export default function ContactPage() {
                             {item.value}
                           </a>
                         ) : (
-                          <p className="text-sm font-semibold text-primary-foreground">{item.value}</p>
+                          <p className="text-sm font-semibold text-primary-foreground">
+                            {item.value}
+                          </p>
                         )}
                       </div>
                     </div>

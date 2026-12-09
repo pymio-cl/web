@@ -1,15 +1,15 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Icon from '@/components/ui/AppIcon';
 
-
 const t = {
   es: {
     badge: 'Política de Privacidad',
-    lastUpdated: 'Última actualización: 8 de septiembre de 2026',
+    lastUpdated: 'Última actualización: 9 de diciembre de 2026',
     heroTitle: 'Tu privacidad es nuestra prioridad.',
     heroSubtitle:
       'En Pymio creemos que tus datos son tuyos. Nunca los vendemos, nunca los compartimos sin tu permiso.',
@@ -48,7 +48,7 @@ const t = {
           'Datos de tu negocio: nombre del negocio, tipo de actividad, ventas registradas, inventario y facturas que ingresas voluntariamente a la app.',
           'Datos de uso: cómo interactúas con la app (funciones usadas, frecuencia, errores) para mejorar la experiencia.',
           'Datos del dispositivo: modelo, sistema operativo y versión de la app para soporte técnico.',
-          'Datos de voz (opcional): si usas Habla con Pimi, procesamos el audio localmente en tu dispositivo. No almacenamos grabaciones de voz en nuestros servidores.',
+          'Habla con Pimi (uso opcional por voz o texto): el reconocimiento de voz funciona con tu teléfono y nunca guardamos grabaciones de audio en nuestros servidores. Cuando usas esta ayuda, el texto de tu solicitud viaja por internet hacia Google Gemini para poder entenderla y preparar un borrador que tú siempre revisas antes de guardar (solo guardamos un código interno de verificación, nunca tu mensaje completo).',
         ],
       },
       {
@@ -70,8 +70,9 @@ const t = {
         title: '4. Con quién compartimos tus datos',
         content: [
           'No vendemos tus datos. Punto.',
-          'Proveedores de infraestructura: utilizamos servicios de nube (con servidores en la región de América del Sur cuando es posible) para almacenar datos de forma segura. Estos proveedores están contractualmente obligados a proteger tu información.',
-          'Servicio de Impuestos Internos (SII): solo si tú activas la integración de facturación electrónica y nos autorizas expresamente a enviar datos en tu nombre.',
+          'Proveedores de infraestructura y alojamiento: utilizamos servicios en la nube para alojar el sitio web y las versiones de prueba o piloto controlado, siempre bajo acuerdos estrictos de confidencialidad y seguridad.',
+          'Google Gemini (asistente de voz y texto): cuando decides usar Habla con Pimi, el texto de tu solicitud se envía a Google Gemini para ordenarlo y proponerte un borrador sujeto a tu confirmación.',
+          'Servicio de Impuestos Internos (SII): únicamente cuando la emisión en producción esté habilitada, tú la actives expresamente y cuentes con tu propia autorización del SII, certificado digital y folios autorizados. Pymio nunca guarda tu Clave Tributaria ni tu ClaveÚnica.',
           'Autoridades legales: únicamente si existe una orden judicial o requerimiento legal válido bajo la ley chilena.',
           'En caso de fusión o adquisición de Pymio SpA, te notificaremos con al menos 30 días de anticipación y podrás eliminar tu cuenta antes de cualquier transferencia.',
         ],
@@ -95,9 +96,9 @@ const t = {
         icon: 'LockClosedIcon',
         title: '6. Seguridad',
         content: [
-          'Protegemos tus datos con cifrado AES-256 en reposo y TLS 1.3 en tránsito.',
-          'Realizamos auditorías de seguridad periódicas y pruebas de penetración.',
-          'El acceso a datos de producción está restringido a un número mínimo de empleados con autenticación de dos factores obligatoria.',
+          'Protegemos la información cuando viaja por internet mediante conexión segura cifrada (HTTPS/TLS) y resguardamos los borradores sin conexión en tu teléfono con almacenamiento cifrado (llave de 256 bits).',
+          'Mantenemos una separación estricta en nuestra base de datos para que cada negocio vea únicamente su propia información y revisamos periódicamente los controles de acceso.',
+          'El acceso administrativo a las versiones de prueba y piloto está restringido solo al personal autorizado.',
           'En caso de una brecha de seguridad que afecte tus datos, te notificaremos dentro de las 72 horas siguientes a su detección, conforme a la normativa vigente.',
           'Conservamos tus datos mientras tu cuenta esté activa. Si eliminas tu cuenta, borraremos tus datos personales en un plazo de 30 días, salvo obligación legal de conservarlos.',
         ],
@@ -110,7 +111,7 @@ const t = {
           'El sitio web pymio.cl utiliza cookies estrictamente necesarias para su funcionamiento (sesión, preferencias de idioma).',
           'No utilizamos cookies de seguimiento publicitario ni compartimos datos de navegación con redes publicitarias.',
           'Puedes configurar tu navegador para rechazar cookies, aunque algunas funciones del sitio podrían verse afectadas.',
-          'La app móvil no utiliza cookies. Usa almacenamiento local en tu dispositivo únicamente para mejorar el rendimiento.',
+          'La app móvil no utiliza cookies. Usa almacenamiento local cifrado en tu dispositivo para guardar borradores sin conexión y preferencias.',
         ],
       },
       {
@@ -152,7 +153,7 @@ const t = {
   },
   en: {
     badge: 'Privacy Policy',
-    lastUpdated: 'Last updated: September 8, 2026',
+    lastUpdated: 'Last updated: December 9, 2026',
     heroTitle: 'Your privacy is our priority.',
     heroSubtitle:
       'At Pymio we believe your data is yours. We never sell it, never share it without your permission.',
@@ -179,7 +180,7 @@ const t = {
         content: [
           'Pymio SpA is a Chilean company based in Santiago, Chile. We operate the Pymio mobile app and the website pymio.cl.',
           'We are responsible for processing your personal data in accordance with Chilean Law No. 19,628 on the Protection of Private Life and its current amendments.',
-          'If you have questions about this policy, you can contact us at: privacy@pymio.cl',
+          'If you have questions about this policy, you can contact us at: privacidad@pymio.cl',
         ],
       },
       {
@@ -191,7 +192,7 @@ const t = {
           'Business data: business name, type of activity, recorded sales, inventory, and invoices you voluntarily enter into the app.',
           'Usage data: how you interact with the app (features used, frequency, errors) to improve the experience.',
           'Device data: model, operating system, and app version for technical support.',
-          'Voice data (optional): if you use Talk to Pimi, we process audio locally on your device. We do not store voice recordings on our servers.',
+          'Talk to Pimi (optional voice or text help): speech recognition uses your device and we never store audio recordings on our servers. When you choose to use this help, the text of your request is sent over the internet to Google Gemini so it can understand it and prepare a draft for you to review before saving (we only keep an internal security verification code, never the full text of your message).',
         ],
       },
       {
@@ -213,8 +214,9 @@ const t = {
         title: '4. Who we share your data with',
         content: [
           'We do not sell your data. Period.',
-          'Infrastructure providers: we use cloud services (with servers in the South American region when possible) to store data securely. These providers are contractually obligated to protect your information.',
-          'Internal Revenue Service (SII): only if you activate the electronic invoicing integration and expressly authorize us to submit data on your behalf.',
+          'Infrastructure and hosting providers: we use cloud services to host the website and our development or controlled pilot environments, under strict confidentiality and security obligations.',
+          'Google Gemini (voice and text assistant): when you choose to use Talk to Pimi, your request text is sent to Google Gemini to organize it and propose a draft for your confirmation.',
+          'Internal Revenue Service (SII): only once production invoicing is enabled, expressly activated by you, and backed by your own SII authorization, digital certificate, and authorized folios. Pymio never stores your Clave Tributaria or ClaveÚnica.',
           'Legal authorities: only if there is a valid court order or legal requirement under Chilean law.',
           'In the event of a merger or acquisition of Pymio SpA, we will notify you at least 30 days in advance and you may delete your account before any transfer.',
         ],
@@ -230,7 +232,7 @@ const t = {
           'Cancellation: request deletion of your data when it is no longer necessary.',
           'Opposition: object to the processing of your data for specific purposes.',
           'Portability: receive your data in a machine-readable format.',
-          'To exercise any of these rights, write to us at privacy@pymio.cl. We will respond within a maximum of 15 business days.',
+          'To exercise any of these rights, write to us at privacidad@pymio.cl. We will respond within a maximum of 15 business days.',
         ],
       },
       {
@@ -238,9 +240,9 @@ const t = {
         icon: 'LockClosedIcon',
         title: '6. Security',
         content: [
-          'We protect your data with AES-256 encryption at rest and TLS 1.3 in transit.',
-          'We conduct periodic security audits and penetration testing.',
-          'Access to production data is restricted to a minimum number of employees with mandatory two-factor authentication.',
+          'We protect your information in transit using encrypted HTTPS/TLS connections and protect offline drafts on your phone using encrypted local storage (256-bit key).',
+          'We enforce strict database isolation so each business can only view its own records, and we review access controls periodically.',
+          'Administrative access to development and pilot environments is restricted to authorized personnel only.',
           'In the event of a security breach affecting your data, we will notify you within 72 hours of detection, in accordance with applicable regulations.',
           'We retain your data while your account is active. If you delete your account, we will erase your personal data within 30 days, unless legally required to retain it.',
         ],
@@ -253,7 +255,7 @@ const t = {
           'The website pymio.cl uses strictly necessary cookies for its operation (session, language preferences).',
           'We do not use advertising tracking cookies or share browsing data with advertising networks.',
           'You can configure your browser to reject cookies, although some site features may be affected.',
-          'The mobile app does not use cookies. It uses local storage on your device only to improve performance.',
+          'The mobile app does not use cookies. It uses encrypted local storage on your device for offline drafts and preferences.',
         ],
       },
       {
@@ -263,7 +265,7 @@ const t = {
         content: [
           'Pymio is intended for people over 18 years of age or minors who have parental or legal guardian authorization to operate a business.',
           'We do not intentionally collect data from children under 14. If we detect that a child of that age has created an account without authorization, we will delete their data immediately.',
-          'If you are a parent or guardian and believe your child has provided data without your consent, contact us at privacy@pymio.cl.',
+          'If you are a parent or guardian and believe your child has provided data without your consent, contact us at privacidad@pymio.cl.',
         ],
       },
       {
@@ -274,7 +276,7 @@ const t = {
           'We may update this policy to reflect changes in our practices or in Chilean legislation.',
           'We will notify you of significant changes by email and through a prominent notice in the app, at least 15 days in advance.',
           'Continued use of Pymio after the effective date of changes implies your acceptance of the updated policy.',
-          'You can always request previous versions of this policy by writing to us at privacy@pymio.cl.',
+          'You can always request previous versions of this policy by writing to us at privacidad@pymio.cl.',
         ],
       },
       {
@@ -283,7 +285,7 @@ const t = {
         title: '10. Contact',
         content: [
           'For any privacy inquiries, write to us at:',
-          'Email: privacy@pymio.cl',
+          'Email: privacidad@pymio.cl',
           'Address: Pymio SpA, Santiago, Chile',
           'We commit to responding within a maximum of 5 business days.',
         ],
@@ -328,11 +330,12 @@ export default function PrivacyPage() {
         <section className="py-8 pb-24">
           <div className="max-w-6xl mx-auto px-5 md:px-8">
             <div className="flex flex-col lg:flex-row gap-10">
-
               {/* Sticky TOC */}
               <aside className="lg:w-64 shrink-0">
                 <div className="lg:sticky lg:top-28 bg-muted/40 border border-border rounded-2xl p-5">
-                  <p className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">{tx.toc}</p>
+                  <p className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">
+                    {tx.toc}
+                  </p>
                   <nav className="flex flex-col gap-1">
                     {tx.tocItems.map((item, i) => (
                       <a
@@ -357,7 +360,11 @@ export default function PrivacyPage() {
                   >
                     <div className="flex items-center gap-3 mb-5">
                       <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
-                        <Icon name={section.icon as Parameters<typeof Icon>[0]['name']} size={20} className="text-primary" />
+                        <Icon
+                          name={section.icon as Parameters<typeof Icon>[0]['name']}
+                          size={20}
+                          className="text-primary"
+                        />
                       </div>
                       <h2 className="text-xl font-bold text-foreground">{section.title}</h2>
                     </div>
@@ -369,7 +376,9 @@ export default function PrivacyPage() {
                           ) : (
                             <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0" />
                           )}
-                          <p className="text-muted-foreground leading-relaxed text-sm md:text-base">{para}</p>
+                          <p className="text-muted-foreground leading-relaxed text-sm md:text-base">
+                            {para}
+                          </p>
                         </li>
                       ))}
                     </ul>
@@ -378,20 +387,20 @@ export default function PrivacyPage() {
 
                 {/* Footer CTA */}
                 <div className="flex flex-col sm:flex-row gap-3 pt-2">
-                  <a
+                  <Link
                     href="/"
                     className="flex items-center justify-center gap-2 border border-border text-foreground px-6 py-3 rounded-full text-sm font-semibold hover:bg-muted transition-colors duration-200"
                   >
                     <Icon name="ArrowLeftIcon" size={16} />
                     {tx.backHome}
-                  </a>
-                  <a
+                  </Link>
+                  <Link
                     href="/terms"
                     className="flex items-center justify-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-full text-sm font-bold hover:bg-accent transition-colors duration-300 shadow-md"
                   >
                     <Icon name="DocumentTextIcon" size={16} />
                     {tx.viewTerms}
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>

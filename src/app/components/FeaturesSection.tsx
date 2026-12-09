@@ -9,88 +9,123 @@ interface FeaturesSectionProps {
 
 const t = {
   es: {
-    eyebrow: 'Funciones en desarrollo',
-    title:   'Conoce lo que muestra Pymio.',
-    subtitle:'Descubre cómo Pymio está tomando forma a través de ejemplos pensados para acompañarte en tu día a día.',
+    eyebrow: 'Tecnología que acompaña',
+    title: 'Lo importante de tu negocio, simple y en un lugar.',
+    subtitle:
+      'Estamos diseñando Pymio con pasos claros y sin palabras difíciles, para que te sientas cómodo desde el primer día. Todo lo que verás aquí son ejemplos del recorrido.',
     features: [
       {
-        icon:    'DocumentTextIcon' as const,
-        color:   'primary',
-        tag:     'Documentos de ejemplo',
-        title:   'Boletas y facturas',
-        benefit: 'Explora borradores de boletas, facturas, notas de débito y notas de crédito con varios productos.',
-        detail:  'Conoce cómo se valida el formato del RUT y se calcula el IVA del 19% en un borrador de ejemplo.',
-        big:     true,
+        icon: 'DocumentTextIcon' as const,
+        color: 'primary',
+        tag: 'Con timbre del SII',
+        title: 'Boletas, facturas y notas',
+        benefit:
+          'Guarda borradores o emite boletas, facturas, notas de débito y notas de crédito sin pelear con fórmulas.',
+        detail:
+          'Calcula el IVA del 19% automáticamente y descarga o comparte el PDF con timbre electrónico aprobado por el SII en un toque.',
+        big: true,
       },
       {
-        icon:    'ChartBarIcon' as const,
-        color:   'accent',
-        tag:     'Resumen de ejemplo',
-        title:   'Ventas',
-        benefit: 'Explora un resumen por día, semana, mes o año y revisa ventas pendientes de ejemplo.',
-        detail:  '',
-        big:     false,
+        icon: 'ChartBarIcon' as const,
+        color: 'accent',
+        tag: 'Claridad diaria',
+        title: 'Ventas',
+        benefit:
+          'Mira cómo va tu día, tu semana o tu mes de un vistazo, sin planillas complicadas.',
+        detail: '',
+        big: false,
       },
       {
-        icon:    'ArchiveBoxIcon' as const,
-        color:   'accent',
-        tag:     'Inventario de ejemplo',
-        title:   'Inventario',
-        benefit: 'Revisa productos de prueba y ejemplos de alertas de stock.',
-        detail:  '',
-        big:     false,
+        icon: 'ArchiveBoxIcon' as const,
+        color: 'accent',
+        tag: 'Sin sorpresas',
+        title: 'Inventario',
+        benefit:
+          'Lleva la cuenta de tus productos y recibe avisos suaves cuando algo se esté acabando.',
+        detail: '',
+        big: false,
       },
       {
-        icon:    'MicrophoneIcon' as const,
-        color:   'primary',
-        tag:     'Voz con Gemini',
-        title:   'Habla con Pimi',
-        benefit: 'Con tu voz, comienza a registrar una venta de forma sencilla.',
-        detail:  'Con Gemini, transforma lo que dices en un borrador de venta que puedes revisar.',
-        big:     true,
+        icon: 'MicrophoneIcon' as const,
+        color: 'primary',
+        tag: 'Con tu propia voz',
+        title: 'Habla con Pimi',
+        benefit:
+          'Cuando tengas las manos ocupadas, cuéntale tu venta en voz alta y en tus propias palabras.',
+        detail:
+          'Pimi te escucha en español chileno y arma un borrador ordenado. Nada se guarda hasta que tú lo revises y confirmes.',
+        big: true,
+      },
+      {
+        icon: 'ClipboardDocumentCheckIcon' as const,
+        color: 'primary',
+        tag: 'Personalizadas con tu marca',
+        title: 'Órdenes de compra con tu logo',
+        benefit:
+          'Crea y emite órdenes de compra comerciales con el logo de tu negocio, listas en PDF para descargar y enviar a tus proveedores.',
+        detail:
+          'Ordena tus pedidos por proveedor, cantidades y totales sin depender de planillas ni documentos hechos a mano.',
+        big: false,
       },
     ],
   },
   en: {
-    eyebrow: 'Features in development',
-    title:   'Explore the Pymio demo.',
-    subtitle:'Discover how Pymio is taking shape through examples inspired by your day-to-day business.',
+    eyebrow: 'Technology that supports you',
+    title: 'Your business essentials, simple and in one place.',
+    subtitle:
+      'We’re designing Pymio with clear steps and plain language so you feel at ease from day one. Everything shown here uses sample examples from the tour.',
     features: [
       {
-        icon:    'DocumentTextIcon' as const,
-        color:   'primary',
-        tag:     'Sample documents',
-        title:   'Receipts and invoices',
-        benefit: 'Explore receipt, invoice, debit-note, and credit-note drafts with multiple products.',
-        detail:  'See how RUT format is checked and 19% VAT is calculated in a sample draft.',
-        big:     true,
+        icon: 'DocumentTextIcon' as const,
+        color: 'primary',
+        tag: 'SII-approved format',
+        title: 'Receipts, invoices & notes',
+        benefit:
+          'Save drafts or issue receipts, invoices, debit notes, and credit notes without wrestling with formulas.',
+        detail:
+          'Calculates 19% VAT automatically and lets you download or share the PDF with an SII-approved electronic stamp in one tap.',
+        big: true,
       },
       {
-        icon:    'ChartBarIcon' as const,
-        color:   'accent',
-        tag:     'Sample summary',
-        title:   'Sales',
-        benefit: 'Explore a day, week, month, or year summary and review sample pending sales.',
-        detail:  '',
-        big:     false,
+        icon: 'ChartBarIcon' as const,
+        color: 'accent',
+        tag: 'Daily clarity',
+        title: 'Sales',
+        benefit:
+          'See how your day, week, or month is going at a glance, without messy spreadsheets.',
+        detail: '',
+        big: false,
       },
       {
-        icon:    'ArchiveBoxIcon' as const,
-        color:   'accent',
-        tag:     'Sample inventory',
-        title:   'Inventory',
-        benefit: 'Review sample products and example low-stock alerts.',
-        detail:  '',
-        big:     false,
+        icon: 'ArchiveBoxIcon' as const,
+        color: 'accent',
+        tag: 'No surprises',
+        title: 'Inventory',
+        benefit:
+          'Keep track of your products and get gentle reminders when something is running low.',
+        detail: '',
+        big: false,
       },
       {
-        icon:    'MicrophoneIcon' as const,
-        color:   'primary',
-        tag:     'Voice with Gemini',
-        title:   'Talk to Pimi',
-        benefit: 'Start recording a sale simply by using your voice.',
-        detail:  'With Gemini, turn what you say into a sales draft you can review.',
-        big:     true,
+        icon: 'MicrophoneIcon' as const,
+        color: 'primary',
+        tag: 'With your own voice',
+        title: 'Talk to Pimi',
+        benefit: 'When your hands are full, just say the sale out loud in your own words.',
+        detail:
+          'Pimi understands everyday Chilean Spanish and prepares a clean draft. Nothing is saved until you review and confirm it.',
+        big: true,
+      },
+      {
+        icon: 'ClipboardDocumentCheckIcon' as const,
+        color: 'primary',
+        tag: 'Branded with your logo',
+        title: 'Custom purchase orders with your logo',
+        benefit:
+          'Create and issue commercial purchase orders with your business logo, ready in PDF to download and send to suppliers.',
+        detail:
+          'Organize supplier orders, quantities, and totals without relying on spreadsheets or hand-built documents.',
+        big: false,
       },
     ],
   },
@@ -98,18 +133,18 @@ const t = {
 
 const colorMap = {
   primary: {
-    bg:      'bg-secondary',
-    icon:    'text-primary-foreground',
-    tag:     'bg-primary/10 text-primary-foreground',
-    border:  'border-primary/20',
-    hover:   'hover:border-primary/50 hover:shadow-primary/10',
+    bg: 'bg-secondary',
+    icon: 'text-primary-foreground',
+    tag: 'bg-primary/10 text-primary-foreground',
+    border: 'border-primary/20',
+    hover: 'hover:border-primary/50 hover:shadow-primary/10',
   },
   accent: {
-    bg:      'bg-accent/20',
-    icon:    'text-accent-foreground',
-    tag:     'bg-accent/20 text-accent-foreground',
-    border:  'border-accent/35',
-    hover:   'hover:border-accent/60 hover:shadow-accent/10',
+    bg: 'bg-accent/20',
+    icon: 'text-accent-foreground',
+    tag: 'bg-accent/20 text-accent-foreground',
+    border: 'border-accent/35',
+    hover: 'hover:border-accent/60 hover:shadow-accent/10',
   },
 };
 
@@ -136,7 +171,8 @@ export default function FeaturesSection({ lang }: FeaturesSectionProps) {
   // Bento grid map:
   // Row 1: [col-1: SII cs-1 rs-2] [col-2: Ventas cs-1 rs-1] [col-3: AsistenteVoz cs-1 rs-2]
   // Row 2: [col-1: (SII cont.)] [col-2: Inventario cs-1 rs-1] [col-3: (AsistenteVoz cont.)]
-  const [sii, ventas, inventario, voz] = tx.features;
+  // Row 3: [col-1..3: Órdenes de compra personalizadas]
+  const [sii, ventas, inventario, voz, ordenes] = tx.features;
 
   return (
     <section
@@ -152,14 +188,17 @@ export default function FeaturesSection({ lang }: FeaturesSectionProps) {
           className="text-center mb-14 animate-on-scroll opacity-100"
           style={{ animation: 'fadeSlideIn 0.7s ease-out 0s both' }}
         >
-          <p className="text-xs font-bold uppercase tracking-[0.3em] text-accent-foreground mb-3">{tx.eyebrow}</p>
+          <p className="text-xs font-bold uppercase tracking-[0.3em] text-accent-foreground mb-3">
+            {tx.eyebrow}
+          </p>
           <h2 className="text-hero-md text-foreground mb-4">{tx.title}</h2>
-          <p className="text-pretty text-base text-muted-foreground max-w-xl mx-auto leading-relaxed">{tx.subtitle}</p>
+          <p className="text-pretty text-base text-muted-foreground max-w-xl mx-auto leading-relaxed">
+            {tx.subtitle}
+          </p>
         </div>
 
         {/* Bento Grid — 3 columns on lg */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5">
-
           {/* Card 1: SII — col-span-1 row-span-2 (big) */}
           {/* lg: col-1, rows 1-2 */}
           <div
@@ -175,14 +214,26 @@ export default function FeaturesSection({ lang }: FeaturesSectionProps) {
           >
             <div className="absolute top-0 right-0 w-40 h-40 blob-primary opacity-30 pointer-events-none" />
             <div className="relative z-10">
-              <span className={`inline-block text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full mb-4 ${colorMap[sii.color as keyof typeof colorMap].tag}`}>
+              <span
+                className={`inline-block text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full mb-4 ${colorMap[sii.color as keyof typeof colorMap].tag}`}
+              >
                 {sii.tag}
               </span>
-              <div className={`w-14 h-14 rounded-2xl ${colorMap[sii.color as keyof typeof colorMap].bg} flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300`}>
-                <Icon name={sii.icon} size={28} className={colorMap[sii.color as keyof typeof colorMap].icon} />
+              <div
+                className={`w-14 h-14 rounded-2xl ${colorMap[sii.color as keyof typeof colorMap].bg} flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300`}
+              >
+                <Icon
+                  name={sii.icon}
+                  size={28}
+                  className={colorMap[sii.color as keyof typeof colorMap].icon}
+                />
               </div>
-              <h3 className="text-2xl font-extrabold text-foreground mb-3 tracking-tight">{sii.title}</h3>
-              <p className="text-base font-semibold text-foreground/90 mb-3 leading-snug">{sii.benefit}</p>
+              <h3 className="text-2xl font-extrabold text-foreground mb-3 tracking-tight">
+                {sii.title}
+              </h3>
+              <p className="text-base font-semibold text-foreground/90 mb-3 leading-snug">
+                {sii.benefit}
+              </p>
               {sii.detail && (
                 <p className="text-sm text-muted-foreground leading-relaxed">{sii.detail}</p>
               )}
@@ -193,7 +244,7 @@ export default function FeaturesSection({ lang }: FeaturesSectionProps) {
                 <div className="flex items-center gap-2 mb-2">
                   <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
                   <span className="text-xs font-bold text-primary-foreground uppercase tracking-wider">
-                    {lang === 'es' ? 'Borrador de ejemplo' : 'Sample draft'}
+                    {lang === 'es' ? 'PDF con timbre electrónico' : 'PDF with electronic stamp'}
                   </span>
                 </div>
                 <div className="flex items-end gap-1">
@@ -221,15 +272,27 @@ export default function FeaturesSection({ lang }: FeaturesSectionProps) {
             `}
             style={{ animation: 'fadeSlideIn 0.7s ease-out 0.2s both' }}
           >
-            <span className={`inline-block text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full self-start ${colorMap[ventas.color as keyof typeof colorMap].tag}`}>
+            <span
+              className={`inline-block text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full self-start ${colorMap[ventas.color as keyof typeof colorMap].tag}`}
+            >
               {ventas.tag}
             </span>
-            <div className={`w-12 h-12 rounded-2xl ${colorMap[ventas.color as keyof typeof colorMap].bg} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
-              <Icon name={ventas.icon} size={24} className={colorMap[ventas.color as keyof typeof colorMap].icon} />
+            <div
+              className={`w-12 h-12 rounded-2xl ${colorMap[ventas.color as keyof typeof colorMap].bg} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}
+            >
+              <Icon
+                name={ventas.icon}
+                size={24}
+                className={colorMap[ventas.color as keyof typeof colorMap].icon}
+              />
             </div>
             <div>
-              <h3 className="text-xl font-extrabold text-foreground mb-2 tracking-tight">{ventas.title}</h3>
-              <p className="text-sm font-semibold text-muted-foreground leading-snug">{ventas.benefit}</p>
+              <h3 className="text-xl font-extrabold text-foreground mb-2 tracking-tight">
+                {ventas.title}
+              </h3>
+              <p className="text-sm font-semibold text-muted-foreground leading-snug">
+                {ventas.benefit}
+              </p>
             </div>
             {/* Mini chart */}
             <div className="mt-auto flex items-end gap-1 h-10">
@@ -264,11 +327,13 @@ export default function FeaturesSection({ lang }: FeaturesSectionProps) {
               <div className="w-14 h-14 rounded-2xl bg-white/15 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
                 <Icon name={voz.icon} size={28} className="text-white" />
               </div>
-              <h3 className="text-2xl font-extrabold text-white mb-3 tracking-tight">{voz.title}</h3>
-              <p className="text-base font-semibold text-white/90 mb-3 leading-snug">{voz.benefit}</p>
-              {voz.detail && (
-                <p className="text-sm text-white/70 leading-relaxed">{voz.detail}</p>
-              )}
+              <h3 className="text-2xl font-extrabold text-white mb-3 tracking-tight">
+                {voz.title}
+              </h3>
+              <p className="text-base font-semibold text-white/90 mb-3 leading-snug">
+                {voz.benefit}
+              </p>
+              {voz.detail && <p className="text-sm text-white/70 leading-relaxed">{voz.detail}</p>}
             </div>
             {/* Voice wave animation */}
             <div className="mt-auto relative z-10">
@@ -286,7 +351,7 @@ export default function FeaturesSection({ lang }: FeaturesSectionProps) {
                 </div>
                 {/* Wave bars */}
                 <div className="flex items-center gap-0.5 h-8 justify-center">
-                  {[4,8,14,20,14,24,18,12,22,16,8,20,14,10,18].map((h, i) => (
+                  {[4, 8, 14, 20, 14, 24, 18, 12, 22, 16, 8, 20, 14, 10, 18].map((h, i) => (
                     <div
                       key={i}
                       className="w-1 rounded-full bg-accent/60"
@@ -299,7 +364,9 @@ export default function FeaturesSection({ lang }: FeaturesSectionProps) {
                   ))}
                 </div>
                 <p className="text-white/80 text-xs font-semibold mt-3 italic">
-                  {lang === 'es' ? '"Vendí 5 marraquetas a $200 cada una"' : '"Sold 5 bread rolls at $200 each"'}
+                  {lang === 'es'
+                    ? '"Vendí 5 marraquetas a $200 cada una"'
+                    : '"Sold 5 bread rolls at $200 each"'}
                 </p>
               </div>
             </div>
@@ -317,26 +384,40 @@ export default function FeaturesSection({ lang }: FeaturesSectionProps) {
             `}
             style={{ animation: 'fadeSlideIn 0.7s ease-out 0.3s both' }}
           >
-            <span className={`inline-block text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full self-start ${colorMap[inventario.color as keyof typeof colorMap].tag}`}>
+            <span
+              className={`inline-block text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full self-start ${colorMap[inventario.color as keyof typeof colorMap].tag}`}
+            >
               {inventario.tag}
             </span>
-            <div className={`w-12 h-12 rounded-2xl ${colorMap[inventario.color as keyof typeof colorMap].bg} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
-              <Icon name={inventario.icon} size={24} className={colorMap[inventario.color as keyof typeof colorMap].icon} />
+            <div
+              className={`w-12 h-12 rounded-2xl ${colorMap[inventario.color as keyof typeof colorMap].bg} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}
+            >
+              <Icon
+                name={inventario.icon}
+                size={24}
+                className={colorMap[inventario.color as keyof typeof colorMap].icon}
+              />
             </div>
             <div>
-              <h3 className="text-xl font-extrabold text-foreground mb-2 tracking-tight">{inventario.title}</h3>
-              <p className="text-sm font-semibold text-muted-foreground leading-snug">{inventario.benefit}</p>
+              <h3 className="text-xl font-extrabold text-foreground mb-2 tracking-tight">
+                {inventario.title}
+              </h3>
+              <p className="text-sm font-semibold text-muted-foreground leading-snug">
+                {inventario.benefit}
+              </p>
             </div>
             {/* Stock indicator */}
             <div className="mt-auto space-y-2">
               {[
                 { name: lang === 'es' ? 'Marraquetas' : 'Bread rolls', pct: 72 },
-                { name: lang === 'es' ? 'Bebidas' : 'Drinks',         pct: 28 },
+                { name: lang === 'es' ? 'Bebidas' : 'Drinks', pct: 28 },
               ].map((item) => (
                 <div key={item.name}>
                   <div className="flex justify-between text-[11px] font-semibold mb-1">
                     <span className="text-foreground">{item.name}</span>
-                    <span className={item.pct < 35 ? 'text-red-500' : 'text-muted-foreground'}>{item.pct}%</span>
+                    <span className={item.pct < 35 ? 'text-red-500' : 'text-muted-foreground'}>
+                      {item.pct}%
+                    </span>
                   </div>
                   <div className="h-1.5 bg-muted rounded-full overflow-hidden">
                     <div
@@ -346,6 +427,79 @@ export default function FeaturesSection({ lang }: FeaturesSectionProps) {
                   </div>
                 </div>
               ))}
+            </div>
+          </div>
+
+          {/* Card 5: Órdenes de compra — full width row */}
+          <div
+            className={`
+              animate-on-scroll opacity-100
+              md:col-span-2 lg:col-span-3
+              rounded-2xl border ${colorMap[ordenes.color as keyof typeof colorMap].border}
+              bg-card p-7 flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-10
+              hover:shadow-xl ${colorMap[ordenes.color as keyof typeof colorMap].hover}
+              transition-all duration-300 group relative overflow-hidden
+            `}
+            style={{ animation: 'fadeSlideIn 0.7s ease-out 0.35s both' }}
+          >
+            <div className="flex-1 relative z-10">
+              <span
+                className={`inline-block text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full mb-4 ${colorMap[ordenes.color as keyof typeof colorMap].tag}`}
+              >
+                {ordenes.tag}
+              </span>
+              <div className="flex items-center gap-4 mb-3">
+                <div
+                  className={`w-12 h-12 rounded-2xl ${colorMap[ordenes.color as keyof typeof colorMap].bg} flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300`}
+                >
+                  <Icon
+                    name={ordenes.icon}
+                    size={24}
+                    className={colorMap[ordenes.color as keyof typeof colorMap].icon}
+                  />
+                </div>
+                <h3 className="text-2xl font-extrabold text-foreground tracking-tight">
+                  {ordenes.title}
+                </h3>
+              </div>
+              <p className="text-base font-semibold text-foreground/90 mb-2 leading-snug max-w-2xl">
+                {ordenes.benefit}
+              </p>
+              {ordenes.detail && (
+                <p className="text-sm text-muted-foreground leading-relaxed max-w-2xl">
+                  {ordenes.detail}
+                </p>
+              )}
+            </div>
+
+            <div className="lg:w-80 flex-shrink-0 relative z-10">
+              <div className="bg-secondary rounded-xl p-4 border border-primary/15">
+                <div className="flex items-center justify-between gap-2 mb-3">
+                  <span className="text-xs font-bold text-primary-foreground uppercase tracking-wider">
+                    {lang === 'es'
+                      ? 'Tu logo · PDF listo para compartir'
+                      : 'Your logo · Shareable PDF'}
+                  </span>
+                  <Icon
+                    name="DocumentArrowDownIcon"
+                    size={16}
+                    className="text-primary-foreground"
+                  />
+                </div>
+                <div className="space-y-1.5 text-xs">
+                  <div className="flex justify-between">
+                    <span className="text-muted-foreground">
+                      {lang === 'es' ? 'Orden de compra · Proveedor' : 'Purchase order · Supplier'}
+                    </span>
+                    <span className="font-bold text-foreground">PDF</span>
+                  </div>
+                  <div className="text-muted-foreground font-medium">
+                    {lang === 'es'
+                      ? 'Descarga y envía en un toque'
+                      : 'Download and send in one tap'}
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
