@@ -13,17 +13,17 @@ const t = {
     title: 'Descubre una forma más tranquila de llevar tu negocio.',
     subtitle:
       'Da una vuelta rápida por Pymio con ejemplos de boletas, facturas, PDFs con timbre del SII, órdenes de compra con tu logo y Habla con Pimi.',
-    cta1: 'Ver el recorrido',
-    cta2: 'Cómo funciona',
-    note: 'App en desarrollo · Próximamente en tiendas · Recorrido gratuito con ejemplos',
+    cta1: 'Unirme a la lista de espera',
+    cta2: 'Ver el recorrido',
+    note: 'App en desarrollo · Próximamente en tiendas · Lista de espera gratuita',
   },
   en: {
     title: 'Discover a calmer way to run your business.',
     subtitle:
       'Take a quick tour of Pymio with examples of receipts, invoices, SII-stamped PDFs, custom-logo purchase orders, and Talk to Pimi.',
-    cta1: 'Take the tour',
-    cta2: 'How it works',
-    note: 'App in development · Coming soon to app stores · Free tour with examples',
+    cta1: 'Join the waitlist',
+    cta2: 'Take the tour',
+    note: 'App in development · Coming soon to app stores · Free waitlist',
   },
 };
 
@@ -74,18 +74,18 @@ export default function CTABannerSection({ lang, onOpenDemo }: CTABannerSectionP
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
+            <a href="#lista-espera" className="soft-button-primary px-8 py-4 text-base">
+              <Icon name="SparklesIcon" size={20} variant="solid" />
+              {tx.cta1}
+            </a>
             <button
               type="button"
               onClick={onOpenDemo}
-              className="soft-button-primary px-8 py-4 text-base"
+              className="soft-button-secondary px-8 py-4 text-base"
             >
-              <Icon name="PlayCircleIcon" size={20} variant="solid" />
-              {tx.cta1}
-            </button>
-            <a href="#how-it-works" className="soft-button-secondary px-8 py-4 text-base">
-              <Icon name="InformationCircleIcon" size={20} />
+              <Icon name="PlayCircleIcon" size={20} />
               {tx.cta2}
-            </a>
+            </button>
           </div>
 
           <p className="text-xs text-muted-foreground font-medium">{tx.note}</p>

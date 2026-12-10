@@ -48,7 +48,8 @@
     ".next/",
     ".next-dev/",
     "out/",
-    "public/"
+    "public/",
+    "cloudflare-worker/"
   ],
   "env": {
     "browser": true,

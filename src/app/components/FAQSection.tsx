@@ -35,7 +35,7 @@ const t = {
       },
       {
         q: '¿Cuándo estará disponible y cuánto cuesta?',
-        a: 'Hoy puedes explorar este recorrido web gratis y sin registrarte. Seguimos afinando la app para que sea lo más fácil posible; cuando esté lista en las tiendas avisaremos su lanzamiento y sus planes con total claridad.',
+        a: 'Hoy puedes explorar este recorrido web gratis y anotarte en la lista de espera al final de la página para que te avisemos por correo cuando abramos cupos de prueba. Cuando lancemos en las tiendas publicaremos nuestros planes con total claridad.',
       },
     ],
   },
@@ -65,7 +65,7 @@ const t = {
       },
       {
         q: 'When will it be available and how much does it cost?',
-        a: 'Today you can explore this web tour for free with no signup. We’re still polishing the app to make it as easy as possible; once it’s ready for app stores, we’ll announce launch timing and clear plans.',
+        a: 'Today you can explore this web tour for free and join the waitlist at the bottom of the page so we can email you when demo spots open. Once we launch in app stores, we will publish clear plans.',
       },
     ],
   },

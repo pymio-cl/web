@@ -44,7 +44,8 @@ const t = {
         icon: 'DocumentTextIcon',
         title: '2. Qué datos recopilamos',
         content: [
-          'Datos de registro: nombre, correo electrónico, número de teléfono y RUT (opcional) cuando creas una cuenta.',
+          'Datos de lista de espera para la demo (en pymio.cl): tu nombre, tu correo electrónico y, si decides marcarlos opcionalmente, el rubro de tu negocio y qué te gustaría probar primero, junto con la fecha de tu consentimiento. Nunca pedimos tu RUT, claves del SII ni datos bancarios en este formulario.',
+          'Datos de registro en la app: nombre, correo electrónico, número de teléfono y RUT (opcional) cuando creas una cuenta.',
           'Datos de tu negocio: nombre del negocio, tipo de actividad, ventas registradas, inventario y facturas que ingresas voluntariamente a la app.',
           'Datos de uso: cómo interactúas con la app (funciones usadas, frecuencia, errores) para mejorar la experiencia.',
           'Datos del dispositivo: modelo, sistema operativo y versión de la app para soporte técnico.',
@@ -56,6 +57,7 @@ const t = {
         icon: 'CogIcon',
         title: '3. Cómo usamos tus datos',
         content: [
+          'Lista de espera e invitaciones a la demo: enviarte el correo de confirmación, avisarte cuando abramos cupos para probar Pymio y compartir avances importantes. Puedes darte de baja en un clic desde cualquier correo o escribiendo a privacidad@pymio.cl.',
           'Proveer el servicio: operar la app, sincronizar tus datos entre dispositivos y generar reportes de tu negocio.',
           'Mejorar Pymio: analizar patrones de uso (de forma anónima y agregada) para desarrollar nuevas funciones.',
           'Soporte al cliente: responder tus consultas y resolver problemas técnicos.',
@@ -71,6 +73,8 @@ const t = {
         content: [
           'No vendemos tus datos. Punto.',
           'Proveedores de infraestructura y alojamiento: utilizamos servicios en la nube para alojar el sitio web y las versiones de prueba o piloto controlado, siempre bajo acuerdos estrictos de confidencialidad y seguridad.',
+          'Cloudflare (Workers y Turnstile): procesa de forma segura el envío del formulario de lista de espera y la verificación invisible contra spam antes de guardar tu inscripción.',
+          'Brevo (lista de espera): almacena únicamente tu nombre, correo y preferencias opcionales para enviar el correo de confirmación y los avisos de la demo, con enlace de baja en un clic.',
           'Google Gemini (asistente de voz y texto): cuando decides usar Habla con Pimi, el texto de tu solicitud se envía a Google Gemini para ordenarlo y proponerte un borrador sujeto a tu confirmación.',
           'Servicio de Impuestos Internos (SII): únicamente cuando la emisión en producción esté habilitada, tú la actives expresamente y cuentes con tu propia autorización del SII, certificado digital y folios autorizados. Pymio nunca guarda tu Clave Tributaria ni tu ClaveÚnica.',
           'Autoridades legales: únicamente si existe una orden judicial o requerimiento legal válido bajo la ley chilena.',
@@ -188,6 +192,7 @@ const t = {
         icon: 'DocumentTextIcon',
         title: '2. What data we collect',
         content: [
+          'Demo waitlist data (on pymio.cl): your name, email address, and—if you choose to select them—your business type and preferred feature, together with your consent timestamp. We never ask for your RUT, SII passwords, or banking details on this form.',
           'Registration data: name, email address, phone number, and RUT (optional) when you create an account.',
           'Business data: business name, type of activity, recorded sales, inventory, and invoices you voluntarily enter into the app.',
           'Usage data: how you interact with the app (features used, frequency, errors) to improve the experience.',
@@ -200,6 +205,7 @@ const t = {
         icon: 'CogIcon',
         title: '3. How we use your data',
         content: [
+          'Waitlist & demo invitations: sending your confirmation email, notifying you when demo spots open, and sharing key Pymio updates. You can unsubscribe in one click from any email or by writing to privacidad@pymio.cl.',
           'Providing the service: operating the app, syncing your data across devices, and generating business reports.',
           'Improving Pymio: analyzing usage patterns (anonymously and in aggregate) to develop new features.',
           'Customer support: responding to your inquiries and resolving technical issues.',
@@ -215,6 +221,8 @@ const t = {
         content: [
           'We do not sell your data. Period.',
           'Infrastructure and hosting providers: we use cloud services to host the website and our development or controlled pilot environments, under strict confidentiality and security obligations.',
+          'Cloudflare (Workers & Turnstile): securely processes waitlist form submissions and invisible anti-spam verification before saving your signup.',
+          'Brevo (waitlist mailing list): stores only your name, email address, and optional preferences to send confirmation emails and demo notifications, with a one-click unsubscribe link.',
           'Google Gemini (voice and text assistant): when you choose to use Talk to Pimi, your request text is sent to Google Gemini to organize it and propose a draft for your confirmation.',
           'Internal Revenue Service (SII): only once production invoicing is enabled, expressly activated by you, and backed by your own SII authorization, digital certificate, and authorized folios. Pymio never stores your Clave Tributaria or ClaveÚnica.',
           'Legal authorities: only if there is a valid court order or legal requirement under Chilean law.',

@@ -15,8 +15,8 @@ const t = {
     headline1: 'Cada negocio',
     headline2: 'tiene una historia.',
     sub: 'Llevar tu negocio no tiene por qué ser complicado. En Pymio puedes emitir boletas, facturas, notas y órdenes de compra con tu logo, compartir PDFs con timbre del SII y registrar ventas usando tu voz.',
-    cta1: 'Ver el recorrido',
-    cta2: 'Conoce sus historias',
+    cta1: 'Unirme a la lista de espera',
+    cta2: 'Ver el recorrido',
     stats: [
       { value: 'Pili', label: 'Panadería de barrio' },
       { value: 'Nacho', label: 'Salidas guiadas' },
@@ -25,15 +25,15 @@ const t = {
 
     storeApple: 'Próximamente',
     storeGoogle: 'Próximamente',
-    trust: 'Sin trámites ni registros · Explora el recorrido con ejemplos',
+    trust: 'Gratis y sin compromiso · Te avisamos cuando abramos cupos de la demo',
   },
   en: {
     badge: 'In development · Built for peace of mind',
     headline1: 'Every business',
     headline2: 'has a story.',
     sub: 'Running your business shouldn’t feel overwhelming. With Pymio you can issue receipts, invoices, notes, and custom purchase orders with your logo, share SII-stamped PDFs, and log sales with your voice.',
-    cta1: 'Take the tour',
-    cta2: 'Meet their stories',
+    cta1: 'Join the waitlist',
+    cta2: 'Take the tour',
     stats: [
       { value: 'Pili', label: 'Neighborhood bakery' },
       { value: 'Nacho', label: 'Guided outings' },
@@ -42,7 +42,7 @@ const t = {
 
     storeApple: 'Coming soon',
     storeGoogle: 'Coming soon',
-    trust: 'No signup needed · Explore the tour with examples',
+    trust: 'Free, no commitment · We’ll email you when demo spots open',
   },
 };
 
@@ -96,19 +96,19 @@ export default function HeroSection({ lang, onOpenDemo }: HeroSectionProps) {
 
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row gap-3 mb-5">
+            <a href="#lista-espera" className="soft-button-primary px-7 py-4 text-base">
+              <Icon name="SparklesIcon" size={20} variant="solid" />
+              {tx.cta1}
+            </a>
             <button
               type="button"
               id="download"
               onClick={onOpenDemo}
-              className="soft-button-primary px-7 py-4 text-base"
+              className="soft-button-secondary px-7 py-4 text-base"
             >
-              <Icon name="PlayCircleIcon" size={20} variant="solid" />
-              {tx.cta1}
-            </button>
-            <a href="#historias" className="soft-button-secondary px-7 py-4 text-base">
-              <Icon name="BookOpenIcon" size={20} />
+              <Icon name="PlayCircleIcon" size={20} />
               {tx.cta2}
-            </a>
+            </button>
           </div>
 
           {/* Trust line */}

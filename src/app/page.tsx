@@ -11,6 +11,7 @@ import TestimonialsSection from './components/TestimonialsSection';
 import PricingSection from './components/PricingSection';
 import FAQSection from './components/FAQSection';
 import CTABannerSection from './components/CTABannerSection';
+import WaitlistSection from './components/WaitlistSection';
 import DemoModal from './components/DemoModal';
 
 export default function HomePage() {
@@ -32,6 +33,7 @@ export default function HomePage() {
         <PricingSection lang={lang} onOpenDemo={openDemo} />
         <FAQSection lang={lang} />
         <CTABannerSection lang={lang} onOpenDemo={openDemo} />
+        <WaitlistSection lang={lang} />
       </main>
 
       <Footer lang={lang} />
