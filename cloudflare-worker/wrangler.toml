@@ -1,0 +1,15 @@
+name = "pymio-waitlist-worker"
+main = "src/index.mjs"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://pymio.cl,https://www.pymio.cl,http://localhost:4028"
+
+# Required secrets (configure via `wrangler secret put <NAME>`):
+# - TURNSTILE_SECRET_KEY
+# - BREVO_API_KEY
+# - BREVO_LIST_ID
+#
+# Optional secrets/vars for Brevo Double Opt-In confirmation emails:
+# - BREVO_DOI_TEMPLATE_ID
+# - BREVO_REDIRECT_URL (e.g. "https://pymio.cl/#lista-espera")
