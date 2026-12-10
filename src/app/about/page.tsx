@@ -68,7 +68,7 @@ const t = {
     storyTitle: 'Pymio, paso a paso',
     storyBlocks: [
       {
-        year: '2025',
+        year: '<2025',
         heading: 'Escuchar el día a día',
         text: 'Conversando con emprendedores y dueños de negocios locales en Chile, vimos lo cansador que es pelear con planillas y programas difíciles. Esa experiencia guía cada decisión de Pymio.',
       },
@@ -176,7 +176,7 @@ const t = {
     storyTitle: 'Pymio, step by step',
     storyBlocks: [
       {
-        year: '2025',
+        year: '<2025',
         heading: 'Listening to everyday work',
         text: 'Talking with Chilean entrepreneurs and local shop owners, we saw how exhausting messy spreadsheets and complicated software can be. That guides every choice in Pymio.',
       },
