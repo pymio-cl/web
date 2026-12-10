@@ -163,6 +163,8 @@ export default function WaitlistSection({ lang }: WaitlistSectionProps) {
   }>({});
   const [formError, setFormError] = useState('');
 
+  const sectionRef = useRef<HTMLElement>(null);
+  const successHeadingRef = useRef<HTMLHeadingElement>(null);
   const turnstileContainerRef = useRef<HTMLDivElement>(null);
   const widgetIdRef = useRef<string | null>(null);
   const pendingResolveRef = useRef<((token: string) => void) | null>(null);
@@ -391,9 +393,21 @@ export default function WaitlistSection({ lang }: WaitlistSectionProps) {
 
   const isSuccess = submitState === 'pending_confirmation' || submitState === 'subscribed';
 
+  useEffect(() => {
+    if (!isSuccess) return;
+
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    sectionRef.current?.scrollIntoView({
+      behavior: prefersReducedMotion ? 'auto' : 'smooth',
+      block: 'start',
+    });
+    successHeadingRef.current?.focus({ preventScroll: true });
+  }, [isSuccess]);
+
   return (
     <section
       id="lista-espera"
+      ref={sectionRef}
       className="scroll-mt-24 py-20 md:py-28 bg-muted relative overflow-hidden"
     >
       <div className="max-w-3xl mx-auto px-5 md:px-8 relative z-10">
@@ -409,11 +423,15 @@ export default function WaitlistSection({ lang }: WaitlistSectionProps) {
 
         <div className="rounded-[2rem] border border-border bg-card shadow-[0_24px_70px_rgba(31,47,58,0.08)] p-7 sm:p-10 md:p-12">
           {isSuccess ? (
-            <div className="text-center py-6 space-y-5">
+            <div role="status" aria-live="polite" className="text-center py-6 space-y-5">
               <div className="w-16 h-16 rounded-2xl bg-secondary text-secondary-foreground flex items-center justify-center mx-auto">
                 <Icon name="CheckCircleIcon" size={36} variant="solid" className="text-[#168574]" />
               </div>
-              <h3 className="text-2xl md:text-3xl font-extrabold text-foreground tracking-tight">
+              <h3
+                ref={successHeadingRef}
+                tabIndex={-1}
+                className="text-2xl md:text-3xl font-extrabold text-foreground tracking-tight focus:outline-none"
+              >
                 {submitState === 'pending_confirmation'
                   ? tx.successConfirmTitle
                   : tx.successSubscribedTitle}

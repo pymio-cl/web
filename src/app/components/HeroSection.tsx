@@ -23,8 +23,7 @@ const t = {
       { value: 'Kami', label: 'Estudio de diseño' },
     ],
 
-    storeApple: 'Próximamente',
-    storeGoogle: 'Próximamente',
+    comingSoon: 'Próximamente',
     trust: 'Gratis y sin compromiso · Te avisamos cuando abramos cupos de la demo',
   },
   en: {
@@ -40,8 +39,7 @@ const t = {
       { value: 'Kami', label: 'Design studio' },
     ],
 
-    storeApple: 'Coming soon',
-    storeGoogle: 'Coming soon',
+    comingSoon: 'Coming soon',
     trust: 'Free, no commitment · We’ll email you when demo spots open',
   },
 };
@@ -114,23 +112,27 @@ export default function HeroSection({ lang, onOpenDemo }: HeroSectionProps) {
           {/* Trust line */}
           <p className="text-xs text-muted-foreground font-medium">{tx.trust}</p>
 
-          {/* Store badges */}
-          <div className="flex items-center gap-3 mt-5">
+          {/* Platform badges */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 mt-5 max-w-md">
             {[
-              { icon: 'DevicePhoneMobileIcon' as const, label: tx.storeApple, sub: 'iOS' },
-              { icon: 'DevicePhoneMobileIcon' as const, label: tx.storeGoogle, sub: 'Android' },
-            ].map((store) => (
+              { icon: 'DevicePhoneMobileIcon' as const, label: tx.comingSoon, sub: 'iOS' },
+              { icon: 'DevicePhoneMobileIcon' as const, label: tx.comingSoon, sub: 'Android' },
+              { icon: 'GlobeAltIcon' as const, label: tx.comingSoon, sub: 'Web' },
+              { icon: 'ComputerDesktopIcon' as const, label: tx.comingSoon, sub: 'macOS' },
+              { icon: 'ComputerDesktopIcon' as const, label: tx.comingSoon, sub: 'Windows' },
+              { icon: 'ComputerDesktopIcon' as const, label: tx.comingSoon, sub: 'Linux' },
+            ].map((platform) => (
               <a
-                key={store.sub}
-                href="#features"
-                className="flex items-center gap-2.5 bg-white/80 text-foreground px-4 py-2.5 rounded-xl border border-border shadow-[0_10px_25px_rgba(31,47,58,0.05)] hover:bg-primary hover:text-primary-foreground transition-all duration-200 group"
+                key={platform.sub}
+                href="#lista-espera"
+                className="flex items-center gap-2.5 bg-white/80 text-foreground px-3.5 py-2.5 rounded-xl border border-border shadow-[0_10px_25px_rgba(31,47,58,0.05)] hover:bg-primary hover:text-primary-foreground transition-all duration-200 group"
               >
-                <Icon name={store.icon} size={18} className="opacity-80" />
+                <Icon name={platform.icon} size={18} className="opacity-80 flex-shrink-0" />
                 <div>
                   <div className="text-[9px] opacity-60 uppercase tracking-wider leading-none">
-                    {store.sub}
+                    {platform.sub}
                   </div>
-                  <div className="text-xs font-bold leading-tight">{store.label}</div>
+                  <div className="text-xs font-bold leading-tight">{platform.label}</div>
                 </div>
               </a>
             ))}

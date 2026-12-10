@@ -13,12 +13,18 @@ const copy = {
       'Tía Pili, Nacho y Kami son historias creadas por nuestro equipo para reflejar el día a día de emprender en Chile (no son testimonios de clientes reales).',
     pimiTitle: 'Y este es Pimi',
     pimiText:
-      'Pimi es nuestro pequeño compañero en la app. Con Habla con Pimi podrás contarle una venta con tus propias palabras y revisar un borrador claro antes de guardar, sin menús complicados.',
-    appLink: 'Mira cómo te acompaña',
+      'Pimi es nuestro pequeño compañero en la app y también tiene su propia cuenta en Instagram (@pimi.pymio). Con Habla con Pimi podrás contarle una venta con tus propias palabras y revisar un borrador claro antes de guardar, sin menús complicados. Todas las historias se reúnen en @pymio_cl.',
+    watchStory: 'Ver su historia',
+    pimiLink: 'Ver su historia · @pimi.pymio',
+    pimiUrl: 'https://www.instagram.com/pimi.pymio/',
+    officialLink: 'Seguir a @pymio_cl',
+    officialUrl: 'https://www.instagram.com/pymio_cl/',
     chapter: 'Conoce su historia',
     stories: [
       {
         name: 'Tía Pili',
+        handle: '@tiapily.pymio',
+        instagramUrl: 'https://www.instagram.com/tiapily.pymio/',
         role: 'Panadera · Para cafés y vecinos',
         title: 'Un día que empieza entre harina y pedidos.',
         description:
@@ -30,6 +36,8 @@ const copy = {
       },
       {
         name: 'Nacho',
+        handle: '@nacho.pymio',
+        instagramUrl: 'https://www.instagram.com/nacho.pymio/',
         role: 'Guía · Experiencias para equipos',
         title: 'Una aventura también necesita organización.',
         description:
@@ -41,6 +49,8 @@ const copy = {
       },
       {
         name: 'Kami',
+        handle: '@kamy.pymio',
+        instagramUrl: 'https://www.instagram.com/kamy.pymio/',
         role: 'Diseñadora · Ideas para negocios',
         title: 'De una idea en papel a algo propio.',
         description:
@@ -59,12 +69,18 @@ const copy = {
       'Tía Pili, Nacho, and Kami are stories created by our team to reflect everyday small-business life in Chile (not real customer testimonials).',
     pimiTitle: 'And this is Pimi',
     pimiText:
-      'Pimi is our friendly little companion in the app. With Talk to Pimi, you can describe a sale in your own words and review a clear draft before saving, without confusing menus.',
-    appLink: 'See how it helps',
+      'Pimi is our friendly little companion in the app and also has an Instagram account (@pimi.pymio). With Talk to Pimi, you can describe a sale in your own words and review a clear draft before saving, without confusing menus. All stories come together at @pymio_cl.',
+    watchStory: 'See their story',
+    pimiLink: 'See Pimi’s story · @pimi.pymio',
+    pimiUrl: 'https://www.instagram.com/pimi.pymio/',
+    officialLink: 'Follow @pymio_cl',
+    officialUrl: 'https://www.instagram.com/pymio_cl/',
     chapter: 'Meet',
     stories: [
       {
         name: 'Tía Pili',
+        handle: '@tiapily.pymio',
+        instagramUrl: 'https://www.instagram.com/tiapily.pymio/',
         role: 'Baker · For cafés and neighbors',
         title: 'A day that starts with flour and orders.',
         description:
@@ -76,6 +92,8 @@ const copy = {
       },
       {
         name: 'Nacho',
+        handle: '@nacho.pymio',
+        instagramUrl: 'https://www.instagram.com/nacho.pymio/',
         role: 'Guide · Experiences for teams',
         title: 'An adventure needs a little organization, too.',
         description:
@@ -87,6 +105,8 @@ const copy = {
       },
       {
         name: 'Kami',
+        handle: '@kamy.pymio',
+        instagramUrl: 'https://www.instagram.com/kamy.pymio/',
         role: 'Designer · Ideas for businesses',
         title: 'From an idea on paper to something of her own.',
         description:
@@ -152,6 +172,17 @@ export default function StoriesSection({ lang }: StoriesSectionProps) {
                 <p className="mt-4 max-w-lg border-l-2 border-brand-turquoise pl-4 text-sm leading-relaxed text-foreground">
                   {story.detail}
                 </p>
+                <a
+                  href={story.instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="soft-button-secondary mt-6 self-start px-5 py-3 text-sm min-h-[46px]"
+                >
+                  <span>
+                    {tx.watchStory} · {story.handle}
+                  </span>
+                  <Icon name="ArrowTopRightOnSquareIcon" size={16} />
+                </a>
               </div>
             </article>
           ))}
@@ -164,13 +195,26 @@ export default function StoriesSection({ lang }: StoriesSectionProps) {
               {tx.pimiText}
             </p>
           </div>
-          <a
-            href="#features"
-            className="soft-button-primary shrink-0 self-start px-6 py-4 text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-          >
-            {tx.appLink}
-            <Icon name="ArrowRightIcon" size={18} />
-          </a>
+          <div className="flex flex-wrap gap-3 shrink-0 self-start md:self-center">
+            <a
+              href={tx.pimiUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="soft-button-primary px-6 py-4 text-sm min-h-[48px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            >
+              <span>{tx.pimiLink}</span>
+              <Icon name="ArrowTopRightOnSquareIcon" size={16} />
+            </a>
+            <a
+              href={tx.officialUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="soft-button-secondary px-6 py-4 text-sm min-h-[48px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            >
+              <span>{tx.officialLink}</span>
+              <Icon name="ArrowTopRightOnSquareIcon" size={16} />
+            </a>
+          </div>
         </div>
       </div>
     </section>
