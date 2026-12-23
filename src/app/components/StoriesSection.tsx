@@ -11,9 +11,9 @@ const copy = {
     title: 'Tres maneras de emprender. Un pequeño compañero.',
     intro:
       'Tía Pili, Nacho y Kami son historias creadas por nuestro equipo para reflejar el día a día de emprender en Chile (no son testimonios de clientes reales).',
-    pimiTitle: 'Y este es Pimi',
+    pimiTitle: 'Y este es Pymi',
     pimiText:
-      'Pimi es nuestro pequeño compañero en la app y también tiene su propia cuenta en Instagram (@pimi.pymio). Con Habla con Pimi podrás contarle una venta con tus propias palabras y revisar un borrador claro antes de guardar, sin menús complicados. Todas las historias se reúnen en @pymio_cl.',
+      'Pymi es nuestro pequeño compañero en la app y también tiene su propia cuenta en Instagram (@pimi.pymio). Con Habla con Pymi podrás contarle una venta con tus propias palabras y revisar un borrador claro antes de guardar, sin menús complicados. Todas las historias se reúnen en @pymio_cl.',
     watchStory: 'Ver su historia',
     pimiLink: 'Ver su historia · @pimi.pymio',
     pimiUrl: 'https://www.instagram.com/pimi.pymio/',
@@ -30,9 +30,9 @@ const copy = {
         description:
           'En su panadería de barrio, Pili prepara pan y pasteles para cafés, negocios y vecinos. Entre el horno y el mesón, busca una forma simple de llevar sus cuentas sin perder tiempo.',
         detail:
-          'Pimi la acompaña mientras anota una venta con su voz, emite su boleta y comparte el PDF con timbre del SII en segundos, o prepara una orden de compra con el logo de su panadería.',
+          'Pymi la acompaña mientras anota una venta con su voz, emite su boleta y comparte el PDF con timbre del SII en segundos, o prepara una orden de compra con el logo de su panadería.',
         image: '/assets/images/stories/pili-sonriente.webp',
-        alt: 'Tía Pili sonríe en su panadería junto a Pimi.',
+        alt: 'Tía Pili sonríe en su panadería junto a Pymi.',
       },
       {
         name: 'Nacho',
@@ -43,9 +43,9 @@ const copy = {
         description:
           'Nacho organiza salidas guiadas para equipos de empresas y también recibe grupos particulares. Antes de salir, prepara su mochila y se ocupa de los detalles de su emprendimiento.',
         detail:
-          'Junto a Pimi, cuenta una venta en voz alta, revisa los datos con calma y descarga la factura en PDF lista para enviar al equipo que lo contrató.',
+          'Junto a Pymi, cuenta una venta en voz alta, revisa los datos con calma y descarga la factura en PDF lista para enviar al equipo que lo contrató.',
         image: '/assets/images/stories/nacho-sonriente.webp',
-        alt: 'Nacho sonríe junto a Pimi y su mochila.',
+        alt: 'Nacho sonríe junto a Pymi y su mochila.',
       },
       {
         name: 'Kami',
@@ -56,9 +56,9 @@ const copy = {
         description:
           'Kami tiene un estudio de diseño donde crea identidades y envases para otros negocios, además de aceptar encargos personales. Entre bocetos y reuniones, busca mantener sus números claros sin enredos.',
         detail:
-          'Con Pimi a su lado, usa su voz para preparar facturas, notas o borradores de venta y revisa todo con tranquilidad en Pymio.',
+          'Con Pymi a su lado, usa su voz para preparar facturas, notas o borradores de venta y revisa todo con tranquilidad en Pymio.',
         image: '/assets/images/stories/kami.webp',
-        alt: 'Kami sonríe en su mesa de trabajo junto a Pimi.',
+        alt: 'Kami sonríe en su mesa de trabajo junto a Pymi.',
       },
     ],
   },
@@ -67,11 +67,11 @@ const copy = {
     title: 'Three ways to build a business. One little companion.',
     intro:
       'Tía Pili, Nacho, and Kami are stories created by our team to reflect everyday small-business life in Chile (not real customer testimonials).',
-    pimiTitle: 'And this is Pimi',
+    pimiTitle: 'And this is Pymi',
     pimiText:
-      'Pimi is our friendly little companion in the app and also has an Instagram account (@pimi.pymio). With Talk to Pimi, you can describe a sale in your own words and review a clear draft before saving, without confusing menus. All stories come together at @pymio_cl.',
+      'Pymi is our friendly little companion in the app and also has an Instagram account (@pimi.pymio). With Talk to Pymi, you can describe a sale in your own words and review a clear draft before saving, without confusing menus. All stories come together at @pymio_cl.',
     watchStory: 'See their story',
-    pimiLink: 'See Pimi’s story · @pimi.pymio',
+    pimiLink: 'See Pymi’s story · @pimi.pymio',
     pimiUrl: 'https://www.instagram.com/pimi.pymio/',
     officialLink: 'Follow @pymio_cl',
     officialUrl: 'https://www.instagram.com/pymio_cl/',
@@ -86,9 +86,9 @@ const copy = {
         description:
           'At her neighborhood bakery, Pili prepares bread and pastries for cafés, businesses, and neighbors. Between the oven and the counter, she wants a simple way to keep track of her numbers without losing time.',
         detail:
-          'Pimi joins her as she notes down a sale by voice, issues her receipt and shares the SII-stamped PDF in seconds, or prepares a purchase order with her bakery logo.',
+          'Pymi joins her as she notes down a sale by voice, issues her receipt and shares the SII-stamped PDF in seconds, or prepares a purchase order with her bakery logo.',
         image: '/assets/images/stories/pili-sonriente.webp',
-        alt: 'Tía Pili smiles at her bakery with Pimi beside her.',
+        alt: 'Tía Pili smiles at her bakery with Pymi beside her.',
       },
       {
         name: 'Nacho',
@@ -99,9 +99,9 @@ const copy = {
         description:
           'Nacho organizes guided outings for company teams and welcomes private groups too. Before heading out, he packs his bag and takes care of the details of his business.',
         detail:
-          'With Pimi beside him, he speaks a sale out loud, reviews the details calmly, and downloads the PDF invoice ready to send to the team that hired him.',
+          'With Pymi beside him, he speaks a sale out loud, reviews the details calmly, and downloads the PDF invoice ready to send to the team that hired him.',
         image: '/assets/images/stories/nacho-sonriente.webp',
-        alt: 'Nacho smiles with Pimi and his bag beside him.',
+        alt: 'Nacho smiles with Pymi and his bag beside him.',
       },
       {
         name: 'Kami',
@@ -112,9 +112,9 @@ const copy = {
         description:
           'Kami runs a design studio creating identities and packaging for other businesses, while also taking individual commissions. Between sketches and meetings, she wants her numbers clear without any fuss.',
         detail:
-          'With Pimi at her side, she uses her voice to prepare invoices, notes, or sales drafts and reviews everything calmly in Pymio.',
+          'With Pymi at her side, she uses her voice to prepare invoices, notes, or sales drafts and reviews everything calmly in Pymio.',
         image: '/assets/images/stories/kami.webp',
-        alt: 'Kami smiles at her worktable with Pimi beside her.',
+        alt: 'Kami smiles at her worktable with Pymi beside her.',
       },
     ],
   },

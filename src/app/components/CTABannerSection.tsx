@@ -12,7 +12,7 @@ const t = {
   es: {
     title: 'Descubre una forma más tranquila de llevar tu negocio.',
     subtitle:
-      'Da una vuelta rápida por Pymio con ejemplos de boletas, facturas, PDFs con timbre del SII, órdenes de compra con tu logo y Habla con Pimi.',
+      'Da una vuelta rápida por Pymio con ejemplos de boletas, facturas, PDFs con timbre del SII, órdenes de compra con tu logo y Habla con Pymi.',
     cta1: 'Unirme a la lista de espera',
     cta2: 'Ver el recorrido',
     note: 'App en desarrollo · Próximamente en tiendas · Lista de espera gratuita',
@@ -20,7 +20,7 @@ const t = {
   en: {
     title: 'Discover a calmer way to run your business.',
     subtitle:
-      'Take a quick tour of Pymio with examples of receipts, invoices, SII-stamped PDFs, custom-logo purchase orders, and Talk to Pimi.',
+      'Take a quick tour of Pymio with examples of receipts, invoices, SII-stamped PDFs, custom-logo purchase orders, and Talk to Pymi.',
     cta1: 'Join the waitlist',
     cta2: 'Take the tour',
     note: 'App in development · Coming soon to app stores · Free waitlist',

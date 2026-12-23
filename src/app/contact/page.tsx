@@ -81,7 +81,7 @@ const t = {
       {
         icon: 'SparklesIcon',
         title: 'Cómo usar Pymio',
-        body: 'Consulta sobre ventas, productos o cómo funciona Habla con Pimi usando tu voz.',
+        body: 'Consulta sobre ventas, productos o cómo funciona Habla con Pymi usando tu voz.',
         tag: 'technical',
       },
       {
@@ -160,7 +160,7 @@ const t = {
       {
         icon: 'SparklesIcon',
         title: 'Using Pymio',
-        body: 'Ask about sales, products, or how Talk to Pimi works with your voice.',
+        body: 'Ask about sales, products, or how Talk to Pymi works with your voice.',
         tag: 'technical',
       },
       {

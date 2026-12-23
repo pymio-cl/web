@@ -18,8 +18,8 @@ const t = {
         a: 'Para nada. Estamos diseñando Pymio justamente para personas que quieren dedicarse a su negocio y no pelear con el celular. Usa palabras de todos los días, pasos cortos y tú siempre revisas y confirmas antes de guardar.',
       },
       {
-        q: '¿Cómo funciona Habla con Pimi? ¿Me va a entender?',
-        a: 'Le hablas con naturalidad, en español de Chile, como a alguien de confianza. Con conexión a internet, Pimi ordena lo que dijiste en un borrador de venta o gasto para que lo revises con calma y decidas si guardarlo. Nunca guardamos grabaciones de tu voz.',
+        q: '¿Cómo funciona Habla con Pymi? ¿Me va a entender?',
+        a: 'Le hablas con naturalidad, en español de Chile, como a alguien de confianza. Con conexión a internet, Pymi ordena lo que dijiste en un borrador de venta o gasto para que lo revises con calma y decidas si guardarlo. Nunca guardamos grabaciones de tu voz.',
       },
       {
         q: '¿Pymio emite boletas, facturas y PDFs con timbre del SII?',
@@ -48,8 +48,8 @@ const t = {
         a: 'Not at all. We’re designing Pymio for people who want to focus on their business instead of fighting with an app. It uses everyday language, short steps, and you always review and confirm before saving.',
       },
       {
-        q: 'How does Talk to Pimi work? Will it understand me?',
-        a: 'You speak naturally, in everyday Chilean Spanish. With an internet connection, Pimi turns what you say into a neat sales or expense draft so you can review it calmly and choose whether to save it. We never store voice recordings.',
+        q: 'How does Talk to Pymi work? Will it understand me?',
+        a: 'You speak naturally, in everyday Chilean Spanish. With an internet connection, Pymi turns what you say into a neat sales or expense draft so you can review it calmly and choose whether to save it. We never store voice recordings.',
       },
       {
         q: 'Does Pymio issue receipts, invoices, and SII-stamped PDFs?',

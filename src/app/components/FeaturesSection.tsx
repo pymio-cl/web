@@ -49,11 +49,11 @@ const t = {
         icon: 'MicrophoneIcon' as const,
         color: 'primary',
         tag: 'Con tu propia voz',
-        title: 'Habla con Pimi',
+        title: 'Habla con Pymi',
         benefit:
           'Cuando tengas las manos ocupadas, cuéntale tu venta en voz alta y en tus propias palabras.',
         detail:
-          'Pimi te escucha en español chileno y arma un borrador ordenado. Nada se guarda hasta que tú lo revises y confirmes.',
+          'Pymi te escucha en español chileno y arma un borrador ordenado. Nada se guarda hasta que tú lo revises y confirmes.',
         big: true,
       },
       {
@@ -110,10 +110,10 @@ const t = {
         icon: 'MicrophoneIcon' as const,
         color: 'primary',
         tag: 'With your own voice',
-        title: 'Talk to Pimi',
+        title: 'Talk to Pymi',
         benefit: 'When your hands are full, just say the sale out loud in your own words.',
         detail:
-          'Pimi understands everyday Chilean Spanish and prepares a clean draft. Nothing is saved until you review and confirm it.',
+          'Pymi understands everyday Chilean Spanish and prepares a clean draft. Nothing is saved until you review and confirm it.',
         big: true,
       },
       {

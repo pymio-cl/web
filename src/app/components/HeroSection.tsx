@@ -154,7 +154,7 @@ export default function HeroSection({ lang, onOpenDemo }: HeroSectionProps) {
           <div className="relative z-10 w-56 md:w-64 aspect-[9/19] rounded-[3rem] overflow-hidden phone-shadow border-4 border-white/80 animate-float-phone motion-reduce:animate-none">
             <Image
               src={statImages[activeStatIdx]}
-              alt={`${tx.stats[activeStatIdx].value} ${lang === 'es' ? 'con Pimi' : 'with Pimi'}`}
+              alt={`${tx.stats[activeStatIdx].value} ${lang === 'es' ? 'con Pymi' : 'with Pymi'}`}
               fill
               sizes="256px"
               className="object-cover"

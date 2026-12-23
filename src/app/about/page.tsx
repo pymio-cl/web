@@ -30,7 +30,7 @@ const t = {
     missionLabel: 'Por qué existe Pymio',
     missionTitle: 'De ver el desgaste diario a construir un apoyo cercano',
     missionBody:
-      'Durante más de 10 años trabajando junto a comercios y emprendedores en Chile, vimos cómo los programas fríos y las planillas complicadas terminan quitando tiempo y tranquilidad. Por eso creamos Pymio en español de Chile y pasos cortos: para que puedas llevar tus ventas, boletas, facturas, órdenes de compra y el apoyo de Habla con Pimi sintiendo siempre que tú tienes el control.',
+      'Durante más de 10 años trabajando junto a comercios y emprendedores en Chile, vimos cómo los programas fríos y las planillas complicadas terminan quitando tiempo y tranquilidad. Por eso creamos Pymio en español de Chile y pasos cortos: para que puedas llevar tus ventas, boletas, facturas, órdenes de compra y el apoyo de Habla con Pymi sintiendo siempre que tú tienes el control.',
     stats: [
       { value: '10+', label: 'Años cerca del comercio chileno' },
       { value: '100%', label: 'Pensado en español de Chile' },
@@ -75,7 +75,7 @@ const t = {
       {
         year: '2026',
         heading: 'Construir con calma y claridad',
-        text: 'Unimos experiencia en comercio, desarrollo y contabilidad para lograr una app donde ya puedes emitir boletas, facturas, notas, órdenes de compra con tu logo y descargar PDFs con timbre aprobado por el SII, junto a Habla con Pimi.',
+        text: 'Unimos experiencia en comercio, desarrollo y contabilidad para lograr una app donde ya puedes emitir boletas, facturas, notas, órdenes de compra con tu logo y descargar PDFs con timbre aprobado por el SII, junto a Habla con Pymi.',
       },
       {
         year: 'Hoy',
@@ -140,7 +140,7 @@ const t = {
     missionLabel: 'Why Pymio exists',
     missionTitle: 'From seeing daily friction to building a calm companion',
     missionBody:
-      'After more than 10 years working alongside shops and entrepreneurs in Chile, we saw how cold software and messy spreadsheets drain time and peace of mind. That is why we built Pymio in plain Chilean Spanish with short steps: so you can manage sales, receipts, invoices, purchase orders, and Talk to Pimi while always staying in control.',
+      'After more than 10 years working alongside shops and entrepreneurs in Chile, we saw how cold software and messy spreadsheets drain time and peace of mind. That is why we built Pymio in plain Chilean Spanish with short steps: so you can manage sales, receipts, invoices, purchase orders, and Talk to Pymi while always staying in control.',
     stats: [
       { value: '10+', label: 'Years close to Chilean retail' },
       { value: '100%', label: 'Built in Chilean Spanish' },
@@ -183,7 +183,7 @@ const t = {
       {
         year: '2026',
         heading: 'Building for clarity and calm',
-        text: 'We brought together retail, software, and accounting experience to build an app where you can already issue receipts, invoices, notes, custom-logo purchase orders, and download SII-stamped PDFs alongside Talk to Pimi.',
+        text: 'We brought together retail, software, and accounting experience to build an app where you can already issue receipts, invoices, notes, custom-logo purchase orders, and download SII-stamped PDFs alongside Talk to Pymi.',
       },
       {
         year: 'Today',

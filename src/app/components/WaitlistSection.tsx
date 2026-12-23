@@ -62,7 +62,7 @@ const copy = {
     interestLabel: '¿Qué te gustaría probar primero? (opcional)',
     interestOptions: [
       { value: 'dte' as const, label: 'Boletas y facturas' },
-      { value: 'voice' as const, label: 'Habla con Pimi (voz)' },
+      { value: 'voice' as const, label: 'Habla con Pymi (voz)' },
       { value: 'purchase_orders' as const, label: 'Órdenes de compra con logo' },
       { value: 'sales_inventory' as const, label: 'Ventas y productos' },
     ],
@@ -115,7 +115,7 @@ const copy = {
     interestLabel: 'What would you like to try first? (optional)',
     interestOptions: [
       { value: 'dte' as const, label: 'Receipts & invoices' },
-      { value: 'voice' as const, label: 'Talk to Pimi (voice)' },
+      { value: 'voice' as const, label: 'Talk to Pymi (voice)' },
       { value: 'purchase_orders' as const, label: 'Custom-logo purchase orders' },
       { value: 'sales_inventory' as const, label: 'Sales & products' },
     ],

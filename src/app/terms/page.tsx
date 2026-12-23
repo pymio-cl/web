@@ -48,7 +48,7 @@ const t = {
         title: '2. El servicio Pymio',
         content: [
           'Pymio es una aplicación de gestión de negocios diseñada para pequeños y medianos emprendedores chilenos.',
-          'La aplicación se encuentra en etapa de desarrollo y piloto controlado, e incluye registro de ventas y borradores, emisión de boletas, facturas, notas de débito y crédito con descarga de PDF con timbre electrónico aprobado por el SII, órdenes de compra comerciales personalizadas con tu logo (distintas de los documentos tributarios del SII), inventario, seguimiento de gastos, estimación referencial del F29 y el asistente por voz Habla con Pimi. Los planes y condiciones comerciales se publicarán al momento del lanzamiento.',
+          'La aplicación se encuentra en etapa de desarrollo y piloto controlado, e incluye registro de ventas y borradores, emisión de boletas, facturas, notas de débito y crédito con descarga de PDF con timbre electrónico aprobado por el SII, órdenes de compra comerciales personalizadas con tu logo (distintas de los documentos tributarios del SII), inventario, seguimiento de gastos, estimación referencial del F29 y el asistente por voz Habla con Pymi. Los planes y condiciones comerciales se publicarán al momento del lanzamiento.',
           'Nos reservamos el derecho de modificar, suspender o descontinuar funciones del servicio con previo aviso de 30 días, salvo en casos de fuerza mayor o requerimientos legales urgentes.',
           'Pymio no es un software contable certificado, no presenta ni paga el F29 automáticamente ante el SII y no reemplaza la asesoría de un contador profesional. Es una herramienta de apoyo para la gestión diaria.',
           'Durante la etapa de desarrollo y piloto, la disponibilidad puede variar por mantenimiento o actualizaciones; no garantizamos un servicio ininterrumpido ni un porcentaje mínimo de disponibilidad.',
@@ -109,7 +109,7 @@ const t = {
         content: [
           'La integración opcional con el Servicio de Impuestos Internos (SII) de Chile solo se habilitará en emisión real una vez completados los pasos finales de autorización y debes activarla expresamente.',
           'Al activar esa función cuando esté disponible, nos autorizas a actuar como apoyo técnico para preparar y enviar documentos tributarios electrónicos en nombre de tu empresa.',
-          'El SII aprobó las pruebas técnicas de Pymio SpA en su ambiente de pruebas y certificación. Antes de activar la emisión real en producción, falta completar la declaración formal de cumplimiento del representante legal y la confirmación final del registro de emisor; además, cada empresa usuaria necesita su propia autorización del SII, certificado digital y folios autorizados (CAF).',
+          'Pymio SpA completó su certificación técnica ante el SII y cuenta con habilitación como emisor electrónico de DTE bajo la Res. Ex. SII N° 80 de 2014. La emisión real en producción dentro de la app sigue sujeta a la activación operativa final; además, cada empresa usuaria necesita su propia autorización del SII, certificado digital (.pfx) y folios autorizados (CAF).',
           'Pymio nunca guarda tu Clave Tributaria ni tu ClaveÚnica, no realiza extracción automatizada de datos del portal del SII, no migra automáticamente tu historial del Portal MIPYME ni declara o paga formularios F29 automáticamente por ti (los valores de F29 mostrados en la app son estimaciones referenciales).',
           'Eres el único responsable de la veracidad de los datos tributarios que ingresas y de confirmar tus declaraciones directamente en sii.cl o con un contador calificado.',
         ],
@@ -216,7 +216,7 @@ const t = {
         title: '2. The Pymio service',
         content: [
           'Pymio is a business management application designed for small and medium Chilean entrepreneurs.',
-          'The application is currently in development and controlled pilot, and includes sales recording and drafts, issuing receipts, invoices, debit notes, and credit notes with downloadable PDFs featuring an SII-approved electronic stamp, custom commercial purchase orders with your logo (distinct from SII tax documents), inventory, expense tracking, referential F29 monthly estimates, and the Talk to Pimi assistant. Commercial plans and pricing will be published at launch.',
+          'The application is currently in development and controlled pilot, and includes sales recording and drafts, issuing receipts, invoices, debit notes, and credit notes with downloadable PDFs featuring an SII-approved electronic stamp, custom commercial purchase orders with your logo (distinct from SII tax documents), inventory, expense tracking, referential F29 monthly estimates, and the Talk to Pymi assistant. Commercial plans and pricing will be published at launch.',
           "We reserve the right to modify, suspend, or discontinue service features with 30 days' prior notice, except in cases of force majeure or urgent legal requirements.",
           'Pymio is not certified accounting software, does not automatically file or pay F29 returns with the SII, and does not replace the advice of a professional accountant. It is a support tool for daily management.',
           'During development and pilot stages, availability may vary for maintenance or updates; we do not guarantee uninterrupted service or a minimum uptime percentage.',
@@ -277,7 +277,7 @@ const t = {
         content: [
           'Optional integration with Chile’s Internal Revenue Service (SII) for live issuance will only be enabled once final authorization steps are completed and must be expressly activated by you.',
           'By activating that feature once available, you authorize us to act as a technical bridge to prepare and transmit electronic tax documents on your company’s behalf.',
-          'The SII approved Pymio SpA’s technical certification tests in its test environment. Before enabling live production issuance, the legal representative’s formal compliance declaration and final issuer registration must be completed, and each customer company needs its own SII authorization, digital certificate, and authorized folios (CAF).',
+          'Pymio SpA completed its SII technical certification and received electronic DTE issuer authorization under SII Exempt Resolution No. 80 of 2014. Live production issuance in the app remains subject to final operational activation, and each customer company still needs its own SII authorization, digital certificate (.pfx), and authorized folios (CAF).',
           'Pymio never stores your Clave Tributaria or ClaveÚnica, does not perform automated data extraction from the SII portal, does not automatically migrate Portal MIPYME history, and does not automatically file or pay F29 returns (in-app F29 figures are referential estimates).',
           'You remain solely responsible for the accuracy of the tax data you enter and for confirming your filings directly on sii.cl or with a qualified tax advisor.',
         ],

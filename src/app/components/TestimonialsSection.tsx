@@ -17,7 +17,7 @@ const personas = {
     {
       icon: 'MicrophoneIcon' as const,
       title: 'Si tienes las manos ocupadas',
-      desc: 'En el mesón, en la cocina o en terreno, háblale a Pimi con naturalidad y revisa el borrador cuando tengas un minuto.',
+      desc: 'En el mesón, en la cocina o en terreno, háblale a Pymi con naturalidad y revisa el borrador cuando tengas un minuto.',
     },
     {
       icon: 'CalculatorIcon' as const,
@@ -34,7 +34,7 @@ const personas = {
     {
       icon: 'MicrophoneIcon' as const,
       title: 'When your hands are full',
-      desc: 'At the counter, in the kitchen, or out in the field, talk naturally to Pimi and review the draft whenever you have a minute.',
+      desc: 'At the counter, in the kitchen, or out in the field, talk naturally to Pymi and review the draft whenever you have a minute.',
     },
     {
       icon: 'CalculatorIcon' as const,
